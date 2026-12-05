@@ -1,0 +1,83 @@
+{
+  "source_doi": "10.5281/zenodo.7318734",
+  "archive_sha256": "56f2d3990b7bac093e7ad44827b3a6bc93405bd4dc10418f0e62d0f34316ac09",
+  "r43_results_sha256": "f5992b0f4a5d77a4003fc6066a87c55a40e32546ed8f1c52177463c703475619",
+  "protocol_sha256": "c1e0ef53fa0982515894da54eafce87ce25834ccc098220dabb583f1e082b372",
+  "sha256_by_table": {
+    "record_manifest.csv": "e4fcbd4714b3b4875cd497e78e4224b6e4e05dfc37c59a6f0e708d6da9837661",
+    "stability.csv": "8f90961c45b7267cffee8b305e2f0d2ebf8ee609bab42b414a1c14b8f7af1630",
+    "temporal_intervals.csv": "4b42b505003050392e88d02f92b4491f2c7608bb2c8ad085bc3d0b157c26e9f4",
+    "window_means.csv": "8970b672abdda7aa65ae3dc01022ccca7616b72f97adb11f8c2e511c8e79880e",
+    "non_synchronous_controls.csv": "425d5a04ea5d9cb0e7cabc3050cf8160c1413c99f24218332bf97412cc1b0ac7"
+  },
+  "n_registered_records": 3,
+  "n_scored_records": 3,
+  "n_instruments": 1,
+  "native_samples_per_record": 562501,
+  "samples_per_window": 750,
+  "windows_per_temporal_interval": 250,
+  "nominal_sampling_hz": 6250,
+  "nominal_window_seconds": 0.12000000000000002,
+  "native_sample_clock_available": false,
+  "calibration_bounds_adc_counts": [
+    -11169.1,
+    18414.1
+  ],
+  "calibration_polynomial_nm": [
+    0.0,
+    -34.59996640254591,
+    0.6613980886751082,
+    -0.19345609001518815
+  ],
+  "synthetic_controls_passed": true,
+  "records": [
+    {
+      "member": "100_Zenodo/20_Standstill-Measurements/Stay_in_setpoint 2021-06-27_21.15.28.txt",
+      "n_windows": 750,
+      "n_adjacent_differences": 749,
+      "direct_sigma_nm": 0.07521912744127097,
+      "probe_sigma_nm": 0.020038617262218048,
+      "synchronous_sigma_nm": 0.07435048008249821,
+      "direct_variance_nm2": 0.005657917133026163,
+      "probe_variance_nm2": 0.00040154618178166315,
+      "synchronous_variance_nm2": 0.005527993888497964,
+      "paired_cross_nm2": -0.000531469426309862,
+      "synchronous_minus_direct_nm": -0.0008686473587727617,
+      "min_non_synchronous_sigma_nm": 0.07416794060264263,
+      "median_non_synchronous_sigma_nm": 0.07785852758031106,
+      "max_non_synchronous_sigma_nm": 0.08250794671313123
+    },
+    {
+      "member": "100_Zenodo/20_Standstill-Measurements/Stay_in_setpoint 2021-06-27_21.17.33.txt",
+      "n_windows": 750,
+      "n_adjacent_differences": 749,
+      "direct_sigma_nm": 0.07112161287769639,
+      "probe_sigma_nm": 0.019305960322546455,
+      "synchronous_sigma_nm": 0.06988301459529854,
+      "direct_variance_nm2": 0.005058283818324908,
+      "probe_variance_nm2": 0.000372720103975738,
+      "synchronous_variance_nm2": 0.004883635728926709,
+      "paired_cross_nm2": -0.0005473681933739379,
+      "synchronous_minus_direct_nm": -0.0012385982823978486,
+      "min_non_synchronous_sigma_nm": 0.06978498376469532,
+      "median_non_synchronous_sigma_nm": 0.07369600088548278,
+      "max_non_synchronous_sigma_nm": 0.07790077621857905
+    },
+    {
+      "member": "100_Zenodo/20_Standstill-Measurements/Stay_in_setpoint 2021-06-27_21.19.37.txt",
+      "n_windows": 750,
+      "n_adjacent_differences": 749,
+      "direct_sigma_nm": 0.06604288379263731,
+      "probe_sigma_nm": 0.018322390036176486,
+      "synchronous_sigma_nm": 0.06475857663443389,
+      "direct_variance_nm2": 0.004361662499647797,
+      "probe_variance_nm2": 0.0003357099766377794,
+      "synchronous_variance_nm2": 0.004193673247717846,
+      "paired_cross_nm2": -0.0005036992285677296,
+      "synchronous_minus_direct_nm": -0.001284307158203421,
+      "min_non_synchronous_sigma_nm": 0.06465778762975335,
+      "median_non_synchronous_sigma_nm": 0.0685017330015136,
+      "max_non_synchronous_sigma_nm": 0.07296314761851626
+    }
+  ]
+}
