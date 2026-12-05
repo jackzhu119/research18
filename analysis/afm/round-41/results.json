@@ -1,0 +1,122 @@
+{
+  "archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "round_39_sha256": "bc91b2ca981acec55a712bebcdd9b128d30da19169cda6a938b64b9aa94e0f5f",
+  "round_24_envelope_table_sha256": "167e0e0aa430b3c3c164d5aedd0d2185b542d0dc1898324bbf4eb7d045ec6c98",
+  "round_39_translation_table_sha256": "ea1884e16a8632d576745fcff34d29068ea16f8109d444568d2cf33b41145c73",
+  "round_39_endpoint_table_sha256": "6c5a6782021207ddeb73cad4fa7493226e815582485c3ee113cdf635ec222377",
+  "round_40_sha256": "e87002e2235f581d94410e3bb2dfbf30b9f42b938626088b363b488758680b45",
+  "round_38_sha256": "f98730192fceba392e72cf8d43ba7e7b76afbdcc1d2b162b1875e534a1840c5c",
+  "round_37_sha256": "d8ed722ad14b205d744f3688a013f4957e6a6ccade04bd45a3256ccb5b59d6c0",
+  "round_30_sha256": "d278237dd12257ec96dcdc2768cb9eb5a8e25d466bb04e3c7aae901d7f35d696",
+  "gain_calibration_table_sha256": "343286ef14c248577bc48b156d61803d50130b35dcab162c74562ea698639574",
+  "parallel_null_dimension": 26,
+  "orthogonal_null_dimension": 4,
+  "three_direction_null_dimension": 3,
+  "held_out_response_rank": 216,
+  "held_out_response_number": 216,
+  "nist_input_sha256": {
+    "SiC_A_0005_Retrace.txt": "b24c927a0f60fb9290f446caeda50c8da64364a9f86b20c6033fe492e9a96e91",
+    "SiC_A_0005_Trace.txt": "8aef9bbb1edf070cbc0123114b1db6c88af3325fac6d1db24b59aa91c8437de7",
+    "SiC_B_0013_Retrace.txt": "c1f01aa223241b95b23fa18c04b8d031093219c38b4d962d6d7c77aed613d792",
+    "SiC_B_0013_Trace.txt": "b3593658edcb3b7ed1493bb477723913df0f238b64fcc155c5f78616f9924dbb",
+    "crossing_points_indices_saved_A_0005.txt": "4486c3d6bd83ba72a9a5fcfe30c21980d6a1dd3ed0278cd33903fefc0043fb79",
+    "crossing_points_indices_saved_B_0013.txt": "2faa3c7ad86825b037c189147dca4b89a9878af1c89890697f4c11e7273547c5"
+  },
+  "n_original_nested_acquisitions": 18,
+  "n_real_nested_sites": 4,
+  "test_dates": [
+    "2017-05-22",
+    "2017-06-23"
+  ],
+  "geometry_models": [
+    "nominal",
+    "curvature_translation"
+  ],
+  "gain_height_to_sensor": 0.8411982956699968,
+  "repeat_minutes": 15.916666666666666,
+  "reference_error_radius_nm": 6.354058933985876,
+  "compatibility_by_site": [
+    {
+      "site": "map_0261",
+      "channels": "dual",
+      "maximum_early_radius_nm": 0.9195733744272905,
+      "maximum_late_radius_nm": 0.6223367186197353,
+      "maximum_common_radius_nm": 1.1381256232201171,
+      "common_feasible_both_folds": true,
+      "split_feasible_both_folds": true
+    },
+    {
+      "site": "map_0261",
+      "channels": "sensor",
+      "maximum_early_radius_nm": 0.9114700331587493,
+      "maximum_late_radius_nm": 0.6223367186197353,
+      "maximum_common_radius_nm": 1.137055255810108,
+      "common_feasible_both_folds": true,
+      "split_feasible_both_folds": true
+    },
+    {
+      "site": "map_0285",
+      "channels": "dual",
+      "maximum_early_radius_nm": 1.9100574540593582,
+      "maximum_late_radius_nm": 1.021765690196764,
+      "maximum_common_radius_nm": 1.9822411556971375,
+      "common_feasible_both_folds": true,
+      "split_feasible_both_folds": true
+    },
+    {
+      "site": "map_0285",
+      "channels": "sensor",
+      "maximum_early_radius_nm": 1.8785570764062296,
+      "maximum_late_radius_nm": 1.0173642785680983,
+      "maximum_common_radius_nm": 1.953100428111466,
+      "common_feasible_both_folds": true,
+      "split_feasible_both_folds": true
+    },
+    {
+      "site": "map_0363",
+      "channels": "dual",
+      "maximum_early_radius_nm": 0.8100249127206252,
+      "maximum_late_radius_nm": 0.49394985131595026,
+      "maximum_common_radius_nm": 0.8697222969318186,
+      "common_feasible_both_folds": true,
+      "split_feasible_both_folds": true
+    },
+    {
+      "site": "map_0363",
+      "channels": "sensor",
+      "maximum_early_radius_nm": 0.8100249127206252,
+      "maximum_late_radius_nm": 0.49394985131595026,
+      "maximum_common_radius_nm": 0.8697222969318186,
+      "common_feasible_both_folds": true,
+      "split_feasible_both_folds": true
+    },
+    {
+      "site": "map_0387",
+      "channels": "dual",
+      "maximum_early_radius_nm": 1.3086578893782477,
+      "maximum_late_radius_nm": 0.6874182982259371,
+      "maximum_common_radius_nm": 2.445228433197259,
+      "common_feasible_both_folds": true,
+      "split_feasible_both_folds": true
+    },
+    {
+      "site": "map_0387",
+      "channels": "sensor",
+      "maximum_early_radius_nm": 1.3079784652395277,
+      "maximum_late_radius_nm": 0.6874182982259371,
+      "maximum_common_radius_nm": 2.4190739727111605,
+      "common_feasible_both_folds": true,
+      "split_feasible_both_folds": true
+    }
+  ],
+  "table_sha256": {
+    "nested_compatibility": "d8170829868a8145a09a72723571ce3508692f4c0faac41a279ff406ea077dd8",
+    "held_out_depth_predictions": "615d1c263dd592f7cf74b46f9a005db90ec37944a044403facc3ef0ccbde3c19",
+    "different_center_predictions": "cb17f3e06a64408d614d3c74a2ee1dbfae809ed14444c7ce7f1affbee0fda1fa",
+    "readout_extrema": "2e1534bb54eb06c729e04de4a81c1b859c7be96663429c8be0461a2db68df9cf",
+    "nested_sources": "769b1f52578032c6623909a1706032cb04cec1abfd935e6d82495ffb0ca05983",
+    "repeat_error_budget": "5ed372cc38b685a75faa6e381018e08e310c34fa9203937dfac9127a626e7dcf",
+    "known_identification_controls": "2b947c9e6704e3e161568f590b84efcb4c742cbe010c87a50c9a57e297438c9d",
+    "external_reference_steps": "0539dab92962db0ffef26ef5417fd1cafa1103baf12c5f9ff54bec41bc0b54f5"
+  }
+}
