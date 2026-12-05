@@ -1,0 +1,120 @@
+{
+  "source_doi": "10.18434/mds2-3116",
+  "source_version": "1.0.1",
+  "catalog_sha256": "12ff91452142e5322f372741c3938924273c0e3afc36679b409157143b970a89",
+  "protocol_sha256": "5d3c1d89c60b8ddffffc90e55c92272bd6b54340587adb4482b300abe4e1ce34",
+  "r46_sha256": "811313b227ac16a1f261b34dc2c16c4899e65d027f91808889b82b91df97a488",
+  "long_cache_sha256": "d459b1dc5fda4d66d328f1ddcded403a24532309c12bf0b888d6c65db78d4cbd",
+  "one_device": true,
+  "n_artifact_sessions": 2,
+  "linear_increment_nm": 71.16987477279879,
+  "calibration_supported_frames_from_top": [
+    8,
+    2091
+  ],
+  "known_control_passed": true,
+  "standards": [
+    {
+      "standard_um": 23,
+      "published_acquisitions": 208,
+      "published_visits": 26,
+      "unavailable_acquisitions": 0,
+      "geometry_pairs": 11,
+      "scored_pairs": 11,
+      "scored_acquisitions": 176,
+      "median_position_mismatch_range_nm": [
+        0.0,
+        703.125
+      ],
+      "delay_range_min": [
+        10.866666666666667,
+        81.76666666666667
+      ],
+      "raw": {
+        "return_rms_nm": 1.208787574247654,
+        "mean_signed_nm": -0.07577921366762232,
+        "maximum_abs_nm": 2.3245733554358594,
+        "repeat_budget_rms_nm": 1.5055397575406364,
+        "matched_pair_mean_sd_nm": 2.176549010978101
+      },
+      "linear": {
+        "return_rms_nm": 1.2085659739157009,
+        "mean_signed_nm": -0.07576532148364508,
+        "maximum_abs_nm": 2.324147204271867,
+        "repeat_budget_rms_nm": 1.5052637552756465,
+        "matched_pair_mean_sd_nm": 2.176149996302977
+      },
+      "nonlinear": {
+        "return_rms_nm": 1.2184951745843136,
+        "mean_signed_nm": -0.010054714956574819,
+        "maximum_abs_nm": 2.082680811006867,
+        "repeat_budget_rms_nm": 1.504721442775255,
+        "matched_pair_mean_sd_nm": 0.7645847956131228
+      },
+      "nonlinear_minus_linear_nm": 0.009929200668612692,
+      "rms_delta_of_return_contrast_nm": 0.31485016150100575,
+      "n_pairs_smaller_abs_after_nonlinearity": 6,
+      "leave_one_pair_change_range_nm": [
+        -0.04781566033529994,
+        0.062464110225235236
+      ],
+      "position_bound_pairs": 11,
+      "maximum_position_mismatch_bound_nm": 4.697147483046022,
+      "rms_position_mismatch_bound_nm": 3.059990782259825
+    },
+    {
+      "standard_um": 50,
+      "published_acquisitions": 160,
+      "published_visits": 20,
+      "unavailable_acquisitions": 0,
+      "geometry_pairs": 8,
+      "scored_pairs": 8,
+      "scored_acquisitions": 128,
+      "median_position_mismatch_range_nm": [
+        0.0,
+        302.734375
+      ],
+      "delay_range_min": [
+        11.416666666666666,
+        67.81666666666666
+      ],
+      "raw": {
+        "return_rms_nm": 2.4153760986363726,
+        "mean_signed_nm": 0.6766574520324866,
+        "maximum_abs_nm": 4.453242997973575,
+        "repeat_budget_rms_nm": 1.9116597598051417,
+        "matched_pair_mean_sd_nm": 2.3109934636919496
+      },
+      "linear": {
+        "return_rms_nm": 2.414909261301628,
+        "mean_signed_nm": 0.6765266695174432,
+        "maximum_abs_nm": 4.452382287257933,
+        "repeat_budget_rms_nm": 1.9112902793963835,
+        "matched_pair_mean_sd_nm": 2.310546801146163
+      },
+      "nonlinear": {
+        "return_rms_nm": 2.390413656801016,
+        "mean_signed_nm": 0.6612602653867725,
+        "maximum_abs_nm": 4.402375206547731,
+        "repeat_budget_rms_nm": 1.9112705573112057,
+        "matched_pair_mean_sd_nm": 1.0125310403814727
+      },
+      "nonlinear_minus_linear_nm": -0.024495604500612167,
+      "rms_delta_of_return_contrast_nm": 0.059379426718109654,
+      "n_pairs_smaller_abs_after_nonlinearity": 6,
+      "leave_one_pair_change_range_nm": [
+        -0.035673549527756254,
+        -0.015152925833628927
+      ],
+      "position_bound_pairs": 8,
+      "maximum_position_mismatch_bound_nm": 0.9704561511420277,
+      "rms_position_mismatch_bound_nm": 0.44401545984079627
+    }
+  ],
+  "sha256_by_table": {
+    "acquisitions.csv": "730d7c7cc654bb1a07cadd7d64b2670028114b2636d8d9cb47e202d9b916deee",
+    "calibration_curve.csv": "fe8ddf12ce761685e176f5617ee5ef924cea0716eb816209692615263e729234",
+    "pairs.csv": "6e43491181d32690332ea2d87051ba88170c9a047597d9d72fcde86970f5ef84",
+    "visits.csv": "964fa3ce1f106316d18ae63713a230922829fde340e09bf15d2b2039696c1b8b"
+  }
+}
