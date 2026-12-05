@@ -1,0 +1,11 @@
+{
+  "started_at_utc": "2026-12-05T21:02:09+00:00",
+  "ended_at_utc": "2026-12-05T21:02:11+00:00",
+  "state": "failed",
+  "return_code": 1,
+  "generated_result": false,
+  "program_sha256": "f3a2633b5b7955e83b2eba6320be9da9b0516617e01fb5555d4a4b24c31e39cc",
+  "protocol_sha256": "2e335f6c0e3ae1b1eb560238e3cf4478675c2780aac7ac7281a5f789b7770f24",
+  "trigger": "Short-sweep original Interferogram 65 265.swlx had zero eligible positions in the fixed raw refit audit.",
+  "resolution": "Keep the original acquisition in the denominator and report the absence of qualifying fit positions."
+}
