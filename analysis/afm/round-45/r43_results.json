@@ -1,0 +1,122 @@
+{
+  "source_doi": "10.5281/zenodo.7318734",
+  "archive_sha256": "56f2d3990b7bac093e7ad44827b3a6bc93405bd4dc10418f0e62d0f34316ac09",
+  "n": {
+    "registered": 30,
+    "development": 6,
+    "scored": 24,
+    "fully_supported_steps": 29,
+    "reused_calibrations": 50
+  },
+  "protocol_sha256": "a7179195a3bca8a87d3749a550fefd11529d65414d6555469046d7aec07a766b",
+  "sha256_by_table": {
+    "record_manifest.csv": "f2ec7b7e98ad6a2924d1c6909540657c192c1554a14c2cbe7868cd5b58435c09",
+    "scan_geometry.csv": "5ae796b84000d531bec6628ecc7148bf43b1a6b6d65ae22745045231e16aaf85",
+    "holdout_steps.csv": "9527d5ba5f5ec6af9da3f2d9993d0bc3125902cf0ffcbbe68e1c1751fc5d545f",
+    "repeatability.csv": "c62d2da9951d61c3986c13105e43845e823bac59ad7dc815f1128b922ffadb4a",
+    "non_synchronous_controls.csv": "3dea7a125dbc8fbd330666233c2a066382f1a8a618d70d0001785f9afe180ac8"
+  },
+  "r42_manifest_sha256": "16bccf013c25ef74b20a6c15289fabffba4e7f0d806c970d58d43ba24c5e7bce",
+  "nominal_step_height_nm": 21.4,
+  "reference_half_width_nm": 1.5,
+  "time_sampling": {
+    "inter_record_start_gap_range_s": [
+      32.0,
+      33.0
+    ],
+    "native_sample_clock_available": false,
+    "reported_nominal_along_track_spacing_nm": 1.0,
+    "reported_nominal_scan_speed_um_s": 5.0
+  },
+  "line_axis": [
+    -0.7070967303434168,
+    -0.7071168318868171
+  ],
+  "mean_along_spacing_nm": 0.9999983877430673,
+  "midline_cross_track_span_nm": 1.1210573001787816,
+  "max_abs_carrier_shift_nm": 4.030330438998181,
+  "period_um": 3.0,
+  "window_half_width_um": 0.30000000000000004,
+  "calibration_bounds_adc_counts": [
+    -11169.1,
+    18414.1
+  ],
+  "calibration_polynomial_nm": [
+    0.0,
+    -34.59996640254591,
+    0.6613980886751082,
+    -0.19345609001518815
+  ],
+  "synthetic_controls_passed": true,
+  "repeatability": [
+    {
+      "cohort": "holdout_all",
+      "n_lines": 24,
+      "n_steps": 29,
+      "stage_sigma_nm": 0.14293040376804989,
+      "synchronous_sigma_nm": 0.15044079998685364,
+      "probe_sigma_nm": 0.03332445619123927,
+      "stage_probe_covariance_nm2": 0.0005464072994724573,
+      "stage_line_mean_sigma_nm": 0.01408915005728488,
+      "synchronous_line_mean_sigma_nm": 0.017029888920291773,
+      "stage_mean_height_nm": 20.67605460768991,
+      "synchronous_mean_height_nm": 20.929408504251715
+    },
+    {
+      "cohort": "holdout_block_1",
+      "n_lines": 6,
+      "n_steps": 29,
+      "stage_sigma_nm": 0.10941747275159808,
+      "synchronous_sigma_nm": 0.11060193042240811,
+      "probe_sigma_nm": 0.02847238991839684,
+      "stage_probe_covariance_nm2": -0.0002750366589243709,
+      "stage_line_mean_sigma_nm": 0.011601592915510642,
+      "synchronous_line_mean_sigma_nm": 0.00950862161078547,
+      "stage_mean_height_nm": 20.677679141467095,
+      "synchronous_mean_height_nm": 20.93036148406002
+    },
+    {
+      "cohort": "holdout_block_2",
+      "n_lines": 6,
+      "n_steps": 29,
+      "stage_sigma_nm": 0.10356745464130579,
+      "synchronous_sigma_nm": 0.1081481645344354,
+      "probe_sigma_nm": 0.032590757321067476,
+      "stage_probe_covariance_nm2": -4.617481573615263e-05,
+      "stage_line_mean_sigma_nm": 0.011490200692745551,
+      "synchronous_line_mean_sigma_nm": 0.017067690304357817,
+      "stage_mean_height_nm": 20.66925435305,
+      "synchronous_mean_height_nm": 20.924487776805226
+    },
+    {
+      "cohort": "holdout_block_3",
+      "n_lines": 6,
+      "n_steps": 29,
+      "stage_sigma_nm": 0.10741115201976913,
+      "synchronous_sigma_nm": 0.11435164988201554,
+      "probe_sigma_nm": 0.03156457736406981,
+      "stage_probe_covariance_nm2": 0.0002714108541763806,
+      "stage_line_mean_sigma_nm": 0.010786014107439689,
+      "synchronous_line_mean_sigma_nm": 0.014058783170263213,
+      "stage_mean_height_nm": 20.671983232652313,
+      "synchronous_mean_height_nm": 20.929230621602635
+    },
+    {
+      "cohort": "holdout_block_4",
+      "n_lines": 6,
+      "n_steps": 29,
+      "stage_sigma_nm": 0.11241147905239858,
+      "synchronous_sigma_nm": 0.1187056062851711,
+      "probe_sigma_nm": 0.03074816989197535,
+      "stage_probe_covariance_nm2": 0.00025461519453822323,
+      "stage_line_mean_sigma_nm": 0.018681498225492633,
+      "synchronous_line_mean_sigma_nm": 0.026531149029800822,
+      "stage_mean_height_nm": 20.685301703590238,
+      "synchronous_mean_height_nm": 20.933554134538984
+    }
+  ],
+  "non_synchronous_range_nm": [
+    0.1434246230181781,
+    0.15215241906162907
+  ]
+}
