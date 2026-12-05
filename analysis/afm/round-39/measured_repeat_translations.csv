@@ -1,0 +1,13 @@
+site,target,role,day,direction,model,fold,dy_grid_px,dx_grid_px,dy_nm,dx_nm,training_correlation,search_boundary
+map_0051,map_0057,same_sampling_repeat,2017-11-03,FORWARD,nominal,1,0,0,0.0,0.0,,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,FORWARD,height_translation,1,0,0,0.0,0.0,0.996037759299185,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,FORWARD,curvature_translation,1,1,0,19.53125,0.0,0.9865982501289197,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,FORWARD,nominal,2,0,0,0.0,0.0,,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,FORWARD,height_translation,2,0,0,0.0,0.0,0.995593385952593,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,FORWARD,curvature_translation,2,1,0,19.53125,0.0,0.99070697652627,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,BACKWARD,nominal,1,0,0,0.0,0.0,,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,BACKWARD,height_translation,1,0,0,0.0,0.0,0.9983752393468902,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,BACKWARD,curvature_translation,1,0,0,0.0,0.0,0.9907857988491715,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,BACKWARD,nominal,2,0,0,0.0,0.0,,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,BACKWARD,height_translation,2,0,0,0.0,0.0,0.9956546871437678,False
+map_0051,map_0057,same_sampling_repeat,2017-11-03,BACKWARD,curvature_translation,2,0,0,0.0,0.0,0.9849765321925671,False

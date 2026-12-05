@@ -1,0 +1,4 @@
+scan,day,creation_time,height_leveling,offset_x_um,offset_y_um,field_um,nominal_speed_um_s,native_pitch_nm,height_forward_id,sensor_forward_id,height_backward_id,sensor_backward_id
+map_0051,2017-11-03,2017-11-03T17:00:59,1D Line Fit,-15.0,12.0,10.0,6.0,39.0625,map_0051,map_0049,map_0050,map_0048
+map_0057,2017-11-03,2017-11-03T17:16:54,1D Line Fit,-15.0,12.0,10.0,6.0,39.0625,map_0057,map_0055,map_0056,map_0054
+map_0063,2017-11-03,2017-11-03T16:10:20,None,-15.0,15.0,10.0,6.0,39.0625,map_0063,map_0061,map_0062,map_0060

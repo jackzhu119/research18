@@ -1,0 +1,272 @@
+{
+  "archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "round_38_sha256": "f98730192fceba392e72cf8d43ba7e7b76afbdcc1d2b162b1875e534a1840c5c",
+  "round_36_sha256": "643a341ac3c87038d29017b2e5342aa6c2679004ddec636d031902cc183a5227",
+  "round_24_sha256": "0d5958927a9587b6fb17633b306da86f49f276fcbebbf904c03a681d475c090f",
+  "round_24_envelope_table_sha256": "167e0e0aa430b3c3c164d5aedd0d2185b542d0dc1898324bbf4eb7d045ec6c98",
+  "round_24_sources_sha256": "0267f254b1600b9f015cf98eec8995c3c818497c34f20e6648cab22c4468a144",
+  "round_38_repeat_source_sha256": "ed06c96dd391ffe2836052cc7a41c78f3ce6f7cddce14108c4f730ba2fba3411",
+  "n_nested_source_scans": 18,
+  "n_nested_comparisons": 23,
+  "n_original_nested_sites": 4,
+  "n_matched_targets": 8,
+  "n_different_center_controls": 15,
+  "n_digital_control_depth_rows": 54,
+  "measured_repeat_minutes_between_acquisitions": 15.916666666666666,
+  "measured_repeat": {
+    "same_sampling_repeat/curvature_translation/full": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.3166961772922743,
+      "later_minus_earlier_p95_nm": -0.061110315186333475,
+      "depth_correlation": 0.9808522254883913
+    },
+    "same_sampling_repeat/curvature_translation/row_affine": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.14396909386804704,
+      "later_minus_earlier_p95_nm": -0.1006046991911782,
+      "depth_correlation": 0.9555270725938378
+    },
+    "same_sampling_repeat/curvature_translation/wide": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.2586529655130607,
+      "later_minus_earlier_p95_nm": 0.019494676010854084,
+      "depth_correlation": 0.985618473397238
+    },
+    "same_sampling_repeat/height_translation/full": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.2064256370331018,
+      "later_minus_earlier_p95_nm": -0.10233500533926165,
+      "depth_correlation": 0.9918831345344185
+    },
+    "same_sampling_repeat/height_translation/row_affine": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.090169556660124,
+      "later_minus_earlier_p95_nm": -0.1006046991911782,
+      "depth_correlation": 0.9952484483404817
+    },
+    "same_sampling_repeat/height_translation/wide": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.1976786219651173,
+      "later_minus_earlier_p95_nm": -0.030742460795100457,
+      "depth_correlation": 0.987836400108155
+    },
+    "same_sampling_repeat/nominal/full": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.2064256370331018,
+      "later_minus_earlier_p95_nm": -0.10233500533926165,
+      "depth_correlation": 0.9918831345344185
+    },
+    "same_sampling_repeat/nominal/row_affine": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.090169556660124,
+      "later_minus_earlier_p95_nm": -0.1006046991911782,
+      "depth_correlation": 0.9952484483404817
+    },
+    "same_sampling_repeat/nominal/wide": {
+      "n_archived_pairs": 1,
+      "n_sites": 1,
+      "depth_rmse_nm": 0.1976786219651173,
+      "later_minus_earlier_p95_nm": -0.030742460795100457,
+      "depth_correlation": 0.987836400108155
+    }
+  },
+  "nested_effects": {
+    "different_5/curvature_translation/full": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.798164061668657,
+      "later_minus_earlier_p95_nm": 3.9903194535044695,
+      "depth_correlation": 0.015940789049921696
+    },
+    "different_5/curvature_translation/row_affine": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.485418375647846,
+      "later_minus_earlier_p95_nm": 4.507201203458848,
+      "depth_correlation": 0.18682679843728786
+    },
+    "different_5/curvature_translation/wide": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 1.8739022837092478,
+      "later_minus_earlier_p95_nm": 0.1889838647266517,
+      "depth_correlation": -0.12481699133522742
+    },
+    "different_5/height_translation/full": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.561584540648995,
+      "later_minus_earlier_p95_nm": 3.8720122272167004,
+      "depth_correlation": -0.03782472107225049
+    },
+    "different_5/height_translation/row_affine": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.174494691064592,
+      "later_minus_earlier_p95_nm": 4.595204883262181,
+      "depth_correlation": -0.10296551776809373
+    },
+    "different_5/height_translation/wide": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 1.8898007488035162,
+      "later_minus_earlier_p95_nm": -0.005902106038131183,
+      "depth_correlation": -0.17134369098585162
+    },
+    "different_5/nominal/full": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.8414617238208955,
+      "later_minus_earlier_p95_nm": 4.088586798690914,
+      "depth_correlation": -0.2860107648983504
+    },
+    "different_5/nominal/row_affine": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.462936025326336,
+      "later_minus_earlier_p95_nm": 4.025915616368522,
+      "depth_correlation": -0.09956385263681104
+    },
+    "different_5/nominal/wide": {
+      "n_archived_pairs": 15,
+      "n_sites": 4,
+      "depth_rmse_nm": 1.4990203599309857,
+      "later_minus_earlier_p95_nm": 0.2339228315688856,
+      "depth_correlation": 0.0772799864671238
+    },
+    "matched_3/curvature_translation/full": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 3.7122945694497753,
+      "later_minus_earlier_p95_nm": 4.060794496967613,
+      "depth_correlation": 0.5885754976213124
+    },
+    "matched_3/curvature_translation/row_affine": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 3.6502245277848333,
+      "later_minus_earlier_p95_nm": 4.228460179539519,
+      "depth_correlation": 0.48784516133627376
+    },
+    "matched_3/curvature_translation/wide": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 0.603830232818168,
+      "later_minus_earlier_p95_nm": 0.13330610277705673,
+      "depth_correlation": 0.7992493134052785
+    },
+    "matched_3/height_translation/full": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.370191838139288,
+      "later_minus_earlier_p95_nm": 3.6197160615591555,
+      "depth_correlation": 0.27026851259343676
+    },
+    "matched_3/height_translation/row_affine": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.028734375726709,
+      "later_minus_earlier_p95_nm": 4.213152667514602,
+      "depth_correlation": 0.11269495668941618
+    },
+    "matched_3/height_translation/wide": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 1.4243025410107677,
+      "later_minus_earlier_p95_nm": 0.02771745117238117,
+      "depth_correlation": 0.24384902921782112
+    },
+    "matched_3/nominal/full": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 3.474606392316675,
+      "later_minus_earlier_p95_nm": 3.9287288340051427,
+      "depth_correlation": 0.43865481674733775
+    },
+    "matched_3/nominal/row_affine": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 3.4471065222737556,
+      "later_minus_earlier_p95_nm": 4.1844385678618385,
+      "depth_correlation": 0.1320557204658226
+    },
+    "matched_3/nominal/wide": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 1.053284433668867,
+      "later_minus_earlier_p95_nm": 0.16380015318110885,
+      "depth_correlation": 0.492923734351679
+    },
+    "matched_5/curvature_translation/full": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 3.025162918103634,
+      "later_minus_earlier_p95_nm": 2.9843025773506238,
+      "depth_correlation": 0.573197419226979
+    },
+    "matched_5/curvature_translation/row_affine": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 2.997646291746124,
+      "later_minus_earlier_p95_nm": 3.0570288013186557,
+      "depth_correlation": 0.3572416447659562
+    },
+    "matched_5/curvature_translation/wide": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 0.5431158971896852,
+      "later_minus_earlier_p95_nm": 0.22437501761261824,
+      "depth_correlation": 0.8132156477293104
+    },
+    "matched_5/height_translation/full": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 5.11997568159371,
+      "later_minus_earlier_p95_nm": 4.098554842969069,
+      "depth_correlation": -0.13400723152396787
+    },
+    "matched_5/height_translation/row_affine": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 4.818415412875491,
+      "later_minus_earlier_p95_nm": 4.340249189178582,
+      "depth_correlation": 0.3509731045872003
+    },
+    "matched_5/height_translation/wide": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 1.562172531299494,
+      "later_minus_earlier_p95_nm": 0.10495064232808937,
+      "depth_correlation": -0.06687840108359464
+    },
+    "matched_5/nominal/full": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 3.4675431088586928,
+      "later_minus_earlier_p95_nm": 1.7394548843856708,
+      "depth_correlation": 0.2385703843883364
+    },
+    "matched_5/nominal/row_affine": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 3.2483774616577423,
+      "later_minus_earlier_p95_nm": 2.1432701870432957,
+      "depth_correlation": 0.23257628777789308
+    },
+    "matched_5/nominal/wide": {
+      "n_archived_pairs": 4,
+      "n_sites": 4,
+      "depth_rmse_nm": 1.2955579036877205,
+      "later_minus_earlier_p95_nm": 0.5336956919856932,
+      "depth_correlation": 0.1457716238597298
+    }
+  }
+}
