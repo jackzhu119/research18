@@ -1,0 +1,5 @@
+case,fold,trained_row_start,trained_row_stop,nominal_y_px,dy_px,dx_px,training_curvature_correlation,search_boundary
+surface_following,1,137,162,0,6,-5,1.0,False
+surface_following,2,94,119,0,6,-5,0.9999999999999998,False
+file_row_fixed,1,137,162,0,6,-5,1.0,False
+file_row_fixed,2,94,119,0,6,-5,0.9999999999999998,False

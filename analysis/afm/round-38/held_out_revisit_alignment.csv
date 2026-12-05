@@ -1,0 +1,9 @@
+pair,reference,target,direction,fold,trained_row_start,trained_row_stop,nominal_y_px,dy_px,dx_px,training_curvature_correlation,search_boundary
+same_setting_revisit,map_0051,map_0057,FORWARD,1,137,162,0,0,0,0.9855439231204419,False
+same_setting_revisit,map_0051,map_0057,FORWARD,2,94,119,0,0,0,0.9773849850260192,False
+same_setting_revisit,map_0051,map_0057,BACKWARD,1,137,162,0,0,0,0.9855158081644343,False
+same_setting_revisit,map_0051,map_0057,BACKWARD,2,94,119,0,0,0,0.9771826725635956,False
+shifted_header_candidate,map_0051,map_0063,FORWARD,1,137,162,77,80,-1,0.1397101919675405,False
+shifted_header_candidate,map_0051,map_0063,FORWARD,2,94,119,77,75,6,0.157994174538931,False
+shifted_header_candidate,map_0051,map_0063,BACKWARD,1,137,162,77,79,-1,0.13379398520947672,False
+shifted_header_candidate,map_0051,map_0063,BACKWARD,2,94,119,77,75,6,0.15360650895886158,False
