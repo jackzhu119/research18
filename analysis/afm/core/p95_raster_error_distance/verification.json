@@ -1,0 +1,46 @@
+{
+  "result_sha256": "debc9945f2bf7fb49dc8cac6228caff4c44c5860e787f1e5772f0e4ec0a020ed",
+  "program_sha256": "84e5c2310c41a83cad1aaecc8aa27da6c4defaf64800e93c9c23d8a176625268",
+  "verifier_sha256": "ac5dcbe47c0474db6309dd9fefeef79798d18cac0c5183aaa2697fe1370808a2",
+  "protocol_sha256": "e50da7f7a7bc8af3be392ed70af26cbec21cf0966936ebcd8aecff5ca96341b6",
+  "theory_sha256": "0a0afa89e80cfad2700588fecc08aa4ff7de49d179e42ae79fb7bce8a5b40fce",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "parent_result_sha256": "37564373b9c930f4bb9a986316eb58338841adb4713d36d57f33b9e0d3068a31",
+  "parent_dual_sha256": "44c5a899955408352e715ad28ad2b0118a7e2ef7adc4e6e64516f1f38a50c351",
+  "support_npz_sha256": "7b6a9310ce778ae41bda6b489be64f7ffb39e590db94ca2b3b2795ecc7b579cd",
+  "checkpoint_sha256": "113e51dc096bf99c478f925c548d245034380643b090c98e9ae663f879a479af",
+  "original_acquisitions_previously_registered": 18,
+  "original_acquisitions_previously_replayed_R55": 4,
+  "new_real_measurements": 0,
+  "profile_senses_replayed": 240,
+  "maximum_outward_support_difference_nm": 3.326302844275375e-10,
+  "fixed_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "replayed_methods": [
+    {
+      "method": "readout_box",
+      "oracle_p95_lower_nm": 0.4844210451120549,
+      "independent_rho_lower_nm": 0.14031688809627663,
+      "rank_rho_lower_nm": 0.14678926635205572,
+      "rank_status": 0
+    },
+    {
+      "method": "curvature_supports",
+      "oracle_p95_lower_nm": 0.4844210451120549,
+      "independent_rho_lower_nm": 0.14911946704596635,
+      "rank_rho_lower_nm": 0.15561292302799556,
+      "rank_status": 0
+    }
+  ],
+  "local_R62_comparator": {
+    "raster_shift_nm": 0.3999980000007781,
+    "native_alternate_error_max_nm": 0.1999980000007781,
+    "witness_second_fold_p95_nm": -0.02069721500448384,
+    "witness_sha256": "58b86aa3f95c45109f8e7dcb273f1ce947c466092371402364203fcb0c003f0e",
+    "scope": "local curvature witness from R62 only"
+  }
+}

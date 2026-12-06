@@ -1,0 +1,13 @@
+{
+  "checkpoint.json": "113e51dc096bf99c478f925c548d245034380643b090c98e9ae663f879a479af",
+  "error-distance-supports.npz": "7b6a9310ce778ae41bda6b489be64f7ffb39e590db94ca2b3b2795ecc7b579cd",
+  "exposure.json": "6dc4e11aa03a7f77adc7b85fc9b51daabadfc9b8e217665a7e54d6438f463163",
+  "p95_raster_error_distance.py": "84e5c2310c41a83cad1aaecc8aa27da6c4defaf64800e93c9c23d8a176625268",
+  "protocol.md": "e50da7f7a7bc8af3be392ed70af26cbec21cf0966936ebcd8aecff5ca96341b6",
+  "results.json": "debc9945f2bf7fb49dc8cac6228caff4c44c5860e787f1e5772f0e4ec0a020ed",
+  "review.md": "4ba022e50b7e0911b521579f4e18d78e906e848d3a41acb3564470646be6b5aa",
+  "run.log": "b237996517330f49acd83e038bea67d0574e4f9140ee98b77890c6340b97d19e",
+  "theory.md": "0a0afa89e80cfad2700588fecc08aa4ff7de49d179e42ae79fb7bce8a5b40fce",
+  "verification.json": "bfa7376316df32c205132b1d2f8a76726d43cb06f49c1755c731165ca332ca61",
+  "verify_error_distance.py": "ac5dcbe47c0474db6309dd9fefeef79798d18cac0c5183aaa2697fe1370808a2"
+}
