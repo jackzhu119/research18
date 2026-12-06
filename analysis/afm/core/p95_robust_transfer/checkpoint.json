@@ -1,0 +1,334 @@
+[
+  {
+    "fold": 1,
+    "analytic_p95_nm": 3.75402570565515,
+    "covered_intersection_nm": [
+      2.9459799822781156,
+      4.592605894268206
+    ],
+    "separate_linf_interval_nm": [
+      2.9447599387025534,
+      4.593353328321688
+    ],
+    "separate_offgrid_radius_nm": 0.008731685228790158,
+    "joint_box": {
+      "covered_interval_nm": [
+        2.9459799822781156,
+        4.592605894268206
+      ],
+      "independent_interval_nm": [
+        2.860303998055742,
+        4.64302019686805
+      ],
+      "solver": {
+        "min": {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "seconds": 0.07267734897322953,
+          "dual_signed_objective_nm": 2.945980982278116
+        },
+        "max": {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "seconds": 0.23968658002559096,
+          "dual_signed_objective_nm": -4.592604894268206
+        }
+      },
+      "pair_rows": 870,
+      "retained_transferred_directions": 9,
+      "support_values_nm": [
+        0.7874170751333823,
+        0.7886936054034704,
+        0.7907251436764635,
+        0.8261577549320792,
+        0.8498625388314958,
+        0.8509822219268091,
+        0.8114829969380669,
+        0.8296195154334426,
+        0.8387928548704198
+      ]
+    },
+    "readout_only_box_for_separate_method": {
+      "covered_interval_nm": [
+        2.9534916239313436,
+        4.584621643092897
+      ],
+      "independent_interval_nm": [
+        2.8688781465309705,
+        4.634369870895045
+      ],
+      "solver": {
+        "min": {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "seconds": 0.10326498601352796,
+          "dual_signed_objective_nm": 2.9534926239313437
+        },
+        "max": {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "seconds": 0.22406648099422455,
+          "dual_signed_objective_nm": -4.584620643092897
+        }
+      },
+      "pair_rows": 870,
+      "retained_transferred_directions": 9,
+      "support_values_nm": [
+        0.7799315059129325,
+        0.781198055776281,
+        0.7832135020232289,
+        0.8181628464943035,
+        0.8416584937911049,
+        0.8427685988417368,
+        0.8036871337477043,
+        0.8216227108150436,
+        0.8307059207471152
+      ]
+    },
+    "candidate_rows": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "positive_lower_bound": true,
+    "old_direction_count": 9,
+    "old_radii_invalid_for_combined_box_count": 9,
+    "largest_new_minus_old_support_nm": 0.055373064605791944,
+    "joint_width_reduction_vs_separate_nm": 0.0019674776290439233
+  },
+  {
+    "fold": 2,
+    "analytic_p95_nm": 0.6400594736018811,
+    "covered_intersection_nm": [
+      -0.09715522614323488,
+      1.4522538179740512
+    ],
+    "separate_linf_interval_nm": [
+      -0.09933578893953574,
+      1.4530312520531687
+    ],
+    "separate_offgrid_radius_nm": 0.008711654199267392,
+    "joint_box": {
+      "covered_interval_nm": [
+        -0.09715522614323488,
+        1.4522538179740512
+      ],
+      "independent_interval_nm": [
+        -0.20545644429439977,
+        1.5233201078298158
+      ],
+      "solver": {
+        "min": {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "seconds": 15.182418458978646,
+          "dual_signed_objective_nm": -0.09715422614323488
+        },
+        "max": {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "seconds": 15.88245537999319,
+          "dual_signed_objective_nm": -1.4522528179740513
+        }
+      },
+      "pair_rows": 11556,
+      "retained_transferred_directions": 12,
+      "support_values_nm": [
+        0.6688648784509311,
+        0.6441552529162207,
+        0.6449369582499235,
+        0.6779146246140038,
+        0.7182925551307275,
+        0.691904180017566,
+        0.7856084205428848,
+        0.7833437239644532,
+        0.7835926904641616,
+        0.8011090537073005,
+        0.8101323453135512,
+        0.8083476879959602
+      ]
+    },
+    "readout_only_box_for_separate_method": {
+      "covered_interval_nm": [
+        -0.09062413474026834,
+        1.4443195978539014
+      ],
+      "independent_interval_nm": [
+        -0.19729651286047473,
+        1.5149189868594481
+      ],
+      "solver": {
+        "min": {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "seconds": 17.26149881799938,
+          "dual_signed_objective_nm": -0.09062313474026834
+        },
+        "max": {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "seconds": 11.529794697999023,
+          "dual_signed_objective_nm": -1.4443185978539015
+        }
+      },
+      "pair_rows": 11556,
+      "retained_transferred_directions": 12,
+      "support_values_nm": [
+        0.6624583634098776,
+        0.6380982700554987,
+        0.6389116884101456,
+        0.6713835332116851,
+        0.7116730311531003,
+        0.6856593840964708,
+        0.7784444815384233,
+        0.7761714086500352,
+        0.7763405382976232,
+        0.7936204322340544,
+        0.8026791816896862,
+        0.8008277743789087
+      ]
+    },
+    "candidate_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "positive_lower_bound": false,
+    "old_direction_count": 12,
+    "old_radii_invalid_for_combined_box_count": 12,
+    "largest_new_minus_old_support_nm": 0.058256564567160996,
+    "joint_width_reduction_vs_separate_nm": 0.0029579968754183117
+  }
+]
