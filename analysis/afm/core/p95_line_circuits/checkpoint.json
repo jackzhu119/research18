@@ -1,0 +1,44 @@
+{
+  "iterations": [
+    {
+      "iteration": 1,
+      "master_shape": [
+        11545,
+        2811
+      ],
+      "master_status": 0,
+      "master_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "circuit_count": 261,
+      "fixed_group_lower_nm": -5.123587575165854,
+      "master_group_value_nm": -5.123586575159216,
+      "added_circuits": 259,
+      "unresolved_lines": 0,
+      "largest_separated_error_nm": 33.64422959599915
+    },
+    {
+      "iteration": 2,
+      "master_shape": [
+        12063,
+        2811
+      ],
+      "master_status": 1,
+      "master_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "circuit_count": 520
+    }
+  ],
+  "stop": "master_unresolved",
+  "circuits": {
+    "file": "circuits.npz",
+    "sha256": "bbaa2110f7613be0128a2b33894eb7df6379542d66792ef232c1a9208c161923",
+    "count": 520
+  },
+  "best_fixed_group_lower": {
+    "file": "fixed_group_dual.npz",
+    "sha256": "14be897f5b06fd7fadbb24dedb462071963e03316a647c3f31bf75c0a9f28921",
+    "fixed_group_lower_nm": -5.123587575165854,
+    "circuit_count": 261,
+    "dual_rhs_nm": 0.0,
+    "stationarity_residual_box_loss_nm": 5.123586575159216,
+    "outward_rounding_and_pad_nm": 1.0000066386151559e-06
+  }
+}

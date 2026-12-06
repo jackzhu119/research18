@@ -1,0 +1,50 @@
+{
+  "result_sha256": "f7210eb783746bf32ab51145c3b98ac5d50b43c9c5978e4dea7e1b039723161e",
+  "program_sha256": "fc08102a7fe752cbcbef8e5746f9326e4ce3e920c86e3830b11935e08ec84f33",
+  "verifier_sha256": "8c6600d94fe754e2de602a024abe449f0be03d84f5c4c877349349466660d77a",
+  "checkpoint_sha256": "ef31f242c27c77b6c42f28b8d52c900824a676b6ab39f83278e846377ac7b45f",
+  "protocol_sha256": "e0f7e4fcdbec4dbe72fcc0887b33180a57604779f6ed7f696644b0d79dfea63c",
+  "theory_sha256": "31ac3d409dd3e8620be01923283512f83dc537e5a3b038dac1ce2246da50e148",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "parent_result_sha256": "c474027c00e88917d3d06b2aeaa3968de94484d2bb5238d962572ff1ce1f1d4a",
+  "original_acquisitions_previously_registered": 18,
+  "original_acquisitions_previously_replayed_R55": 4,
+  "new_real_measurements": 0,
+  "new_independent_calibrations": 0,
+  "circuits_sha256": "bbaa2110f7613be0128a2b33894eb7df6379542d66792ef232c1a9208c161923",
+  "exact_integer_moment_groups": 520,
+  "groups_by_points": {
+    "3": 8,
+    "4": 512
+  },
+  "reference_or_raster_columns_max_residual": 6.245004513516506e-17,
+  "replayed_fixed_group_lower_nm": -5.123587575165854,
+  "dual_nnz": 0,
+  "dual_sha256": "14be897f5b06fd7fadbb24dedb462071963e03316a647c3f31bf75c0a9f28921",
+  "inner_primal_fallback_sha256": "8e9c98add21030e818ac9b191c85ef972888db2a2ba8714d2b96440b581d612d",
+  "replayed_original_readout_and_curvature": {
+    "p95_nm": [
+      3.75402570565515,
+      0.6400594736018811
+    ],
+    "maximum_original_errors_nm": [
+      0.2,
+      0.1,
+      0.1
+    ],
+    "maximum_continuous_curvature_bounds_nm_inverse": [
+      0.0017408,
+      0.004479644444444444
+    ]
+  },
+  "outer_cover_inherited_nm": [
+    [
+      2.9459799822781156,
+      4.592605894268206
+    ],
+    [
+      -0.09715522614323488,
+      1.4522538179740512
+    ]
+  ]
+}
