@@ -1,0 +1,97 @@
+{
+  "round": "round-49",
+  "protocol_sha256": "eab50ba31dba66b4ae3142b6673d4f7c9aa5095daf3cf20445cfc393201ceee6",
+  "script_sha256": "aabf50e9842f794113dd17ae054d4ce11afd069b7c5c299b1d257ebe31189972",
+  "source": {
+    "doi": "10.5281/zenodo.7297897",
+    "archive_sha256": "18483ee6bafc17539692734719b6f4a5a350671acae76918e35cb6a93d969c98",
+    "archive_md5": "9a6becf4dbba6a24e7ff9142daa02479",
+    "full_registered_records": 192,
+    "xl80_registered_records": 12,
+    "taylor_hobson_unscored_records": 180,
+    "original_record_ids_sha256": "d2fd6a12736e1a79a7ac50d307c7986a94eec5aac232b2686639a1bd3bd17305",
+    "device_sessions_scored": 1,
+    "timestamp_zone": "not specified in RTX",
+    "physical_step_heights_verified_by": "same independently sensed Renishaw XL-80 displacement",
+    "per_file_absolute_uncertainty_available": false
+  },
+  "control": {
+    "1": {
+      "height_error_nm": -1.0658141036401503e-14,
+      "clipped_steps": 2
+    },
+    "-1": {
+      "height_error_nm": 3.552713678800501e-15,
+      "clipped_steps": 2
+    }
+  },
+  "planned_step_slots": 96,
+  "step_dispositions": {
+    "scored": 96
+  },
+  "record_dispositions": {
+    "eligible": 12
+  },
+  "table_sha256": {
+    "records.csv": "40de022188ef5f640dd59725348a005dcd7d70487c952f1eab1de939ca726e0e",
+    "steps.csv": "e0fca4c789347e645dbb916fd3ffa16df7852e38a8e7acd2a53f7e9a9ceb8ead",
+    "holdout.csv": "3a6150688519977c3f60c0b28ceccd528a6baf22a43c216d4f92c28ef26a78ac"
+  },
+  "comparison": {
+    "state": "scored",
+    "intercept_nm": 2.7630196363570576,
+    "slope": 0.9906212040361886,
+    "training_records": 6,
+    "training_r2": 0.9999999591308539,
+    "all_eligible_depths": {
+      "depths": 6,
+      "delta_mse_nm2": 31.232436275991393,
+      "late_reference_scenario_nm": 19,
+      "delta_mse_scenario_nm2": [
+        -136.06179752896588,
+        198.5266700809487
+      ],
+      "affine": {
+        "rmse_nm": 5.837823389101646,
+        "max_absolute_error_nm": 9.106541940533134,
+        "rmse_scenario_nm": [
+          0.0,
+          24.194660640197693
+        ]
+      },
+      "per_depth": {
+        "rmse_nm": 1.6875264875997766,
+        "max_absolute_error_nm": 3.594295101996977,
+        "rmse_scenario_nm": [
+          0.0,
+          20.165503345125213
+        ]
+      }
+    },
+    "two_smallest_depths": {
+      "depths": 2,
+      "delta_mse_nm2": 7.720949963830649,
+      "late_reference_scenario_nm": 19,
+      "delta_mse_scenario_nm2": [
+        -91.01316505144537,
+        106.45506497910667
+      ],
+      "affine": {
+        "rmse_nm": 3.1287596236858595,
+        "max_absolute_error_nm": 4.360248969433769,
+        "rmse_scenario_nm": [
+          0.0,
+          21.631793165246265
+        ]
+      },
+      "per_depth": {
+        "rmse_nm": 1.4381191949821939,
+        "max_absolute_error_nm": 1.4793212061160261,
+        "rmse_scenario_nm": [
+          0.0,
+          20.437554070810368
+        ]
+      }
+    }
+  }
+}
