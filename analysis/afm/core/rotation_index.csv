@@ -1,0 +1,709 @@
+original_id,instrument_reported_rotation_deg,n_rotation_fields,channel,direction,in_r39_comparison,instrument_leveling_label
+map_0000,0.0,1,Height Sensor,BACKWARD,False,None
+map_0001,0.0,1,Height Sensor,FORWARD,False,None
+map_0002,0.0,1,Height,BACKWARD,False,None
+map_0003,0.0,1,Height,FORWARD,False,None
+map_0004,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0005,0.0,1,Deflection Signal,FORWARD,False,None
+map_0006,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0007,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0008,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0009,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0010,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0011,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0012,0.0,1,Height Sensor,BACKWARD,False,None
+map_0013,0.0,1,Height Sensor,FORWARD,False,None
+map_0014,0.0,1,Height,BACKWARD,False,None
+map_0015,0.0,1,Height,FORWARD,False,None
+map_0016,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0017,0.0,1,Deflection Signal,FORWARD,False,None
+map_0018,0.0,1,Height Sensor,BACKWARD,False,None
+map_0019,0.0,1,Height Sensor,FORWARD,False,None
+map_0020,0.0,1,Height,BACKWARD,False,None
+map_0021,0.0,1,Height,FORWARD,False,None
+map_0022,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0023,0.0,1,Deflection Signal,FORWARD,False,None
+map_0024,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0025,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0026,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0027,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0028,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0029,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0030,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0031,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0032,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0033,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0034,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0035,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0036,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0037,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0038,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0039,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0040,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0041,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0042,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0043,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0044,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0045,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0046,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0047,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0048,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0049,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0050,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0051,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0052,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0053,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0054,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0055,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0056,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0057,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0058,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0059,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0060,0.0,1,Height Sensor,BACKWARD,False,None
+map_0061,0.0,1,Height Sensor,FORWARD,False,None
+map_0062,0.0,1,Height,BACKWARD,False,None
+map_0063,0.0,1,Height,FORWARD,False,None
+map_0064,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0065,0.0,1,Deflection Signal,FORWARD,False,None
+map_0066,0.0,1,Height Sensor,BACKWARD,False,None
+map_0067,0.0,1,Height Sensor,FORWARD,False,None
+map_0068,0.0,1,Height,BACKWARD,False,None
+map_0069,0.0,1,Height,FORWARD,False,None
+map_0070,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0071,0.0,1,Deflection Signal,FORWARD,False,None
+map_0072,0.0,1,Height Sensor,BACKWARD,False,None
+map_0073,0.0,1,Height Sensor,FORWARD,False,None
+map_0074,0.0,1,Height,BACKWARD,False,None
+map_0075,0.0,1,Height,FORWARD,False,None
+map_0076,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0077,0.0,1,Deflection Signal,FORWARD,False,None
+map_0078,0.0,1,Height Sensor,BACKWARD,False,None
+map_0079,0.0,1,Height Sensor,FORWARD,False,None
+map_0080,0.0,1,Height,BACKWARD,False,None
+map_0081,0.0,1,Height,FORWARD,False,None
+map_0082,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0083,0.0,1,Deflection Signal,FORWARD,False,None
+map_0084,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0085,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0086,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0087,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0088,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0089,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0090,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0091,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0092,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0093,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0094,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0095,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0096,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0097,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0098,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0099,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0100,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0101,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0102,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0103,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0104,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0105,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0106,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0107,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0108,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0109,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0110,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0111,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0112,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0113,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0114,0.0,1,Height Sensor,BACKWARD,False,None
+map_0115,0.0,1,Height Sensor,FORWARD,False,None
+map_0116,0.0,1,Height,BACKWARD,False,None
+map_0117,0.0,1,Height,FORWARD,False,None
+map_0118,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0119,0.0,1,Deflection Signal,FORWARD,False,None
+map_0120,0.0,1,Height Sensor,BACKWARD,False,None
+map_0121,0.0,1,Height Sensor,FORWARD,False,None
+map_0122,0.0,1,Height,BACKWARD,False,None
+map_0123,0.0,1,Height,FORWARD,False,None
+map_0124,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0125,0.0,1,Deflection Signal,FORWARD,False,None
+map_0126,0.0,1,Height Sensor,BACKWARD,False,None
+map_0127,0.0,1,Height Sensor,FORWARD,False,None
+map_0128,0.0,1,Height,BACKWARD,False,None
+map_0129,0.0,1,Height,FORWARD,False,None
+map_0130,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0131,0.0,1,Deflection Signal,FORWARD,False,None
+map_0132,0.0,1,Height Sensor,BACKWARD,False,None
+map_0133,0.0,1,Height Sensor,FORWARD,False,None
+map_0134,0.0,1,Height,BACKWARD,False,None
+map_0135,0.0,1,Height,FORWARD,False,None
+map_0136,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0137,0.0,1,Deflection Signal,FORWARD,False,None
+map_0138,0.0,1,Height Sensor,BACKWARD,False,None
+map_0139,0.0,1,Height Sensor,FORWARD,False,None
+map_0140,0.0,1,Height,BACKWARD,False,None
+map_0141,0.0,1,Height,FORWARD,False,None
+map_0142,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0143,0.0,1,Deflection Signal,FORWARD,False,None
+map_0144,0.0,1,Height Sensor,BACKWARD,False,None
+map_0145,0.0,1,Height Sensor,FORWARD,False,None
+map_0146,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0147,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0148,0.0,1,Deflection Signal,BACKWARD,False,1D AC only
+map_0149,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0150,0.0,1,Height Sensor,BACKWARD,False,None
+map_0151,0.0,1,Height Sensor,FORWARD,False,None
+map_0152,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0153,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0154,0.0,1,Deflection Signal,BACKWARD,False,1D AC only
+map_0155,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0156,0.0,1,Height Sensor,BACKWARD,False,None
+map_0157,0.0,1,Height Sensor,FORWARD,False,None
+map_0158,0.0,1,Height,BACKWARD,False,1D Bow Remove
+map_0159,0.0,1,Height,FORWARD,False,1D Bow Remove
+map_0160,0.0,1,Deflection Signal,BACKWARD,False,1D AC only
+map_0161,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0162,0.0,1,Height Sensor,BACKWARD,False,2D Plane fit
+map_0163,0.0,1,Height Sensor,FORWARD,False,2D Plane fit
+map_0164,0.0,1,Height,BACKWARD,False,2D Plane fit
+map_0165,0.0,1,Height,FORWARD,False,2D Plane fit
+map_0166,0.0,1,Deflection Signal,BACKWARD,False,2D Plane fit
+map_0167,0.0,1,Deflection Signal,FORWARD,False,2D Plane fit
+map_0168,0.0,1,Height Sensor,BACKWARD,False,None
+map_0169,0.0,1,Height Sensor,FORWARD,False,None
+map_0170,0.0,1,Height,BACKWARD,False,None
+map_0171,0.0,1,Height,FORWARD,False,None
+map_0172,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0173,0.0,1,Deflection Signal,FORWARD,False,None
+map_0174,0.0,1,Height Sensor,BACKWARD,False,None
+map_0175,0.0,1,Height Sensor,FORWARD,False,None
+map_0176,0.0,1,Height,BACKWARD,False,None
+map_0177,0.0,1,Height,FORWARD,False,None
+map_0178,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0179,0.0,1,Deflection Signal,FORWARD,False,None
+map_0180,0.0,1,Height Sensor,BACKWARD,False,None
+map_0181,0.0,1,Height Sensor,FORWARD,False,None
+map_0182,0.0,1,Tapping Amplitude,BACKWARD,False,None
+map_0183,0.0,1,Tapping Amplitude,FORWARD,False,None
+map_0184,0.0,1,Tapping Phase,BACKWARD,False,None
+map_0185,0.0,1,Tapping Phase,FORWARD,False,None
+map_0186,0.0,1,Height Sensor,BACKWARD,False,None
+map_0187,0.0,1,Height Sensor,FORWARD,False,None
+map_0188,0.0,1,Tapping Amplitude,BACKWARD,False,None
+map_0189,0.0,1,Tapping Amplitude,FORWARD,False,None
+map_0190,0.0,1,Tapping Phase,BACKWARD,False,None
+map_0191,0.0,1,Tapping Phase,FORWARD,False,None
+map_0192,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0193,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0194,0.0,1,Tapping Amplitude,BACKWARD,False,1D Line Fit
+map_0195,0.0,1,Tapping Amplitude,FORWARD,False,1D Line Fit
+map_0196,0.0,1,Tapping Phase,BACKWARD,False,1D Line Fit
+map_0197,0.0,1,Tapping Phase,FORWARD,False,1D Line Fit
+map_0198,0.0,1,Height Sensor,BACKWARD,False,1D Bow Remove
+map_0199,0.0,1,Height Sensor,FORWARD,False,1D Bow Remove
+map_0200,0.0,1,Tapping Amplitude,BACKWARD,False,None
+map_0201,0.0,1,Tapping Amplitude,FORWARD,False,None
+map_0202,0.0,1,Tapping Phase,BACKWARD,False,None
+map_0203,0.0,1,Tapping Phase,FORWARD,False,None
+map_0204,0.0,1,Height Sensor,BACKWARD,False,2D AC only
+map_0205,0.0,1,Height Sensor,FORWARD,False,2D AC only
+map_0206,0.0,1,Tapping Amplitude,BACKWARD,False,2D AC only
+map_0207,0.0,1,Tapping Amplitude,FORWARD,False,2D AC only
+map_0208,0.0,1,Tapping Phase,BACKWARD,False,2D AC only
+map_0209,0.0,1,Tapping Phase,FORWARD,False,2D AC only
+map_0210,0.0,1,Height Sensor,BACKWARD,False,None
+map_0211,0.0,1,Height Sensor,FORWARD,False,None
+map_0212,0.0,1,Height,BACKWARD,False,None
+map_0213,0.0,1,Height,FORWARD,False,None
+map_0214,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0215,0.0,1,Deflection Signal,FORWARD,False,None
+map_0216,0.0,1,Height Sensor,BACKWARD,False,None
+map_0217,0.0,1,Height Sensor,FORWARD,False,None
+map_0218,0.0,1,Tapping Amplitude,BACKWARD,False,None
+map_0219,0.0,1,Tapping Amplitude,FORWARD,False,None
+map_0220,0.0,1,Tapping Phase,BACKWARD,False,None
+map_0221,0.0,1,Tapping Phase,FORWARD,False,None
+map_0222,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0223,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0224,0.0,1,Tapping Amplitude,BACKWARD,False,1D Line Fit
+map_0225,0.0,1,Tapping Amplitude,FORWARD,False,1D Line Fit
+map_0226,0.0,1,Tapping Phase,BACKWARD,False,1D Line Fit
+map_0227,0.0,1,Tapping Phase,FORWARD,False,1D Line Fit
+map_0228,0.0,1,Height Sensor,BACKWARD,False,None
+map_0229,0.0,1,Height Sensor,FORWARD,False,None
+map_0230,0.0,1,Height,BACKWARD,False,None
+map_0231,0.0,1,Height,FORWARD,False,None
+map_0232,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0233,0.0,1,Deflection Signal,FORWARD,False,None
+map_0234,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0235,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0236,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0237,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0238,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0239,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0240,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0241,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0242,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0243,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0244,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0245,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0246,0.0,1,Height Sensor,BACKWARD,True,1D Line Fit
+map_0247,0.0,1,Height Sensor,FORWARD,True,1D Line Fit
+map_0248,0.0,1,Height,BACKWARD,True,1D Line Fit
+map_0249,0.0,1,Height,FORWARD,True,1D Line Fit
+map_0250,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0251,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0252,0.0,1,Height Sensor,BACKWARD,True,1D Line Fit
+map_0253,0.0,1,Height Sensor,FORWARD,True,1D Line Fit
+map_0254,0.0,1,Height,BACKWARD,True,1D Line Fit
+map_0255,0.0,1,Height,FORWARD,True,1D Line Fit
+map_0256,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0257,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0258,0.0,1,Height Sensor,BACKWARD,True,1D Bow Remove
+map_0259,0.0,1,Height Sensor,FORWARD,True,1D Bow Remove
+map_0260,0.0,1,Height,BACKWARD,True,1D Bow Remove
+map_0261,0.0,1,Height,FORWARD,True,1D Bow Remove
+map_0262,0.0,1,Deflection Signal,BACKWARD,False,1D Bow Remove
+map_0263,0.0,1,Deflection Signal,FORWARD,False,1D Bow Remove
+map_0264,0.0,1,Height Sensor,BACKWARD,False,1D Bow Remove
+map_0265,0.0,1,Height Sensor,FORWARD,False,1D Bow Remove
+map_0266,0.0,1,Height,BACKWARD,False,1D Bow Remove
+map_0267,0.0,1,Height,FORWARD,False,1D Bow Remove
+map_0268,0.0,1,Deflection Signal,BACKWARD,False,1D Bow Remove
+map_0269,0.0,1,Deflection Signal,FORWARD,False,1D Bow Remove
+map_0270,0.0,1,Height Sensor,BACKWARD,True,1D Line Fit
+map_0271,0.0,1,Height Sensor,FORWARD,True,1D Line Fit
+map_0272,0.0,1,Height,BACKWARD,True,1D Line Fit
+map_0273,0.0,1,Height,FORWARD,True,1D Line Fit
+map_0274,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0275,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0276,0.0,1,Height Sensor,BACKWARD,True,1D Line Fit
+map_0277,0.0,1,Height Sensor,FORWARD,True,1D Line Fit
+map_0278,0.0,1,Height,BACKWARD,True,1D Line Fit
+map_0279,0.0,1,Height,FORWARD,True,1D Line Fit
+map_0280,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0281,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0282,0.0,1,Height Sensor,BACKWARD,True,1D Line Fit
+map_0283,0.0,1,Height Sensor,FORWARD,True,1D Line Fit
+map_0284,0.0,1,Height,BACKWARD,True,1D Line Fit
+map_0285,0.0,1,Height,FORWARD,True,1D Line Fit
+map_0286,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0287,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0288,0.0,1,Height Sensor,BACKWARD,True,1D Line Fit
+map_0289,0.0,1,Height Sensor,FORWARD,True,1D Line Fit
+map_0290,0.0,1,Height,BACKWARD,True,1D Line Fit
+map_0291,0.0,1,Height,FORWARD,True,1D Line Fit
+map_0292,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0293,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0294,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0295,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0296,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0297,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0298,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0299,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0300,0.0,1,Height Sensor,BACKWARD,True,1D Line Fit
+map_0301,0.0,1,Height Sensor,FORWARD,True,1D Line Fit
+map_0302,0.0,1,Height,BACKWARD,True,1D Line Fit
+map_0303,0.0,1,Height,FORWARD,True,1D Line Fit
+map_0304,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0305,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0306,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0307,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0308,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0309,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0310,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0311,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0312,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0313,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0314,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0315,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0316,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0317,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0318,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0319,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0320,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0321,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0322,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0323,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0324,0.0,1,Height Sensor,BACKWARD,False,None
+map_0325,0.0,1,Height Sensor,FORWARD,False,None
+map_0326,0.0,1,Height,BACKWARD,False,None
+map_0327,0.0,1,Height,FORWARD,False,None
+map_0328,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0329,0.0,1,Deflection Signal,FORWARD,False,None
+map_0330,0.0,1,Height Sensor,BACKWARD,False,None
+map_0331,0.0,1,Height Sensor,FORWARD,False,None
+map_0332,0.0,1,Height,BACKWARD,False,None
+map_0333,0.0,1,Height,FORWARD,False,None
+map_0334,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0335,0.0,1,Deflection Signal,FORWARD,False,None
+map_0336,0.0,1,Height Sensor,BACKWARD,False,None
+map_0337,0.0,1,Height Sensor,FORWARD,False,None
+map_0338,0.0,1,Height,BACKWARD,False,None
+map_0339,0.0,1,Height,FORWARD,False,None
+map_0340,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0341,0.0,1,Deflection Signal,FORWARD,False,None
+map_0342,0.0,1,Height Sensor,BACKWARD,True,None
+map_0343,0.0,1,Height Sensor,FORWARD,True,None
+map_0344,0.0,1,Height,BACKWARD,True,None
+map_0345,0.0,1,Height,FORWARD,True,None
+map_0346,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0347,0.0,1,Deflection Signal,FORWARD,False,None
+map_0348,0.0,1,Height Sensor,BACKWARD,True,None
+map_0349,0.0,1,Height Sensor,FORWARD,True,None
+map_0350,0.0,1,Height,BACKWARD,True,None
+map_0351,0.0,1,Height,FORWARD,True,None
+map_0352,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0353,0.0,1,Deflection Signal,FORWARD,False,None
+map_0354,0.0,1,Height Sensor,BACKWARD,True,None
+map_0355,0.0,1,Height Sensor,FORWARD,True,None
+map_0356,0.0,1,Height,BACKWARD,True,None
+map_0357,0.0,1,Height,FORWARD,True,None
+map_0358,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0359,0.0,1,Deflection Signal,FORWARD,False,None
+map_0360,0.0,1,Height Sensor,BACKWARD,True,None
+map_0361,0.0,1,Height Sensor,FORWARD,True,None
+map_0362,0.0,1,Height,BACKWARD,True,None
+map_0363,0.0,1,Height,FORWARD,True,None
+map_0364,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0365,0.0,1,Deflection Signal,FORWARD,False,None
+map_0366,0.0,1,Height Sensor,BACKWARD,False,None
+map_0367,0.0,1,Height Sensor,FORWARD,False,None
+map_0368,0.0,1,Height,BACKWARD,False,None
+map_0369,0.0,1,Height,FORWARD,False,None
+map_0370,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0371,0.0,1,Deflection Signal,FORWARD,False,None
+map_0372,0.0,1,Height Sensor,BACKWARD,True,None
+map_0373,0.0,1,Height Sensor,FORWARD,True,None
+map_0374,0.0,1,Height,BACKWARD,True,None
+map_0375,0.0,1,Height,FORWARD,True,None
+map_0376,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0377,0.0,1,Deflection Signal,FORWARD,False,None
+map_0378,0.0,1,Height Sensor,BACKWARD,True,None
+map_0379,0.0,1,Height Sensor,FORWARD,True,None
+map_0380,0.0,1,Height,BACKWARD,True,None
+map_0381,0.0,1,Height,FORWARD,True,None
+map_0382,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0383,0.0,1,Deflection Signal,FORWARD,False,None
+map_0384,0.0,1,Height Sensor,BACKWARD,True,None
+map_0385,0.0,1,Height Sensor,FORWARD,True,None
+map_0386,0.0,1,Height,BACKWARD,True,None
+map_0387,0.0,1,Height,FORWARD,True,None
+map_0388,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0389,0.0,1,Deflection Signal,FORWARD,False,None
+map_0390,0.0,1,Height Sensor,BACKWARD,False,None
+map_0391,0.0,1,Height Sensor,FORWARD,False,None
+map_0392,0.0,1,Height,BACKWARD,False,None
+map_0393,0.0,1,Height,FORWARD,False,None
+map_0394,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0395,0.0,1,Deflection Signal,FORWARD,False,None
+map_0396,0.0,1,Height Sensor,BACKWARD,True,None
+map_0397,0.0,1,Height Sensor,FORWARD,True,None
+map_0398,0.0,1,Height,BACKWARD,True,None
+map_0399,0.0,1,Height,FORWARD,True,None
+map_0400,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0401,0.0,1,Deflection Signal,FORWARD,False,None
+map_0402,0.0,1,Height Sensor,BACKWARD,False,None
+map_0403,0.0,1,Height Sensor,FORWARD,False,None
+map_0404,0.0,1,Height,BACKWARD,False,None
+map_0405,0.0,1,Height,FORWARD,False,None
+map_0406,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0407,0.0,1,Deflection Signal,FORWARD,False,None
+map_0408,0.0,1,Height Sensor,BACKWARD,True,None
+map_0409,0.0,1,Height Sensor,FORWARD,True,None
+map_0410,0.0,1,Height,BACKWARD,True,None
+map_0411,0.0,1,Height,FORWARD,True,None
+map_0412,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0413,0.0,1,Deflection Signal,FORWARD,False,None
+map_0414,0.0,1,Height Sensor,BACKWARD,False,None
+map_0415,0.0,1,Height Sensor,FORWARD,False,None
+map_0416,0.0,1,Height,BACKWARD,False,None
+map_0417,0.0,1,Height,FORWARD,False,None
+map_0418,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0419,0.0,1,Deflection Signal,FORWARD,False,None
+map_0420,0.0,1,Height Sensor,BACKWARD,True,None
+map_0421,0.0,1,Height Sensor,FORWARD,True,None
+map_0422,0.0,1,Height,BACKWARD,True,None
+map_0423,0.0,1,Height,FORWARD,True,None
+map_0424,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0425,0.0,1,Deflection Signal,FORWARD,False,None
+map_0426,0.0,1,Height Sensor,BACKWARD,False,None
+map_0427,0.0,1,Height Sensor,FORWARD,False,None
+map_0428,0.0,1,Height,BACKWARD,False,None
+map_0429,0.0,1,Height,FORWARD,False,None
+map_0430,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0431,0.0,1,Deflection Signal,FORWARD,False,None
+map_0432,0.0,1,Height Sensor,BACKWARD,False,None
+map_0433,0.0,1,Height Sensor,FORWARD,False,None
+map_0434,0.0,1,Height,BACKWARD,False,None
+map_0435,0.0,1,Height,FORWARD,False,None
+map_0436,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0437,0.0,1,Deflection Signal,FORWARD,False,None
+map_0438,0.0,1,Height Sensor,BACKWARD,False,None
+map_0439,0.0,1,Height Sensor,FORWARD,False,None
+map_0440,0.0,1,Height,BACKWARD,False,None
+map_0441,0.0,1,Height,FORWARD,False,None
+map_0442,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0443,0.0,1,Deflection Signal,FORWARD,False,None
+map_0444,0.0,1,Height Sensor,BACKWARD,False,None
+map_0445,0.0,1,Height Sensor,FORWARD,False,None
+map_0446,0.0,1,Height,BACKWARD,False,None
+map_0447,0.0,1,Height,FORWARD,False,None
+map_0448,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0449,0.0,1,Deflection Signal,FORWARD,False,None
+map_0450,0.0,1,Height Sensor,BACKWARD,False,None
+map_0451,0.0,1,Height Sensor,FORWARD,False,None
+map_0452,0.0,1,Height,BACKWARD,False,None
+map_0453,0.0,1,Height,FORWARD,False,None
+map_0454,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0455,0.0,1,Deflection Signal,FORWARD,False,None
+map_0456,0.0,1,Height Sensor,BACKWARD,False,None
+map_0457,0.0,1,Height Sensor,FORWARD,False,None
+map_0458,0.0,1,Height,BACKWARD,False,None
+map_0459,0.0,1,Height,FORWARD,False,None
+map_0460,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0461,0.0,1,Deflection Signal,FORWARD,False,None
+map_0462,0.0,1,Height Sensor,BACKWARD,False,None
+map_0463,0.0,1,Height Sensor,FORWARD,False,None
+map_0464,0.0,1,Height,BACKWARD,False,None
+map_0465,0.0,1,Height,FORWARD,False,None
+map_0466,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0467,0.0,1,Deflection Signal,FORWARD,False,None
+map_0468,0.0,1,Height Sensor,BACKWARD,False,None
+map_0469,0.0,1,Height Sensor,FORWARD,False,None
+map_0470,0.0,1,Height,BACKWARD,False,None
+map_0471,0.0,1,Height,FORWARD,False,None
+map_0472,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0473,0.0,1,Deflection Signal,FORWARD,False,None
+map_0474,0.0,1,Height Sensor,BACKWARD,False,None
+map_0475,0.0,1,Height Sensor,FORWARD,False,None
+map_0476,0.0,1,Height,BACKWARD,False,None
+map_0477,0.0,1,Height,FORWARD,False,None
+map_0478,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0479,0.0,1,Deflection Signal,FORWARD,False,None
+map_0480,0.0,1,Height Sensor,BACKWARD,False,None
+map_0481,0.0,1,Height Sensor,FORWARD,False,None
+map_0482,0.0,1,Height,BACKWARD,False,None
+map_0483,0.0,1,Height,FORWARD,False,None
+map_0484,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0485,0.0,1,Deflection Signal,FORWARD,False,None
+map_0486,0.0,1,Height Sensor,BACKWARD,False,None
+map_0487,0.0,1,Height Sensor,FORWARD,False,None
+map_0488,0.0,1,Height,BACKWARD,False,None
+map_0489,0.0,1,Height,FORWARD,False,None
+map_0490,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0491,0.0,1,Deflection Signal,FORWARD,False,None
+map_0492,0.0,1,Height Sensor,BACKWARD,False,None
+map_0493,0.0,1,Height Sensor,FORWARD,False,None
+map_0494,0.0,1,Height,BACKWARD,False,None
+map_0495,0.0,1,Height,FORWARD,False,None
+map_0496,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0497,0.0,1,Deflection Signal,FORWARD,False,None
+map_0498,0.0,1,Height Sensor,BACKWARD,False,None
+map_0499,0.0,1,Height Sensor,FORWARD,False,None
+map_0500,0.0,1,Height,BACKWARD,False,None
+map_0501,0.0,1,Height,FORWARD,False,None
+map_0502,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0503,0.0,1,Deflection Signal,FORWARD,False,None
+map_0504,0.0,1,Height Sensor,BACKWARD,False,None
+map_0505,0.0,1,Height Sensor,FORWARD,False,None
+map_0506,0.0,1,Height,BACKWARD,False,None
+map_0507,0.0,1,Height,FORWARD,False,None
+map_0508,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0509,0.0,1,Deflection Signal,FORWARD,False,None
+map_0510,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0511,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0512,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0513,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0514,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0515,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0516,0.0,1,Deflection Signal,FORWARD,False,None
+map_0517,0.0,1,Height,BACKWARD,False,None
+map_0518,0.0,1,Height,FORWARD,False,None
+map_0519,0.0,1,Height Sensor,BACKWARD,False,None
+map_0520,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0521,0.0,1,Height Sensor,FORWARD,False,None
+map_0522,0.0,1,Height Sensor,BACKWARD,False,None
+map_0523,0.0,1,Height Sensor,FORWARD,False,None
+map_0524,0.0,1,Height,BACKWARD,False,None
+map_0525,0.0,1,Height,FORWARD,False,None
+map_0526,0.0,1,Deflection Signal,BACKWARD,False,None
+map_0527,0.0,1,Deflection Signal,FORWARD,False,None
+map_0528,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0529,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0530,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0531,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0532,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0533,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0534,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0535,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0536,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0537,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0538,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0539,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0540,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0541,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0542,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0543,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0544,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0545,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0546,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0547,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0548,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0549,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0550,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0551,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0552,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0553,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0554,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0555,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0556,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0557,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0558,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0559,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0560,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0561,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0562,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0563,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0564,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0565,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0566,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0567,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0568,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0569,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0570,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0571,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0572,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0573,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0574,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0575,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0576,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0577,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0578,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0579,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0580,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0581,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0582,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0583,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0584,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0585,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0586,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0587,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0588,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0589,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0590,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0591,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0592,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0593,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0594,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0595,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0596,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0597,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0598,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0599,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0600,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0601,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0602,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0603,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0604,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0605,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0606,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0607,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0608,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0609,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0610,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0611,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0612,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0613,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0614,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0615,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0616,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0617,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0618,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0619,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0620,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0621,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0622,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0623,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0624,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0625,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0626,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0627,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0628,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0629,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0630,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0631,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0632,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0633,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0634,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0635,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0636,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0637,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0638,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0639,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0640,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0641,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0642,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0643,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0644,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0645,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0646,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0647,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0648,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0649,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0650,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0651,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0652,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0653,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0654,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0655,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0656,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0657,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0658,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0659,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0660,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0661,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0662,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0663,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0664,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0665,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0666,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0667,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0668,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0669,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0670,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0671,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0672,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0673,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0674,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0675,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0676,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0677,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0678,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0679,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0680,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0681,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0682,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0683,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0684,0.0,1,Height Sensor,BACKWARD,False,1D Bow Remove
+map_0685,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0686,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0687,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0688,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0689,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0690,0.0,1,Height Sensor,BACKWARD,False,1D Bow Remove
+map_0691,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0692,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0693,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0694,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0695,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0696,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0697,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0698,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0699,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0700,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0701,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit
+map_0702,0.0,1,Height Sensor,BACKWARD,False,1D Line Fit
+map_0703,0.0,1,Height Sensor,FORWARD,False,1D Line Fit
+map_0704,0.0,1,Height,BACKWARD,False,1D Line Fit
+map_0705,0.0,1,Height,FORWARD,False,1D Line Fit
+map_0706,0.0,1,Deflection Signal,BACKWARD,False,1D Line Fit
+map_0707,0.0,1,Deflection Signal,FORWARD,False,1D Line Fit

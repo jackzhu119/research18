@@ -1,0 +1,217 @@
+{
+  "angle_examples_are_synthetic": true,
+  "continuous_aperture_moment_nm2": 6025.0,
+  "grid_pitch_nm": 19.53125,
+  "curvature_bound_scenario_per_nm": 0.001,
+  "geometry": [
+    {
+      "angle_deg": 90,
+      "missing_antipodal_pixels": false,
+      "disk_pixels": 29,
+      "annulus_pixels": 92,
+      "pixel_moments_nm_nm2": {
+        "first": [
+          -2.886579864025407e-15,
+          0.0
+        ],
+        "second": [
+          [
+            6121.245102546383,
+            -1.4210854715202004e-14
+          ],
+          [
+            -1.4210854715202004e-14,
+            6121.245102546383
+          ]
+        ]
+      },
+      "continuous_quadratic_moment_nm2": 0.0,
+      "discrete_quadratic_moment_nm2": -1.4210854715202004e-14,
+      "max_two_scan_difference_nm": 1.8474111129762605e-13,
+      "discrete_depth_change_nm": -1.4210854715202004e-17,
+      "bilinear_continuous_ring_depth_change_nm": -8.881784197001252e-16,
+      "nominal_gauge_omitted_depth_error_nm": -1.7763568394002505e-15,
+      "anchored_depth_error_nm": -1.7763568394002505e-15,
+      "axis_anchor_response_nm2": 0.0,
+      "optimal_anchor_abs_response_nm2": 12207.03125,
+      "anchor_effect_on_depth": -1.1641532182693482e-18,
+      "declared_anchor_error_nm": 0.25,
+      "propagated_anchor_error_nm": -2.9103830456733704e-19,
+      "sharp_continuous_diameter_nm": 0.0
+    },
+    {
+      "angle_deg": 89.5,
+      "missing_antipodal_pixels": false,
+      "disk_pixels": 29,
+      "annulus_pixels": 92,
+      "pixel_moments_nm_nm2": {
+        "first": [
+          6.661338147750939e-16,
+          3.552713678800501e-15
+        ],
+        "second": [
+          [
+            6121.7112501854,
+            53.41522871593513
+          ],
+          [
+            53.41522871593513,
+            6120.778954907366
+          ]
+        ]
+      },
+      "continuous_quadratic_moment_nm2": 52.57737637770273,
+      "discrete_quadratic_moment_nm2": -1.4210854715202004e-14,
+      "max_two_scan_difference_nm": 1.723066134218243e-13,
+      "discrete_depth_change_nm": -1.4087916015990354e-17,
+      "bilinear_continuous_ring_depth_change_nm": 0.052122527293013476,
+      "nominal_gauge_omitted_depth_error_nm": 0.0,
+      "anchored_depth_error_nm": 0.0,
+      "axis_anchor_response_nm2": 0.0,
+      "optimal_anchor_abs_response_nm2": 12206.101655007269,
+      "anchor_effect_on_depth": -1.1642418781079324e-18,
+      "declared_anchor_error_nm": 0.25,
+      "propagated_anchor_error_nm": -2.910604695269831e-19,
+      "sharp_continuous_diameter_nm": 0.10424505458603053
+    },
+    {
+      "angle_deg": 85,
+      "missing_antipodal_pixels": false,
+      "disk_pixels": 29,
+      "annulus_pixels": 102,
+      "pixel_moments_nm_nm2": {
+        "first": [
+          4.440892098500626e-16,
+          -3.552713678800501e-15
+        ],
+        "second": [
+          [
+            6117.53918566101,
+            -96.66835375156549
+          ],
+          [
+            -96.66835375156549,
+            6134.453955810963
+          ]
+        ]
+      },
+      "continuous_quadratic_moment_nm2": 525.1133500546403,
+      "discrete_quadratic_moment_nm2": 630.953392350581,
+      "max_two_scan_difference_nm": 1.7186252421197423e-13,
+      "discrete_depth_change_nm": 0.5803707486803322,
+      "bilinear_continuous_ring_depth_change_nm": 0.4830157533155992,
+      "nominal_gauge_omitted_depth_error_nm": -0.5803664127081767,
+      "anchored_depth_error_nm": 8.881784197001252e-16,
+      "axis_anchor_response_nm2": 0.0,
+      "optimal_anchor_abs_response_nm2": 12114.30513313115,
+      "anchor_effect_on_depth": 0.05208333333333335,
+      "declared_anchor_error_nm": 0.25,
+      "propagated_anchor_error_nm": 0.013020833333333337,
+      "sharp_continuous_diameter_nm": 0.9660315066311992
+    },
+    {
+      "angle_deg": 75,
+      "missing_antipodal_pixels": false,
+      "disk_pixels": 31,
+      "annulus_pixels": 104,
+      "pixel_moments_nm_nm2": {
+        "first": [
+          1.7763568394002505e-15,
+          0.0
+        ],
+        "second": [
+          [
+            6065.7887438826,
+            18.09158028224904
+          ],
+          [
+            18.09158028224904,
+            6056.0934952297375
+          ]
+        ]
+      },
+      "continuous_quadratic_moment_nm2": 1559.3847467426874,
+      "discrete_quadratic_moment_nm2": 1549.957210853941,
+      "max_two_scan_difference_nm": 1.7141843500212417e-13,
+      "discrete_depth_change_nm": 1.2312788060238709,
+      "bilinear_continuous_ring_depth_change_nm": 1.2387679967263967,
+      "nominal_gauge_omitted_depth_error_nm": -1.2312620521894875,
+      "anchored_depth_error_nm": 0.0,
+      "axis_anchor_response_nm2": 0.0,
+      "optimal_anchor_abs_response_nm2": 11389.315208645256,
+      "anchor_effect_on_depth": 0.13608870967741934,
+      "declared_anchor_error_nm": 0.25,
+      "propagated_anchor_error_nm": 0.034022177419354836,
+      "sharp_continuous_diameter_nm": 2.477535993452797
+    },
+    {
+      "angle_deg": 90,
+      "missing_antipodal_pixels": true,
+      "disk_pixels": 29,
+      "annulus_pixels": 90,
+      "pixel_moments_nm_nm2": {
+        "first": [
+          1.9984014443252818e-15,
+          -3.552713678800501e-15
+        ],
+        "second": [
+          [
+            6065.222495360393,
+            -211.92762586805554
+          ],
+          [
+            -211.92762586805554,
+            6065.222495360394
+          ]
+        ]
+      },
+      "continuous_quadratic_moment_nm2": 0.0,
+      "discrete_quadratic_moment_nm2": 211.92762586805554,
+      "max_two_scan_difference_nm": 1.8474111129762605e-13,
+      "discrete_depth_change_nm": 0.21192762586805555,
+      "bilinear_continuous_ring_depth_change_nm": -8.881784197001252e-16,
+      "nominal_gauge_omitted_depth_error_nm": -0.2119264629191786,
+      "anchored_depth_error_nm": -1.7763568394002505e-15,
+      "axis_anchor_response_nm2": 0.0,
+      "optimal_anchor_abs_response_nm2": 12207.03125,
+      "anchor_effect_on_depth": 0.01736111111111111,
+      "declared_anchor_error_nm": 0.25,
+      "propagated_anchor_error_nm": 0.004340277777777777,
+      "sharp_continuous_diameter_nm": 0.0
+    }
+  ],
+  "first_membership_boundary": {
+    "radius_boundary_nm": 140,
+    "smallest_abs_cosine_at_mask_boundary": 0.012912,
+    "deviation_from_90_deg_at_first_mask_boundary": 0.739823663246025,
+    "one_crossing_pixel_index": [
+      -4.0,
+      -6.0
+    ]
+  },
+  "sampling": {
+    "maximum_point_error_nm": 0.09536538012172713,
+    "point_interpolation_bound_nm": 0.095367431640625,
+    "continuous_depth_interpolation_error_nm": -0.000375147917492491,
+    "target_interpolation_bound_nm": 0.19073486328125,
+    "unseen_bump_sample_max_nm": 0.0,
+    "unseen_bump_analytic_depth_nm": -0.000413921144273546
+  },
+  "same_budget_check": {
+    "direct_target_nm": 0.3482257923512296,
+    "full_least_squares_target_nm": 0.348225792351227,
+    "absolute_difference_nm": 2.55351295663786e-15,
+    "remaining_nuisance_dimension": 3
+  },
+  "conditional_bow_removal_model": {
+    "modelled_bow_order_is_not_verified_from_flt_label": true,
+    "affine_quadratic_null_dimension": 6,
+    "two_quadratic_null_dimension": 9,
+    "mixed_orthogonal_max_projected_readout_nm": 2.5579538487363607e-13,
+    "mixed_orthogonal_hidden_continuous_depth_nm": 2.4956367132978974,
+    "diagonal_anchor_response_to_mixed_witness_nm": 0.0,
+    "raw_affine_y_anchor_recovered_depth_nm": 2.495636713297898,
+    "two_diagonal_affine_anchor_radius_nm": 90.76057905790759,
+    "two_diagonal_max_nondimensional_polynomial_moment_error": 5.551115123125783e-17
+  }
+}

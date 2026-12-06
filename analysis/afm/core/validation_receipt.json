@@ -1,0 +1,31 @@
+{
+  "objective": "AFM angular identifiability and minimum physical calibration for annular depth",
+  "completed_at_utc": "2026-12-06T07:40:34+00:00",
+  "analysis_state": "verified",
+  "history_receipts_verified": 49,
+  "history_unverified": [
+    "round-01",
+    "round-02"
+  ],
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "new_independent_sample_acquisitions": 0,
+  "original_eligibility_counterexample": {
+    "case_angle_deg": 89.5,
+    "initial_assertion": "all non-right-angle discrete moments must be nonzero",
+    "result": "rejected by perfectly reflected pixel mask and clarified by discrete moment formula"
+  },
+  "artifact_sha256": {
+    "overview.md": "2660b4411e52aa52aa3e23018d9b3d3fa6941926b18e51c15d9cbc6ee109d3bb",
+    "evidence_review.md": "dc16cd7e5488d1cd4a8ed36da51b17945535e75602387e50f6d288bba3f8b2bd",
+    "receipt_index.csv": "fcf6ca35b1eff289fb9f59d4b7a3e75ec95387d582b761d225166777ee57bb1c",
+    "theory.md": "2b43ce76b504e590c0eee7cf9488ac35b7381e3a079bd88db9ed2e5674926c51",
+    "validation_protocol.md": "288f831225aedefc6d7464418ca46509db0d454d9ac753d37144d2c9a34f87fb",
+    "angle_and_anchor.py": "19c674f74d9da599e5344d9ee864c8e08e217c66b1d3a93c04f3482815ef1515",
+    "archive_equivalence.py": "d2443ee261fda40e909c54d20c6cbd8cdd1780d100e3d828e06bf72c6b8c99a8",
+    "known_truth.json": "810b8c7926cdac77fc487d0a789f7b5194350f0f01482c9dc8d40a33c2c3bc85",
+    "real_data_validation.json": "f0f350c5d31a47271225c2ae209431007ef11b438da7fe53209be0bcc1b34e1d",
+    "rotation_index.csv": "082ed41cfdffd914631a45a9fa6d7f76df29ab31c00ca990cf6b5e050dc0a577",
+    "archive_witnesses.csv": "d08fc116d48d57e0579faeb6181ffb40ef1e8324c53eb42a5a2f7532e253ea7e",
+    "reused_exposures.csv": "51485a663c8bf643424408cfb845669766fa075b211f570d1d61c79e10fabf41"
+  }
+}
