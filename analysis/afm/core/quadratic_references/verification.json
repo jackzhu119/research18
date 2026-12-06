@@ -1,0 +1,16 @@
+{
+  "round": "round-55",
+  "state": "completed",
+  "started_at_utc": "2026-12-06T11:11:02+00:00",
+  "ended_at_utc": "2026-12-06T11:11:04+00:00",
+  "result_sha256": "34548ba73d366ee471e0defa3e7b93fc566ce219149878374f0e276f8eccd8a0",
+  "return_code": 0,
+  "program_sha256": "96e2a66c992d07cca647b5e992897b38b4a8dd38a18a308e08add02455afc2ca",
+  "protocol_sha256": "5eb19ea64a7fc3771b1ae05a24b0f1e83d6eb0f3aa50c1f91efbc15bcfb5685d",
+  "archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "source_acquisition_denominator": 18,
+  "replayed_acquisitions": 4,
+  "new_independent_references": 0,
+  "r39_sha256": "bc91b2ca981acec55a712bebcdd9b128d30da19169cda6a938b64b9aa94e0f5f",
+  "r41_sha256": "4ac3734c61d8f948293bedf770ad206e4ddba08859e1f20019bd68f383e9c6fe"
+}
