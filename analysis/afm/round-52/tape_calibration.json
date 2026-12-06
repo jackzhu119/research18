@@ -1,0 +1,76 @@
+{
+  "pieces": {
+    "TK1": {
+      "record_id": "multiprobe/TK1_tapes.csv",
+      "winding_from_marker_order": -1,
+      "dev_med_pairs_deg": [
+        49.68191485535686,
+        88.80226290738244,
+        39.10420433537451
+      ],
+      "angle_s2_s3_relative_s1_deg": [
+        49.687296094240544,
+        88.79688166849878
+      ],
+      "empirical_half_width_deg": [
+        0.5687039057594502,
+        0.4831183315012058
+      ],
+      "heldout_max_abs_deviation_deg": [
+        0.006671080953703494,
+        0.01769778177263106,
+        0.011843480764474406
+      ],
+      "max_abs_closure_deg": 0.018561230850791616,
+      "correlation_min": 0.9099127920227884,
+      "min_peak_gap": 0.8253080680756487,
+      "min_edge_dominance": 2.7950819672131146,
+      "marker_width_deg_min_max": [
+        8.783999999999999,
+        9.36
+      ],
+      "qualifying": false,
+      "flags": [
+        "turn_3_marker_shape",
+        "turn_6_marker_shape",
+        "turn_7_marker_shape",
+        "turn_9_marker_shape",
+        "turn_10_marker_shape"
+      ]
+    },
+    "TK2": {
+      "record_id": "multiprobe/TK2_tapes.csv",
+      "winding_from_marker_order": -1,
+      "dev_med_pairs_deg": [
+        49.83067825086318,
+        88.85343284258518,
+        39.02596183693548
+      ],
+      "angle_s2_s3_relative_s1_deg": [
+        49.829609169125334,
+        88.854501924323
+      ],
+      "empirical_half_width_deg": [
+        0.42639083087466223,
+        0.2945019243230144
+      ],
+      "heldout_max_abs_deviation_deg": [
+        0.0025297929225143886,
+        0.009133646986423627,
+        0.008842438107127235
+      ],
+      "max_abs_closure_deg": 0.0071432531298232784,
+      "correlation_min": 0.951486730283966,
+      "min_peak_gap": 0.8178407084736955,
+      "min_edge_dominance": 3.668276057938086,
+      "marker_width_deg_min_max": [
+        8.783999999999999,
+        9.216
+      ],
+      "qualifying": true,
+      "flags": []
+    }
+  },
+  "overlapping_probe_angle_ranges": true,
+  "eligible": false
+}

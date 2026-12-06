@@ -1,0 +1,20 @@
+{
+  "frozen_calibration_sha256": "1929a1790a0b36f151c546ed4a1d6f54d79d3c73515b7ca3f16ebe9477844f92",
+  "marker_qualification": {
+    "TK1": {
+      "original_marker_checks_failed": 5,
+      "original_failed_edges_inside_same_marker_count": 5,
+      "minimum_exterior_peak_ratio": 7.545454545454546,
+      "non_marker_flags": [],
+      "qualified": true
+    },
+    "TK2": {
+      "original_marker_checks_failed": 0,
+      "original_failed_edges_inside_same_marker_count": 0,
+      "minimum_exterior_peak_ratio": 13.74515761488796,
+      "non_marker_flags": [],
+      "qualified": true
+    }
+  },
+  "geometry_eligible": true
+}

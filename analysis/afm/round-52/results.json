@@ -1,0 +1,93 @@
+{
+  "round": "round-52",
+  "source_sha256": "e284745a50d6d43a972c1bb8c83000f7b2c38b3c9932315696300eff4eb271bf",
+  "source_md5": "273fd6535591242b7ec84013b2eace8b",
+  "r51_result_sha256": "bb628f262990e6a47598158a89f09586e8f720f633af6ea751a0928f744fc2e4",
+  "protocol_sha256": "3f0b804f0ca7c36ffb1d74a7405619c1f24e616e052a04c8c4fc57989864715f",
+  "script_sha256": "ced6e32cdacc124689170495e5649d0d3a2ec9cbf5aef880c224f7b2e28eb471",
+  "encoder_step_deg": 0.144,
+  "tape_control": {
+    "lag_max_abs_error_samples": 0.0018005545009032176,
+    "closure_samples": -0.0017215344756777995
+  },
+  "source_report": "no independent tape-to-untaped fixture continuity or axial plane certificate",
+  "source_acquisitions": 11,
+  "tr31c_alias_csv_files": 5,
+  "support_files": 6,
+  "taped_acquisitions": 2,
+  "tape_calibration_sha256": "1929a1790a0b36f151c546ed4a1d6f54d79d3c73515b7ca3f16ebe9477844f92",
+  "tape_delay_csv_sha256": "51b3db459ef464e7d808caae26c6ea57db92c0fb2d1c9fa4a62a8ac0f4cb2b66",
+  "tape_calibration": {
+    "TK1": {
+      "record_id": "multiprobe/TK1_tapes.csv",
+      "winding_from_marker_order": -1,
+      "dev_med_pairs_deg": [
+        49.68191485535686,
+        88.80226290738244,
+        39.10420433537451
+      ],
+      "angle_s2_s3_relative_s1_deg": [
+        49.687296094240544,
+        88.79688166849878
+      ],
+      "empirical_half_width_deg": [
+        0.5687039057594502,
+        0.4831183315012058
+      ],
+      "heldout_max_abs_deviation_deg": [
+        0.006671080953703494,
+        0.01769778177263106,
+        0.011843480764474406
+      ],
+      "max_abs_closure_deg": 0.018561230850791616,
+      "correlation_min": 0.9099127920227884,
+      "min_peak_gap": 0.8253080680756487,
+      "min_edge_dominance": 2.7950819672131146,
+      "marker_width_deg_min_max": [
+        8.783999999999999,
+        9.36
+      ],
+      "qualifying": false,
+      "flags": [
+        "turn_3_marker_shape",
+        "turn_6_marker_shape",
+        "turn_7_marker_shape",
+        "turn_9_marker_shape",
+        "turn_10_marker_shape"
+      ]
+    },
+    "TK2": {
+      "record_id": "multiprobe/TK2_tapes.csv",
+      "winding_from_marker_order": -1,
+      "dev_med_pairs_deg": [
+        49.83067825086318,
+        88.85343284258518,
+        39.02596183693548
+      ],
+      "angle_s2_s3_relative_s1_deg": [
+        49.829609169125334,
+        88.854501924323
+      ],
+      "empirical_half_width_deg": [
+        0.42639083087466223,
+        0.2945019243230144
+      ],
+      "heldout_max_abs_deviation_deg": [
+        0.0025297929225143886,
+        0.009133646986423627,
+        0.008842438107127235
+      ],
+      "max_abs_closure_deg": 0.0071432531298232784,
+      "correlation_min": 0.951486730283966,
+      "min_peak_gap": 0.8178407084736955,
+      "min_edge_dominance": 3.668276057938086,
+      "marker_width_deg_min_max": [
+        8.783999999999999,
+        9.216
+      ],
+      "qualifying": true,
+      "flags": []
+    }
+  },
+  "scoring_status": "ineligible_geometry"
+}

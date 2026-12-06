@@ -1,0 +1,231 @@
+{
+  "round": "round-53",
+  "source_sha256": "e284745a50d6d43a972c1bb8c83000f7b2c38b3c9932315696300eff4eb271bf",
+  "source_md5": "273fd6535591242b7ec84013b2eace8b",
+  "r51_results_sha256": "bb628f262990e6a47598158a89f09586e8f720f633af6ea751a0928f744fc2e4",
+  "r52_results_sha256": "77a6ddf771ee59f95cb52a0975d8a90312eff49f4fa0c4e337c6c15fa68d9e17",
+  "r52_frozen_tape_calibration_sha256": "1929a1790a0b36f151c546ed4a1d6f54d79d3c73515b7ca3f16ebe9477844f92",
+  "protocol_sha256": "968cb9a361c9e7ebd35184cc492358a91a2ac80bcde2e50c23334756203fb293",
+  "script_sha256": "1f97088a0d3f0250944e69e59395e9ad9135208140baf759575acfe6ea1870ee",
+  "unchanged_frozen_angles": {
+    "TK1": {
+      "record_id": "multiprobe/TK1_tapes.csv",
+      "winding_from_marker_order": -1,
+      "dev_med_pairs_deg": [
+        49.68191485535686,
+        88.80226290738244,
+        39.10420433537451
+      ],
+      "angle_s2_s3_relative_s1_deg": [
+        49.687296094240544,
+        88.79688166849878
+      ],
+      "empirical_half_width_deg": [
+        0.5687039057594502,
+        0.4831183315012058
+      ],
+      "heldout_max_abs_deviation_deg": [
+        0.006671080953703494,
+        0.01769778177263106,
+        0.011843480764474406
+      ],
+      "max_abs_closure_deg": 0.018561230850791616,
+      "correlation_min": 0.9099127920227884,
+      "min_peak_gap": 0.8253080680756487,
+      "min_edge_dominance": 2.7950819672131146,
+      "marker_width_deg_min_max": [
+        8.783999999999999,
+        9.36
+      ],
+      "qualifying": false,
+      "flags": [
+        "turn_3_marker_shape",
+        "turn_6_marker_shape",
+        "turn_7_marker_shape",
+        "turn_9_marker_shape",
+        "turn_10_marker_shape"
+      ]
+    },
+    "TK2": {
+      "record_id": "multiprobe/TK2_tapes.csv",
+      "winding_from_marker_order": -1,
+      "dev_med_pairs_deg": [
+        49.83067825086318,
+        88.85343284258518,
+        39.02596183693548
+      ],
+      "angle_s2_s3_relative_s1_deg": [
+        49.829609169125334,
+        88.854501924323
+      ],
+      "empirical_half_width_deg": [
+        0.42639083087466223,
+        0.2945019243230144
+      ],
+      "heldout_max_abs_deviation_deg": [
+        0.0025297929225143886,
+        0.009133646986423627,
+        0.008842438107127235
+      ],
+      "max_abs_closure_deg": 0.0071432531298232784,
+      "correlation_min": 0.951486730283966,
+      "min_peak_gap": 0.8178407084736955,
+      "min_edge_dominance": 3.668276057938086,
+      "marker_width_deg_min_max": [
+        8.783999999999999,
+        9.216
+      ],
+      "qualifying": true,
+      "flags": []
+    }
+  },
+  "scoring_status": "completed_conditional_transfer",
+  "original_acquisitions": 11,
+  "derived_aliases": 5,
+  "support_files": 6,
+  "marker_qualification": {
+    "TK1": {
+      "original_marker_checks_failed": 5,
+      "original_failed_edges_inside_same_marker_count": 5,
+      "minimum_exterior_peak_ratio": 7.545454545454546,
+      "non_marker_flags": [],
+      "qualified": true
+    },
+    "TK2": {
+      "original_marker_checks_failed": 0,
+      "original_failed_edges_inside_same_marker_count": 0,
+      "minimum_exterior_peak_ratio": 13.74515761488796,
+      "non_marker_flags": [],
+      "qualified": true
+    }
+  },
+  "marker_support_sha256": "719afbc75c87ec9a01bd751ffa210097c82307e899890e1b0b8470959a1f20e8",
+  "qualification_sha256": "5180807d05c93a444fd28fb2ffbcb5e38ac68303206921f714f086ad685f7939",
+  "workpieces": {
+    "TK1": {
+      "10": {
+        "tape_angle_external_rmse_um": 0.1543790313218437,
+        "tape_angle_repeat_rmse_um": 0.007095921686323754,
+        "angle_envelope_reference_fixed_rmse_um": [
+          0.1512119209608588,
+          0.15877028238659724
+        ],
+        "angle_grid_reference_fixed_rmse_um": [
+          0.15197257115330795,
+          0.1580658533994721
+        ],
+        "baseline_comparison": {
+          "nominal_projection": {
+            "sealed_r51_rmse_um": 0.15469780291273816,
+            "delta_rmse_tape_minus_baseline_um": -0.0003187715908944677,
+            "reference_rank_reversal_radius_um": 0.055599459551939394,
+            "certified_isotropic_angle_radius_deg": 0.0390625
+          },
+          "coherent_average": {
+            "sealed_r51_rmse_um": 0.12986368139044815,
+            "delta_rmse_tape_minus_baseline_um": 0.024515349931395536,
+            "reference_rank_reversal_radius_um": 0.1453938222003305,
+            "certified_isotropic_angle_radius_deg": 3.837890625
+          },
+          "median_amplitude": {
+            "sealed_r51_rmse_um": 0.10468047044528811,
+            "delta_rmse_tape_minus_baseline_um": 0.04969856087655558,
+            "reference_rank_reversal_radius_um": 0.14547591380872846
+          }
+        }
+      },
+      "50": {
+        "tape_angle_external_rmse_um": 0.15373391992054136,
+        "tape_angle_repeat_rmse_um": 0.008433524629885857,
+        "angle_envelope_reference_fixed_rmse_um": [
+          0.1506523969456468,
+          0.1579943208393832
+        ],
+        "angle_grid_reference_fixed_rmse_um": [
+          0.1514089929782637,
+          0.15729074426619663
+        ],
+        "baseline_comparison": {
+          "nominal_projection": {
+            "sealed_r51_rmse_um": 0.1540361421222138,
+            "delta_rmse_tape_minus_baseline_um": -0.0003022222016724474,
+            "reference_rank_reversal_radius_um": 0.05214696019669074
+          },
+          "coherent_average": {
+            "sealed_r51_rmse_um": 0.12876377218717502,
+            "delta_rmse_tape_minus_baseline_um": 0.024970147733366338,
+            "reference_rank_reversal_radius_um": 0.14206137809111208
+          },
+          "median_amplitude": {
+            "sealed_r51_rmse_um": 0.10371642244727389,
+            "delta_rmse_tape_minus_baseline_um": 0.050017497473267475,
+            "reference_rank_reversal_radius_um": 0.15724774185827026
+          }
+        }
+      }
+    },
+    "TK2": {
+      "10": {
+        "tape_angle_external_rmse_um": 0.3400235848514792,
+        "tape_angle_repeat_rmse_um": 0.023490186664447417,
+        "angle_envelope_reference_fixed_rmse_um": [
+          0.3234527646218566,
+          0.384860100147039
+        ],
+        "angle_grid_reference_fixed_rmse_um": [
+          0.33107016624049135,
+          0.37780964551101687
+        ],
+        "baseline_comparison": {
+          "nominal_projection": {
+            "sealed_r51_rmse_um": 0.33683882243817975,
+            "delta_rmse_tape_minus_baseline_um": 0.003184762413299458,
+            "reference_rank_reversal_radius_um": 0.2278971224367065,
+            "certified_isotropic_angle_radius_deg": 0.0390625
+          },
+          "coherent_average": {
+            "sealed_r51_rmse_um": 0.36782883182710796,
+            "delta_rmse_tape_minus_baseline_um": -0.02780524697562875,
+            "reference_rank_reversal_radius_um": 0.18779563042549763,
+            "certified_isotropic_angle_radius_deg": 0.234375
+          },
+          "median_amplitude": {
+            "sealed_r51_rmse_um": 0.3664038072304721,
+            "delta_rmse_tape_minus_baseline_um": -0.0263802223789929,
+            "reference_rank_reversal_radius_um": 0.1736954846931892
+          }
+        }
+      },
+      "50": {
+        "tape_angle_external_rmse_um": 0.3380335253370085,
+        "tape_angle_repeat_rmse_um": 0.027003450264492804,
+        "angle_envelope_reference_fixed_rmse_um": [
+          0.3218890487331003,
+          0.38260456246773805
+        ],
+        "angle_grid_reference_fixed_rmse_um": [
+          0.329509119149272,
+          0.37555303216543856
+        ],
+        "baseline_comparison": {
+          "nominal_projection": {
+            "sealed_r51_rmse_um": 0.33499367325454926,
+            "delta_rmse_tape_minus_baseline_um": 0.0030398520824592157,
+            "reference_rank_reversal_radius_um": 0.21639223890026832
+          },
+          "coherent_average": {
+            "sealed_r51_rmse_um": 0.3658848603311559,
+            "delta_rmse_tape_minus_baseline_um": -0.027851334994147436,
+            "reference_rank_reversal_radius_um": 0.19766910074911845
+          },
+          "median_amplitude": {
+            "sealed_r51_rmse_um": 0.3657064317472395,
+            "delta_rmse_tape_minus_baseline_um": -0.027672906410231013,
+            "reference_rank_reversal_radius_um": 0.1931837013462301
+          }
+        }
+      }
+    }
+  },
+  "harmonics_sha256": "d5d6eacdb4321d0b75b86ddd6b83d8495f2976250042a807d1478cbf791b778d"
+}
