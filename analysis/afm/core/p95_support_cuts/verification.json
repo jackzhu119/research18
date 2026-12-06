@@ -1,0 +1,18 @@
+{
+  "round": "round-59",
+  "state": "completed",
+  "started_at_utc": "2026-12-06T15:17:56+00:00",
+  "ended_at_utc": "2026-12-06T15:20:22+00:00",
+  "return_code": 0,
+  "result_sha256": "8e3a228d14cd2a771432efd94ce1ff82473e77621a56b1af42292577e3d40d33",
+  "program_sha256": "1e2dc6eb2bdd77bb73314a47d6c31e22c3cfbb745c53513dbc4fa0afb13bc7ba",
+  "protocol_sha256": "fd33a7459f78a03c3365afe350010c604b2cfc4d6ae2696ee868c2ffc215f4a9",
+  "parent_result_sha256": "5648243aa679bda86bb722358c19ae015f824ebe8687bf57300548331f2433dc",
+  "certificates_sha256": "a921700258451f14f53f862a862b5dff9d1fcf17f23b8ab27c913ec6b053be95",
+  "inherited_source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "independently_replayed_supports": 24,
+  "max_support_replay_error_nm": 0.0,
+  "independently_replayed_witnesses": 4,
+  "max_p95_witness_replay_error_nm": 4.440892098500626e-16,
+  "checkpoint_sha256": "0e76d96d612929cff4bc0440d71c31bec44f74f8e1200152e80ce30afa79ed4c"
+}
