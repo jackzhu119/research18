@@ -1,0 +1,68 @@
+{
+  "results_sha256": "34268ff4cb0038a275b1c5dd5d19739e5111107f0a81389fd3e8821cf221a741",
+  "program_sha256": "64dee1f77c8545a009cbe4d7e4a6b90c3a09cd2b84a8d2f10ead15c34ff9f4cb",
+  "verifier_sha256": "2220dbd9becbcb506e7d362a8af25ec229c973b1aeda362a8d588df9a18934a2",
+  "protocol_sha256": "2882a9ffa2d40d87687b0ee6483cba2ecaa304378d5b96bdbdb77c66372d8491",
+  "theory_sha256": "26dcef324287720391aabcf7cac076d62bf6b8079ad5c2d0fe152c80822bd670",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "parent_result_sha256": "90f78ccfc00efa38d6dd3248244cc372fba75e56ef46023dcab1402d87417518",
+  "direction_result_sha256": "7f88f913d6bd80da9d00e5b0f21e8c2d849813e8f6ecc0cfb51513fedf0c8b96",
+  "checkpoint_sha256": "bd1c99526dbf924bc68bdf9243ab059a8b78732675179dabe0163c986cc0a3ae",
+  "source_table_sha256": "6fa0de0d556a2ccdccfbe423b89f9054b02f857c491fee97c2b79bad3cb8a939",
+  "original_acquisitions_previously_registered": 18,
+  "original_acquisitions_previously_replayed_R55": 4,
+  "new_real_measurements": 0,
+  "native_readouts": 65536,
+  "reference_readouts": 702,
+  "fixed_depths": 216,
+  "analytic_base_p95_nm": [
+    3.75402570565515,
+    0.6400594736018811
+  ],
+  "witnesses": [
+    {
+      "witness_for_fold": 1,
+      "sha256": "30ce14b514bee728c85cf44220c8fc8a56db886e8076c9926017cb7dad4f6643",
+      "p95_nm": [
+        3.0561984946268153,
+        0.587517763955641
+      ],
+      "max_readout_error_nm": [
+        0.1999980000044168,
+        0.09999803188755019,
+        0.09999800000659853
+      ],
+      "certified_local_curvature_nm_inverse": [
+        0.0030629829786238735,
+        0.0052958399054166844
+      ],
+      "native_grid_global_curvature_necessary_nm_inverse": [
+        0.05385682007174922,
+        2241.799075025972
+      ],
+      "excluded_by_global_curvature_condition": true
+    },
+    {
+      "witness_for_fold": 2,
+      "sha256": "58b86aa3f95c45109f8e7dcb273f1ce947c466092371402364203fcb0c003f0e",
+      "p95_nm": [
+        3.65214239307773,
+        -0.02069721500448384
+      ],
+      "max_readout_error_nm": [
+        0.1999980000036885,
+        0.09999803184869327,
+        0.09999800000841752
+      ],
+      "certified_local_curvature_nm_inverse": [
+        0.0030629829781293277,
+        0.005295839914710817
+      ],
+      "native_grid_global_curvature_necessary_nm_inverse": [
+        0.06436178446136788,
+        1131.1786493715401
+      ],
+      "excluded_by_global_curvature_condition": true
+    }
+  ]
+}

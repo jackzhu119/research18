@@ -1,0 +1,137 @@
+{
+  "parent_result_sha256": "90f78ccfc00efa38d6dd3248244cc372fba75e56ef46023dcab1402d87417518",
+  "direction_result_sha256": "7f88f913d6bd80da9d00e5b0f21e8c2d849813e8f6ecc0cfb51513fedf0c8b96",
+  "program_sha256": "64dee1f77c8545a009cbe4d7e4a6b90c3a09cd2b84a8d2f10ead15c34ff9f4cb",
+  "protocol_sha256": "2882a9ffa2d40d87687b0ee6483cba2ecaa304378d5b96bdbdb77c66372d8491",
+  "inherited_source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "new_real_measurements": 0,
+  "fixed_apertures": 216,
+  "additional_height_reads": 702,
+  "original_error_box_nm": [
+    0.2,
+    0.1,
+    0.1
+  ],
+  "curvature_limit_nm_inverse": [
+    0.0030631140495867766,
+    0.005295970975056689
+  ],
+  "analytic_base_bound_nm_inverse": [
+    0.0017408103790752768,
+    0.004578051446009826
+  ],
+  "disjoint_transfer_segments": 700,
+  "witness_search_margin_nm": 2e-06,
+  "solver_seconds_per_fold": 120.0,
+  "numerical_control": {
+    "cubic_end_second_derivatives": [
+      0.0,
+      18.0
+    ],
+    "saturated_curvature_nm_inverse": 0.04,
+    "incompatible_second_difference_nm": 0.06
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "r61_cover_nm": [
+        2.9459799822781156,
+        4.592605894268206
+      ],
+      "original_analytic_p95_nm": 3.75402570565515,
+      "fixed_relaxed_group": {
+        "rank_value_upper_nm": 2.9468935510394982,
+        "rank_support_lower_nm": 2.9468918631250336,
+        "iterations": 24,
+        "seconds": 0.09178448095917702,
+        "stop": "column_budget"
+      },
+      "relaxed_witness_p95_nm": 2.946893551039498,
+      "physical_lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "elapsed_seconds": 0.49764011200750247,
+        "native_variables": 15603,
+        "lp_nnz": 463567,
+        "group_objective_nm": 3.0561984946258995,
+        "analytic_fallback": false
+      },
+      "outer_selector": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "seconds": 0.09171865100506693,
+        "dual_signed_objective_nm": 2.945980982278116,
+        "rank_group_source": "fixed_R61_outer_candidate"
+      },
+      "physical_p95_checked_nm": 3.0561984946268153,
+      "same_surface_other_fold_nm": 0.587517763955641,
+      "nonpositive_physical_witness": false,
+      "max_readout_error_nm": [
+        0.1999980000007781,
+        0.0999980318888504,
+        0.0999980000073947
+      ],
+      "max_certified_directional_curvature_nm_inverse": [
+        0.0030629829781525014,
+        0.005295839906741332
+      ],
+      "fixed_rank_group_sizes": [
+        24,
+        25
+      ],
+      "witness_file": "witness-fold-1.npz",
+      "witness_sha256": "30ce14b514bee728c85cf44220c8fc8a56db886e8076c9926017cb7dad4f6643"
+    },
+    {
+      "fold": 2,
+      "r61_cover_nm": [
+        -0.09715522614323488,
+        1.4522538179740512
+      ],
+      "original_analytic_p95_nm": 0.6400594736018811,
+      "fixed_relaxed_group": {
+        "rank_value_upper_nm": -0.07757039754868478,
+        "rank_support_lower_nm": -0.07868414664675238,
+        "iterations": 24,
+        "seconds": 0.636356680013705,
+        "stop": "column_budget"
+      },
+      "relaxed_witness_p95_nm": -0.07757039754868478,
+      "physical_lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "elapsed_seconds": 2.007442820991855,
+        "native_variables": 26595,
+        "lp_nnz": 1884883,
+        "group_objective_nm": -0.020697215004861137,
+        "analytic_fallback": false
+      },
+      "outer_selector": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "seconds": 15.05036440998083,
+        "dual_signed_objective_nm": -0.09715422614323488,
+        "rank_group_source": "fixed_R61_outer_candidate"
+      },
+      "physical_p95_checked_nm": -0.02069721500448384,
+      "same_surface_other_fold_nm": 3.65214239307773,
+      "nonpositive_physical_witness": true,
+      "max_readout_error_nm": [
+        0.1999980000007781,
+        0.09999803184906994,
+        0.0999980000047799
+      ],
+      "max_certified_directional_curvature_nm_inverse": [
+        0.0030629829779140827,
+        0.005295839914847564
+      ],
+      "fixed_rank_group_sizes": [
+        102,
+        103
+      ],
+      "witness_file": "witness-fold-2.npz",
+      "witness_sha256": "58b86aa3f95c45109f8e7dcb273f1ce947c466092371402364203fcb0c003f0e"
+    }
+  ],
+  "elapsed_seconds": 20.075702293019276
+}
