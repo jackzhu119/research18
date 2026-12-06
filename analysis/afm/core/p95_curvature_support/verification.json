@@ -1,0 +1,31 @@
+{
+  "result_sha256": "37564373b9c930f4bb9a986316eb58338841adb4713d36d57f33b9e0d3068a31",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "program_sha256": "73d4b7d75a3090abb5d105329d68f231852730a361e12823d0f4aa4e251708af",
+  "protocol_sha256": "2649aad45beee6620bcd8e551de0b76c1f7895fece670b94d42c00a529c25e43",
+  "theory_sha256": "9baa8b379c606e1a48ac00ae0db9e31e96f80bdbc9d49202b78a17afa7b5dae8",
+  "verifier_sha256": "3a8922cdeb358d1622f5979d0346c370e7cfa77f0376444e1590be43e6d4a44f",
+  "parent_result_sha256": "f7210eb783746bf32ab51145c3b98ac5d50b43c9c5978e4dea7e1b039723161e",
+  "R61_result_sha256": "90f78ccfc00efa38d6dd3248244cc372fba75e56ef46023dcab1402d87417518",
+  "certificate_sha256": "44c5a899955408352e715ad28ad2b0118a7e2ef7adc4e6e64516f1f38a50c351",
+  "checkpoint_sha256": "bb407187eab3d9509767571c1a4dda9ab04cd0a2efa24c9e6bccb3ff87b8e961",
+  "original_acquisitions_previously_registered": 18,
+  "original_acquisitions_previously_replayed_R55": 4,
+  "new_real_measurements": 0,
+  "native_readouts": 65536,
+  "reference_readouts": 702,
+  "fixed_apertures": 216,
+  "dual_senses_replayed": 240,
+  "dual_nonzeros_replayed": 100644,
+  "largest_group_count": 493,
+  "maximum_support_replay_difference_nm": 2.220446049250313e-16,
+  "all_groups_disjoint_per_sense": true,
+  "replayed_second_fold_rank_cover_nm": [
+    -0.08286458859717993,
+    1.4504441175037026
+  ],
+  "replayed_rank_statuses": [
+    0,
+    0
+  ]
+}

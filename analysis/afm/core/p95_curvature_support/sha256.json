@@ -1,0 +1,13 @@
+{
+  "checkpoint.json": "bb407187eab3d9509767571c1a4dda9ab04cd0a2efa24c9e6bccb3ff87b8e961",
+  "curvature-duals.npz": "44c5a899955408352e715ad28ad2b0118a7e2ef7adc4e6e64516f1f38a50c351",
+  "exposure.json": "50d490db02ef7aae4147ce5dc15bedadad4fe6a867d424868352682410a964da",
+  "p95_curvature_support.py": "73d4b7d75a3090abb5d105329d68f231852730a361e12823d0f4aa4e251708af",
+  "protocol.md": "2649aad45beee6620bcd8e551de0b76c1f7895fece670b94d42c00a529c25e43",
+  "results.json": "37564373b9c930f4bb9a986316eb58338841adb4713d36d57f33b9e0d3068a31",
+  "review.md": "03efea527ec734d8b206e63128c717e46e1a840aeea6e7451ae50b1eccb907c6",
+  "run.log": "ddef2a7f3d5c01aa48f9a1fadf5a336fa3953f2bdb8639668f2903731ffdb462",
+  "theory.md": "9baa8b379c606e1a48ac00ae0db9e31e96f80bdbc9d49202b78a17afa7b5dae8",
+  "verification.json": "eb71edcd28d4e2f88b661563ae160fc9fb7c0b3d803fd20f9231f2d721f46d6b",
+  "verify_curvature_support.py": "3a8922cdeb358d1622f5979d0346c370e7cfa77f0376444e1590be43e6d4a44f"
+}
