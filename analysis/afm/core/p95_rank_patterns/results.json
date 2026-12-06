@@ -1,0 +1,634 @@
+{
+  "parent_result_sha256": "8e3a228d14cd2a771432efd94ce1ff82473e77621a56b1af42292577e3d40d33",
+  "base_result_sha256": "5648243aa679bda86bb722358c19ae015f824ebe8687bf57300548331f2433dc",
+  "program_sha256": "82a0a168a301687bbf608d50ec5771b614e74b3b80811ecb8bc5a1a1152461bc",
+  "protocol_sha256": "04da6f68ece77cfc149243abb21622cc29d1e6b501e3ab8c57c6a2fd77b8d7cf",
+  "inherited_source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "new_real_measurements": 0,
+  "additional_heights": 702,
+  "fixed_apertures": 216,
+  "error_box_nm": [
+    0.2,
+    0.1,
+    0.1
+  ],
+  "small_control": {
+    "known_minimum_all_terms": -0.1,
+    "exact_rank_lp": {
+      "rank_value_upper_nm": -0.1,
+      "rank_support_lower_nm": -0.10000000000000016,
+      "iterations": 4,
+      "seconds": 0.007014257018454373,
+      "stop": "rank_lp_gap_closed"
+    },
+    "rejected_level": {
+      "rank_value_upper_nm": -0.050000000000000044,
+      "rank_support_lower_nm": -0.1454545454545441,
+      "iterations": 1,
+      "seconds": 0.0012029040371999145,
+      "stop": "excluded_rank_level"
+    },
+    "known_maximum_selected_terms": 1.1,
+    "candidate_with_inactive_infeasibility": {
+      "rank_value_upper_nm": -1.1,
+      "rank_support_lower_nm": -1.0999999999999999,
+      "iterations": 1,
+      "seconds": 0.001314992958214134,
+      "stop": "box_witness_matches_rank_level"
+    }
+  },
+  "outer_iterations_per_end": 6,
+  "lp_expansions_per_outer": 24,
+  "milp_seconds_per_solve": 25.0,
+  "endpoint_goal_nm": 0.005,
+  "fold_results": [
+    {
+      "fold": 1,
+      "r59_outer_interval_nm": [
+        3.080874274088494,
+        4.633048283372697
+      ],
+      "r59_witness_endpoints_nm": [
+        3.0896505537862757,
+        4.600220751393234
+      ],
+      "r60_outer_interval_nm": [
+        3.085218745929095,
+        4.6202337415904635
+      ],
+      "r60_witness_endpoints_nm": [
+        3.087080004240142,
+        4.617955001416137
+      ],
+      "truth_nm": 3.75402570565515,
+      "ends": {
+        "min": {
+          "outer_nm": 3.085218745929095,
+          "witness_nm": 3.087080004240142,
+          "gap_nm": 0.0018612583110466652,
+          "stop": "endpoint_gap_reached",
+          "iterations": [
+            {
+              "iteration": 1,
+              "existing_cuts": 0,
+              "outer_nm": 3.0808742740884747,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.07714568596566096,
+                "dual_signed_objective_nm": 3.080875274088475
+              },
+              "witness_nm": 3.0896296139683246,
+              "conditioned_sizes": [
+                23,
+                24
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 3.0896296139683246,
+                "rank_support_lower_nm": 3.081940885231528,
+                "iterations": 2,
+                "seconds": 0.00964962103171274,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 0
+            },
+            {
+              "iteration": 2,
+              "existing_cuts": 1,
+              "outer_nm": 3.081939885131528,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.07787006901344284,
+                "dual_signed_objective_nm": 3.081940885131528
+              },
+              "witness_nm": 3.0890505689039975,
+              "conditioned_sizes": [
+                24,
+                24
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 3.0890505689039975,
+                "rank_support_lower_nm": 3.08521983803445,
+                "iterations": 2,
+                "seconds": 0.008237431000452489,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 1
+            },
+            {
+              "iteration": 3,
+              "existing_cuts": 2,
+              "outer_nm": 3.085218745929095,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.07857544295256957,
+                "dual_signed_objective_nm": 3.0852197459290953
+              },
+              "witness_nm": 3.087080004240142,
+              "conditioned_sizes": [
+                24,
+                24
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 3.0870800042401414,
+                "rank_support_lower_nm": 3.085336546689816,
+                "iterations": 3,
+                "seconds": 0.011138665024191141,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 2
+            }
+          ],
+          "witness_sha256": "b7778f403d23789c775138069bc91c720aed0f65981add171cc06d24614a1a96"
+        },
+        "max": {
+          "outer_nm": 4.6202337415904635,
+          "witness_nm": 4.617955001416137,
+          "gap_nm": 0.002278740174326721,
+          "stop": "outer_budget",
+          "iterations": [
+            {
+              "iteration": 1,
+              "existing_cuts": 3,
+              "outer_nm": 4.633048283372697,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.18196671397890896,
+                "dual_signed_objective_nm": -4.633047283372697
+              },
+              "witness_nm": 4.608851336266457,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -4.608851336266456,
+                "rank_support_lower_nm": -4.615850992264969,
+                "iterations": 1,
+                "seconds": 0.004386814020108432,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 3
+            },
+            {
+              "iteration": 2,
+              "existing_cuts": 4,
+              "outer_nm": 4.627998522401232,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.20534962200326845,
+                "dual_signed_objective_nm": -4.627997522401232
+              },
+              "witness_nm": 4.608851336266457,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -4.600220751395722,
+                "rank_support_lower_nm": -4.6206527945671425,
+                "iterations": 1,
+                "seconds": 0.0034578840131871402,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 4
+            },
+            {
+              "iteration": 3,
+              "existing_cuts": 5,
+              "outer_nm": 4.625124246785704,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.3790795960230753,
+                "dual_signed_objective_nm": -4.625123246785704
+              },
+              "witness_nm": 4.608851336266457,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -4.5986063418797105,
+                "rank_support_lower_nm": -4.6190394502283585,
+                "iterations": 1,
+                "seconds": 0.0034603370004333556,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 5
+            },
+            {
+              "iteration": 4,
+              "existing_cuts": 6,
+              "outer_nm": 4.623872196187413,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.28606051503447816,
+                "dual_signed_objective_nm": -4.623871196187413
+              },
+              "witness_nm": 4.608851336266457,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -4.591898104371793,
+                "rank_support_lower_nm": -4.604714261974136,
+                "iterations": 1,
+                "seconds": 0.003465015033725649,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 6
+            },
+            {
+              "iteration": 5,
+              "existing_cuts": 7,
+              "outer_nm": 4.620653794667144,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.33447955502197146,
+                "dual_signed_objective_nm": -4.620652794667144
+              },
+              "witness_nm": 4.614897438852867,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -4.614897438852867,
+                "rank_support_lower_nm": -4.620232741490299,
+                "iterations": 1,
+                "seconds": 0.004461436998099089,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 7
+            },
+            {
+              "iteration": 6,
+              "existing_cuts": 8,
+              "outer_nm": 4.6202337415904635,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 0.45277251600055024,
+                "dual_signed_objective_nm": -4.620232741590463
+              },
+              "witness_nm": 4.617955001416137,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -4.617955001416137,
+                "rank_support_lower_nm": -4.619017852775795,
+                "iterations": 1,
+                "seconds": 0.0038137100054882467,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 8
+            }
+          ],
+          "witness_sha256": "88c9516da51ec4e34756817f75cb58869120f2584f92aa557b4806c3cb0999e9"
+        }
+      },
+      "n_cuts_generated": 9
+    },
+    {
+      "fold": 2,
+      "r59_outer_interval_nm": [
+        -0.004253719067488794,
+        1.466340019976031
+      ],
+      "r59_witness_endpoints_nm": [
+        0.09995266069907209,
+        1.451449545219362
+      ],
+      "r60_outer_interval_nm": [
+        0.01196504626509455,
+        1.4582733416317424
+      ],
+      "r60_witness_endpoints_nm": [
+        0.053878910460320895,
+        1.4526584453378735
+      ],
+      "truth_nm": 0.6400594736018811,
+      "ends": {
+        "min": {
+          "outer_nm": 0.01196504626509455,
+          "witness_nm": 0.053878910460320895,
+          "gap_nm": 0.041913864195226344,
+          "stop": "outer_budget",
+          "iterations": [
+            {
+              "iteration": 1,
+              "existing_cuts": 0,
+              "outer_nm": -0.004253719067503912,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 8.143420961976517,
+                "dual_signed_objective_nm": -0.004252719067503912
+              },
+              "witness_nm": 0.07173204461246108,
+              "conditioned_sizes": [
+                102,
+                103
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 0.07173204461246108,
+                "rank_support_lower_nm": 0.013989491532322429,
+                "iterations": 3,
+                "seconds": 0.07161372498376295,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 0
+            },
+            {
+              "iteration": 2,
+              "existing_cuts": 1,
+              "outer_nm": 0.00583865810592213,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 12.334076619998086,
+                "dual_signed_objective_nm": 0.00583965810592213
+              },
+              "witness_nm": 0.07173204461246108,
+              "conditioned_sizes": [
+                102,
+                103
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 0.07752093542280276,
+                "rank_support_lower_nm": 0.02878902816438278,
+                "iterations": 1,
+                "seconds": 0.024100820999592543,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 1
+            },
+            {
+              "iteration": 3,
+              "existing_cuts": 2,
+              "outer_nm": 0.006585813573097709,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 14.405070382053964,
+                "dual_signed_objective_nm": 0.0065868135730977094
+              },
+              "witness_nm": 0.07173204461246108,
+              "conditioned_sizes": [
+                102,
+                103
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 0.07286447591443446,
+                "rank_support_lower_nm": 0.035946839589520385,
+                "iterations": 1,
+                "seconds": 0.02311515499604866,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 2
+            },
+            {
+              "iteration": 4,
+              "existing_cuts": 3,
+              "outer_nm": 0.009984839098131111,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 16.337185696000233,
+                "dual_signed_objective_nm": 0.00998583909813111
+              },
+              "witness_nm": 0.05725005962106433,
+              "conditioned_sizes": [
+                102,
+                103
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 0.05725005962106422,
+                "rank_support_lower_nm": 0.015520808068317238,
+                "iterations": 1,
+                "seconds": 0.022621521027758718,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 3
+            },
+            {
+              "iteration": 5,
+              "existing_cuts": 4,
+              "outer_nm": 0.010795921974908891,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 13.539748855982907,
+                "dual_signed_objective_nm": 0.01079692197490889
+              },
+              "witness_nm": 0.05725005962106433,
+              "conditioned_sizes": [
+                102,
+                103
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 0.07238969771704018,
+                "rank_support_lower_nm": 0.02789083552532179,
+                "iterations": 1,
+                "seconds": 0.02364988101180643,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 4
+            },
+            {
+              "iteration": 6,
+              "existing_cuts": 5,
+              "outer_nm": 0.01196504626509455,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 12.106814127007965,
+                "dual_signed_objective_nm": 0.01196604626509455
+              },
+              "witness_nm": 0.053878910460320895,
+              "conditioned_sizes": [
+                102,
+                103
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": 0.053878910460320895,
+                "rank_support_lower_nm": 0.023762393812097327,
+                "iterations": 1,
+                "seconds": 0.12020433502038941,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 5
+            }
+          ],
+          "witness_sha256": "2fa84c5ca6a63c41b7a28549fef3c7b00f7169bf5d35402096d60e4712a7ee41"
+        },
+        "max": {
+          "outer_nm": 1.4582733416317424,
+          "witness_nm": 1.4526584453378735,
+          "gap_nm": 0.0056148962938689095,
+          "stop": "outer_budget",
+          "iterations": [
+            {
+              "iteration": 1,
+              "existing_cuts": 6,
+              "outer_nm": 1.466340019976031,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 14.844791219977196,
+                "dual_signed_objective_nm": -1.4663390199760316
+              },
+              "witness_nm": 1.451449545219362,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -1.4414459031915823,
+                "rank_support_lower_nm": -1.4636661599452157,
+                "iterations": 1,
+                "seconds": 0.008169483975507319,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 6
+            },
+            {
+              "iteration": 2,
+              "existing_cuts": 7,
+              "outer_nm": 1.4623627650048452,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 12.589011560019571,
+                "dual_signed_objective_nm": -1.4623617650048453
+              },
+              "witness_nm": 1.451449545219362,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -1.4466466428850984,
+                "rank_support_lower_nm": -1.4541080989390278,
+                "iterations": 2,
+                "seconds": 0.05870536796282977,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 7
+            },
+            {
+              "iteration": 3,
+              "existing_cuts": 8,
+              "outer_nm": 1.4622465141629288,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 14.300966662005521,
+                "dual_signed_objective_nm": -1.462245514162929
+              },
+              "witness_nm": 1.451449545219362,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -1.4444728467727028,
+                "rank_support_lower_nm": -1.450377558248718,
+                "iterations": 2,
+                "seconds": 0.01615430403035134,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 8
+            },
+            {
+              "iteration": 4,
+              "existing_cuts": 9,
+              "outer_nm": 1.458641388473748,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 10.012182186008431,
+                "dual_signed_objective_nm": -1.458640388473748
+              },
+              "witness_nm": 1.451449545219362,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -1.444903445200365,
+                "rank_support_lower_nm": -1.452174146984246,
+                "iterations": 1,
+                "seconds": 0.008501540985889733,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 9
+            },
+            {
+              "iteration": 5,
+              "existing_cuts": 10,
+              "outer_nm": 1.458641388473748,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 13.392051188042387,
+                "dual_signed_objective_nm": -1.458640388473748
+              },
+              "witness_nm": 1.4523605187043982,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -1.4523605187043982,
+                "rank_support_lower_nm": -1.4582723415317422,
+                "iterations": 2,
+                "seconds": 0.01596901100128889,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 10
+            },
+            {
+              "iteration": 6,
+              "existing_cuts": 11,
+              "outer_nm": 1.4582733416317424,
+              "milp": {
+                "status": 0,
+                "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+                "seconds": 14.766725244990084,
+                "dual_signed_objective_nm": -1.4582723416317425
+              },
+              "witness_nm": 1.4526584453378735,
+              "conditioned_sizes": [
+                7,
+                6
+              ],
+              "rank_subproblem": {
+                "rank_value_upper_nm": -1.4526584453378737,
+                "rank_support_lower_nm": -1.4558059362673579,
+                "iterations": 1,
+                "seconds": 0.012612549995537847,
+                "stop": "excluded_rank_level"
+              },
+              "cut_index": 11
+            }
+          ],
+          "witness_sha256": "4d685897309d0c85d16b90875e713e1866430516418bc2a4ffba02952f134d49"
+        }
+      },
+      "n_cuts_generated": 12
+    }
+  ],
+  "certificates_sha256": "66c350dba894374af18b928b161590b69e7a813fdbdb586a3c69baa663794d33",
+  "elapsed_seconds": 160.75727127102436
+}

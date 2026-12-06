@@ -1,0 +1,19 @@
+{
+  "round": "round-60",
+  "state": "completed",
+  "started_at_utc": "2026-12-06T16:17:46+00:00",
+  "ended_at_utc": "2026-12-06T16:20:27+00:00",
+  "return_code": 0,
+  "result_sha256": "7f88f913d6bd80da9d00e5b0f21e8c2d849813e8f6ecc0cfb51513fedf0c8b96",
+  "parent_result_sha256": "8e3a228d14cd2a771432efd94ce1ff82473e77621a56b1af42292577e3d40d33",
+  "base_result_sha256": "5648243aa679bda86bb722358c19ae015f824ebe8687bf57300548331f2433dc",
+  "program_sha256": "82a0a168a301687bbf608d50ec5771b614e74b3b80811ecb8bc5a1a1152461bc",
+  "protocol_sha256": "04da6f68ece77cfc149243abb21622cc29d1e6b501e3ab8c57c6a2fd77b8d7cf",
+  "certificates_sha256": "66c350dba894374af18b928b161590b69e7a813fdbdb586a3c69baa663794d33",
+  "inherited_source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "checkpoint_sha256": "792ec9a4bbde902e93583aa971d2af63261ac09614483de8b85aab6e6f06d8ba",
+  "replayed_supports": 21,
+  "max_support_replay_error_nm": 0.0,
+  "replayed_witnesses": 4,
+  "max_p95_witness_replay_error_nm": 8.881784197001252e-16
+}
