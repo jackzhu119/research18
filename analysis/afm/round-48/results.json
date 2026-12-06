@@ -1,0 +1,175 @@
+{
+  "source": "10.18434/mds2-3116",
+  "catalog_sha256": "12ff91452142e5322f372741c3938924273c0e3afc36679b409157143b970a89",
+  "r47_sha256": "fbcdb7558a701ef593aee12139ee2512f851f47b6be8abaf21751ddba9c1ee58",
+  "protocol_sha256": "719d7e5cdfef911e0116a3ae2bce695305f39959e51767b557d9fbf870cb4e80",
+  "registered_denominator": 368,
+  "compared_images": 304,
+  "compared_pairs": 19,
+  "original_device_count": 1,
+  "same_grid_numeric_tolerance_nm": 1e-06,
+  "practical_intercept_budget_nm": 0.1504721442775255,
+  "moment_numerical_agreement": false,
+  "intercept_within_budget_for_both_artifacts": true,
+  "grid_refinement_counterexample_difference": 0.375,
+  "active_intervals_min_median_max": [
+    2,
+    4.0,
+    4
+  ],
+  "standards": [
+    {
+      "standard_um": 23,
+      "registration_denominator": 208,
+      "scored_comparisons": 176,
+      "paired_comparisons": 11,
+      "limits": {
+        "pixel_minus_r47_nm": {
+          "max_absolute": 4.729372449219227e-11,
+          "rms": 2.8669090252878452e-11
+        },
+        "moments_minus_pixel_nm": {
+          "max_absolute": 3.2014213502407074e-10,
+          "rms": 5.662820534111578e-11
+        },
+        "intercept_minus_pixel_nm": {
+          "max_absolute": 0.0031128735281527042,
+          "rms": 0.0017558844094598797
+        },
+        "replay_minus_pixel_nm": {
+          "max_absolute": 3.128661774098873e-10,
+          "rms": 5.5026650192148804e-11
+        },
+        "same_grid_linear_replay_minus_r47_nm": {
+          "max_absolute": 4.001776687800884e-10,
+          "rms": 2.4222194297577835e-10
+        }
+      },
+      "pixel": {
+        "return_rms_nm": 1.2184951745835948,
+        "cross_position_sd_nm": 0.7645847956135847
+      },
+      "intercept": {
+        "return_rms_nm": 1.2182232071289145,
+        "cross_position_sd_nm": 0.7649577095358291,
+        "return_max_absolute_difference_nm": 0.004255429284967249,
+        "return_rms_difference_nm": 0.002092194646356724
+      },
+      "moments": {
+        "return_rms_nm": 1.218495174587503,
+        "cross_position_sd_nm": 0.764584795614711,
+        "return_max_absolute_difference_nm": 9.458744898438454e-11,
+        "return_rms_difference_nm": 4.572868452660818e-11
+      }
+    },
+    {
+      "standard_um": 50,
+      "registration_denominator": 160,
+      "scored_comparisons": 128,
+      "paired_comparisons": 8,
+      "limits": {
+        "pixel_minus_r47_nm": {
+          "max_absolute": 1.4551915228366852e-11,
+          "rms": 6.03290534919397e-12
+        },
+        "moments_minus_pixel_nm": {
+          "max_absolute": 1.2270756997168064e-06,
+          "rms": 8.743706394957574e-07
+        },
+        "intercept_minus_pixel_nm": {
+          "max_absolute": 0.0014742299317731522,
+          "rms": 0.0007527819574638502
+        },
+        "replay_minus_pixel_nm": {
+          "max_absolute": 1.2270756997168064e-06,
+          "rms": 8.74368921147678e-07
+        },
+        "same_grid_linear_replay_minus_r47_nm": {
+          "max_absolute": 1.2272721505723894e-06,
+          "rms": 8.74156610085297e-07
+        }
+      },
+      "pixel": {
+        "return_rms_nm": 2.3904136567999514,
+        "cross_position_sd_nm": 1.0125310403830128
+      },
+      "intercept": {
+        "return_rms_nm": 2.39046242593784,
+        "cross_position_sd_nm": 1.012518932649548,
+        "return_max_absolute_difference_nm": 0.000990086467936635,
+        "return_rms_difference_nm": 0.0004612178007738094
+      },
+      "moments": {
+        "return_rms_nm": 2.3904136765122956,
+        "cross_position_sd_nm": 1.012530944431851,
+        "return_max_absolute_difference_nm": 1.5443220036104321e-07,
+        "return_rms_difference_nm": 6.930318360873293e-08
+      }
+    }
+  ],
+  "byte_sizes": {
+    "matched_original_datx": 7319707776,
+    "matching_float64_roi_payload": 912382592,
+    "roi_payload_per_image_deflate": 690781126,
+    "packed_mask_payload_uncompressed": 891000,
+    "moment_float64_payload": 23232,
+    "scalar_float64_payload": 2432,
+    "moments.npz": 43974,
+    "scalar_results.npz": 25223
+  },
+  "cost_s": {
+    "pixel": {
+      "first_s": 2.2786065129999997,
+      "median_s": 2.2319124489999997,
+      "min_s": 2.223299321999998,
+      "max_s": 2.2786065129999997
+    },
+    "intercept": {
+      "first_s": 0.12369183800000003,
+      "median_s": 0.08688747600000003,
+      "min_s": 0.08618388199999999,
+      "max_s": 0.12369183800000003
+    },
+    "moments": {
+      "first_s": 3.111326215,
+      "median_s": 3.066003685000002,
+      "min_s": 3.0436152089999986,
+      "max_s": 3.111326215
+    },
+    "moment_record_reload": {
+      "first_s": 0.001950331,
+      "median_s": 0.000870363,
+      "min_s": 0.000747327,
+      "max_s": 0.001950331
+    },
+    "scalar_record_reload": {
+      "first_s": 0.000267313,
+      "median_s": 0.000228805,
+      "min_s": 0.000220563,
+      "max_s": 0.000267313
+    },
+    "common_raw_io_mask_and_weights_s": 2.433522698,
+    "source_fingerprint_verification_s": 11.941715724,
+    "metadata_assembly_s": 0.000579364,
+    "moment_record_write_s": 0.00507977,
+    "scalar_record_write_s": 0.003668392,
+    "matching_roi_payload_compression_s": 61.87859243700001,
+    "first_raw_pixel_s": 4.712129211,
+    "first_moments_with_write_s": 5.550508047,
+    "first_pixel_with_scalar_write_s": 4.7163769669999995
+  },
+  "benchmark_environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "platform": "x86_64",
+    "blas_threads_at_launch": 1
+  },
+  "sha256_by_artifact": {
+    "per_image.csv": "96f9a7d295cbb2dcfe7d1be51201b188f1575a02a40d188638cc9a2c597684f5",
+    "pair_replay.csv": "9256790730ed33defab10a003426703fdb011efda7bcbe9d9448881f6496db71",
+    "masks.csv": "48f45b35616cca1f2648465077ac5eea3b77576391f3841a6dd7dbd165a30c93",
+    "timings.csv": "4545049ef70b6642871566d293a201e476ed3f04e9072d43a450a2d089079658",
+    "moments.npz": "76a0d6e78c05a9a8339a5c56c57c0f9b87e3105efbf2c786f9265a65d2e7cc33",
+    "scalar_results.npz": "d44e84d11f8d89ef10377c59f47fad2d6c6030fbba3d7c3e807d55909edbf5e0"
+  }
+}

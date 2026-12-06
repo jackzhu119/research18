@@ -1,0 +1,110 @@
+{
+  "verified_result_sha256": "d4866a4caff3037ce96ffb4d89532577085a5b8b5387ad1920a5a4b1046a97ad",
+  "published_originals": 368,
+  "scored_identifiers_verified": 304,
+  "pair_endpoints_replayed": 19,
+  "rigid_original_files_and_pair_masks_checked": 64,
+  "all_replays_independently_evaluated": 304,
+  "exceeding_frozen_tolerance_by_standard": {
+    "23": 0,
+    "50": 41
+  },
+  "stable_sum_check": [
+    {
+      "artifact_um": 23,
+      "pair": 1,
+      "direction": "down",
+      "file": "23 um step - 07-05-2023/23 um Linearity Test level01 repeat00.datx",
+      "stored_weight_sum": -4.748805515486509e-16,
+      "stable_weight_sum": -6.9692515647368225e-16,
+      "stored_record_minus_pixel_nm": -5.820766091346741e-11,
+      "stable_sum_minus_pixel_nm": -6.184563972055912e-11,
+      "zeroth_moment_change_nm": -8.048472341431484e-12,
+      "all_moments_change_nm": -5.963369239634412e-12
+    },
+    {
+      "artifact_um": 23,
+      "pair": 1,
+      "direction": "up",
+      "file": "23 um step - 07-05-2023/23 um Linearity Test level24 repeat00.datx",
+      "stored_weight_sum": -1.0325670440208823e-15,
+      "stable_weight_sum": -8.105766492044753e-16,
+      "stored_record_minus_pixel_nm": -7.275957614183426e-11,
+      "stable_sum_minus_pixel_nm": -5.820766091346741e-11,
+      "zeroth_moment_change_nm": 7.913625511519064e-12,
+      "all_moments_change_nm": 7.912159139930447e-12
+    },
+    {
+      "artifact_um": 23,
+      "pair": 11,
+      "direction": "down",
+      "file": "23 um step - 07-05-2023/23 um Linearity Test level11 repeat00.datx",
+      "stored_weight_sum": -3.120333852413282e-16,
+      "stable_weight_sum": -5.34186410383608e-16,
+      "stored_record_minus_pixel_nm": -1.2005330063402653e-10,
+      "stable_sum_minus_pixel_nm": -1.5279510989785194e-10,
+      "zeroth_moment_change_nm": -3.019466405325872e-11,
+      "all_moments_change_nm": -3.120741719219647e-11
+    },
+    {
+      "artifact_um": 23,
+      "pair": 11,
+      "direction": "up",
+      "file": "23 um step - 07-05-2023/23 um Linearity Test level14 repeat00.datx",
+      "stored_weight_sum": -1.391573488385145e-15,
+      "stable_weight_sum": -6.143089509302868e-16,
+      "stored_record_minus_pixel_nm": -2.546585164964199e-10,
+      "stable_sum_minus_pixel_nm": -1.6007106751203537e-10,
+      "zeroth_moment_change_nm": 9.010380383088578e-11,
+      "all_moments_change_nm": 8.836760720955546e-11
+    },
+    {
+      "artifact_um": 50,
+      "pair": 1,
+      "direction": "down",
+      "file": "50 um step - 06-07-2023/50 um Linearity Test level01 repeat00.datx",
+      "stored_weight_sum": -9.958367463980267e-12,
+      "stable_weight_sum": -2.3592239273284576e-16,
+      "stored_record_minus_pixel_nm": -4.992252797819674e-07,
+      "stable_sum_minus_pixel_nm": -7.275957614183426e-12,
+      "zeroth_moment_change_nm": 4.992204799316561e-07,
+      "all_moments_change_nm": 4.992189344531006e-07
+    },
+    {
+      "artifact_um": 50,
+      "pair": 1,
+      "direction": "up",
+      "file": "50 um step - 06-07-2023/50 um Linearity Test level18 repeat00.datx",
+      "stored_weight_sum": -1.035038721397541e-11,
+      "stable_weight_sum": -2.220446049250313e-16,
+      "stored_record_minus_pixel_nm": -5.020337994210422e-07,
+      "stable_sum_minus_pixel_nm": -3.637978807091713e-11,
+      "zeroth_moment_change_nm": 5.019995208144857e-07,
+      "all_moments_change_nm": 5.019996590266539e-07
+    },
+    {
+      "artifact_um": 50,
+      "pair": 8,
+      "direction": "down",
+      "file": "50 um step - 06-07-2023/50 um Linearity Test level08 repeat00.datx",
+      "stored_weight_sum": -1.035038721397541e-11,
+      "stable_weight_sum": -2.220446049250313e-16,
+      "stored_record_minus_pixel_nm": -1.2270465958863497e-06,
+      "stable_sum_minus_pixel_nm": -2.9103830456733704e-11,
+      "zeroth_moment_change_nm": 1.2270151712881957e-06,
+      "all_moments_change_nm": 1.227014302798968e-06
+    },
+    {
+      "artifact_um": 50,
+      "pair": 8,
+      "direction": "up",
+      "file": "50 um step - 06-07-2023/50 um Linearity Test level11 repeat00.datx",
+      "stored_weight_sum": -1.035038721397541e-11,
+      "stable_weight_sum": -2.220446049250313e-16,
+      "stored_record_minus_pixel_nm": -1.2239543139003217e-06,
+      "stable_sum_minus_pixel_nm": -2.1827872842550278e-11,
+      "zeroth_moment_change_nm": 1.2239155720942932e-06,
+      "all_moments_change_nm": 1.2239158093543597e-06
+    }
+  ]
+}
