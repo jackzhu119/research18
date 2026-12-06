@@ -1,0 +1,41 @@
+{
+  "round": "round-50",
+  "archive_sha256": "18483ee6bafc17539692734719b6f4a5a350671acae76918e35cb6a93d969c98",
+  "archive_md5": "9a6becf4dbba6a24e7ff9142daa02479",
+  "r49_results_sha256": "c9b79d787c2c4f008d5234ad9d1139e29181655923cc29a417d0aaa53f50bc0e",
+  "protocol_sha256": "b49c39b0d2718256d8bc1b85630f480ed9ab81de76ed217b902745e60297061b",
+  "script_sha256": "1f4765871e3611b6ef0ce0f0853251cb94a1279941c60fad11a91eaf4e950390",
+  "registered_records": 192,
+  "sbf_records": 180,
+  "laser_records": 12,
+  "distinct_native_profiles": 180,
+  "sbf_device_date": [
+    "2022-07-19"
+  ],
+  "laser_device_date": [
+    "2022-08-10"
+  ],
+  "recorded_devices": 2,
+  "recorded_date_gap_days": 22,
+  "sbf_complete_groove_counts": {
+    "1": 84,
+    "0": 7,
+    "2": 89
+  },
+  "coarse_log10_scale_ratio_if_mm_min_max": [
+    0.0,
+    0.1
+  ],
+  "optical_same_session_reference_available": false,
+  "verified_loaded_actuator_transfer_uncertainty_nm": null,
+  "calibration_scoring": "ineligible",
+  "ambiguity_witness": {
+    "synthetic_algebra_check": true,
+    "max_readout_disagreement_nm": 3.637978807091713e-12,
+    "max_differing_latent_height_nm": 56.16578287164157
+  },
+  "files_sha256": {
+    "record_audit.csv": "e0df7f16be58d9a5791d985323434856026173f1220594946b6b69c5d903ae13",
+    "sbf_series.csv": "30485a8b26861f5f5dc6ebb9934022da72ee4e4ddb4bacb0b1bcc801a8cf60cf"
+  }
+}

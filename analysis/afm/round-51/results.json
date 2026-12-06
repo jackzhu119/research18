@@ -1,0 +1,195 @@
+{
+  "round": "round-51",
+  "raw_sha256": "e284745a50d6d43a972c1bb8c83000f7b2c38b3c9932315696300eff4eb271bf",
+  "raw_md5": "273fd6535591242b7ec84013b2eace8b",
+  "r50_results_sha256": "f8ee2328485baebd56403f949ee90baa8e03a5deff05aecb5500683eff33ae71",
+  "protocol_sha256": "af47399c694e176aacacfbf0ffa751cf1adfb2630601dbe7f67c27fbbeb183dc",
+  "script_sha256": "e64678f197007579e8d0480a42685b869137feea74354a709874d54b993afca7",
+  "original_acquisitions": 11,
+  "derived_tr31c_csv": 5,
+  "support_files": 6,
+  "cohort": {
+    "devices": 2,
+    "matched_physical_workpieces": 2,
+    "romes_runs_compared": 4,
+    "tr31c_runs_compared": 2
+  },
+  "first_N_turns_primary": 10,
+  "archive_turns_per_romes_run": 50,
+  "declared_turns_per_romes_file": 10,
+  "angular_samples_per_romes_turn": 2500,
+  "primary_orders": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "reference_uncertainty_um": null,
+  "geometry": {
+    "probe_angles_deg": [
+      0.0,
+      49.75,
+      88.75
+    ],
+    "null_weights": [
+      0.4474541630884622,
+      -0.7108425016522922,
+      0.5426672182650385
+    ],
+    "max_unit_noise_gain": 1.9501774495580653,
+    "weakest_order_upr": 7
+  },
+  "algebraic_control": {
+    "projection_added_center_max_difference_um": 1.1358019925251248e-14,
+    "projection_zero_center_max_difference_um": 3.441754329436769e-16,
+    "coherent_zero_center_max_difference_um": 2.2215299868541707e-16,
+    "coherent_added_center_max_difference_um": 39.74425520143253
+  },
+  "workpieces": {
+    "TK1": {
+      "winding_from_first_record": -1,
+      "development_winding_residual": {
+        "1": 22.81920417381765,
+        "-1": 6.237864319469864
+      },
+      "lag_2500_probe_correlations": [
+        [
+          0.9997026292894176,
+          0.9997517141458503,
+          0.9995431344594852
+        ],
+        [
+          0.9997035653601447,
+          0.9997525170510333,
+          0.9995667364277787
+        ]
+      ],
+      "10": {
+        "holdout_external_rmse_um": {
+          "projection": 0.15469780291273816,
+          "coherent_average": 0.12986368139044815,
+          "median_amplitude": 0.10468047044528811
+        },
+        "holdout_vs_first_record_rmse_um": {
+          "projection": 0.007091067489670615,
+          "coherent_average": 0.014550931128430361,
+          "median_amplitude": 0.01968169100140104
+        },
+        "paired_comparisons": {
+          "coherent_average": {
+            "mse_projection_minus_baseline_um2": 0.007066834481748545,
+            "reference_perturbation_to_possible_flip_um": 0.14769317221100248,
+            "harmonics_projection_closer": 2
+          },
+          "median_amplitude": {
+            "mse_projection_minus_baseline_um2": 0.01297340933338154,
+            "reference_perturbation_to_possible_flip_um": 0.14675181172894947,
+            "harmonics_projection_closer": 3
+          }
+        }
+      },
+      "50": {
+        "holdout_external_rmse_um": {
+          "projection": 0.1540361421222138,
+          "coherent_average": 0.12876377218717502,
+          "median_amplitude": 0.10371642244727389
+        },
+        "holdout_vs_first_record_rmse_um": {
+          "projection": 0.008410016494398865,
+          "coherent_average": 0.003497017812783505,
+          "median_amplitude": 0.006429958422710151
+        },
+        "paired_comparisons": {
+          "coherent_average": {
+            "mse_projection_minus_baseline_um2": 0.007147024052024151,
+            "reference_perturbation_to_possible_flip_um": 0.1461934695660156,
+            "harmonics_projection_closer": 3
+          },
+          "median_amplitude": {
+            "mse_projection_minus_baseline_um2": 0.012970036794633476,
+            "reference_perturbation_to_possible_flip_um": 0.1595681356082212,
+            "harmonics_projection_closer": 2
+          }
+        }
+      }
+    },
+    "TK2": {
+      "winding_from_first_record": -1,
+      "development_winding_residual": {
+        "1": 14067.185930977379,
+        "-1": 6.75982410860729
+      },
+      "lag_2500_probe_correlations": [
+        [
+          0.9995877881906609,
+          0.9996650984565035,
+          0.9994851364363836
+        ],
+        [
+          0.9994291320739703,
+          0.9995158302390732,
+          0.999332107772258
+        ]
+      ],
+      "10": {
+        "holdout_external_rmse_um": {
+          "projection": 0.33683882243817975,
+          "coherent_average": 0.36782883182710796,
+          "median_amplitude": 0.3664038072304721
+        },
+        "holdout_vs_first_record_rmse_um": {
+          "projection": 0.023523864209347402,
+          "coherent_average": 0.01182083010438106,
+          "median_amplitude": 0.017087601040593783
+        },
+        "paired_comparisons": {
+          "coherent_average": {
+            "mse_projection_minus_baseline_um2": -0.02183765722175529,
+            "reference_perturbation_to_possible_flip_um": 0.19182047779942782,
+            "harmonics_projection_closer": 9
+          },
+          "median_amplitude": {
+            "mse_projection_minus_baseline_um2": -0.02079135765144538,
+            "reference_perturbation_to_possible_flip_um": 0.17904738501747194,
+            "harmonics_projection_closer": 8
+          }
+        }
+      },
+      "50": {
+        "holdout_external_rmse_um": {
+          "projection": 0.33499367325454926,
+          "coherent_average": 0.3658848603311559,
+          "median_amplitude": 0.3657064317472395
+        },
+        "holdout_vs_first_record_rmse_um": {
+          "projection": 0.02701698719574665,
+          "coherent_average": 0.013622346385008475,
+          "median_amplitude": 0.018687434301837703
+        },
+        "paired_comparisons": {
+          "coherent_average": {
+            "mse_projection_minus_baseline_um2": -0.021650969898973735,
+            "reference_perturbation_to_possible_flip_um": 0.20011804247826012,
+            "harmonics_projection_closer": 9
+          },
+          "median_amplitude": {
+            "mse_projection_minus_baseline_um2": -0.02152043310072259,
+            "reference_perturbation_to_possible_flip_um": 0.19617760071223797,
+            "harmonics_projection_closer": 7
+          }
+        }
+      }
+    }
+  },
+  "harmonics_sha256": "97be76e2801b4b6c9d0441bace3c1e05cf030d0a53d850662e509f44324fe9f1"
+}
