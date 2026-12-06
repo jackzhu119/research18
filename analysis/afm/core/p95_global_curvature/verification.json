@@ -1,0 +1,52 @@
+{
+  "result_sha256": "c474027c00e88917d3d06b2aeaa3968de94484d2bb5238d962572ff1ce1f1d4a",
+  "program_sha256": "6243f80985d67a71860538d632480a168589e41d1321fe094265f7a7d95a5177",
+  "protocol_sha256": "2b2fd6fb589fa0915674af96b83352dadaf89302dfe5b957eee043d25bb2629c",
+  "theory_sha256": "333ecb97d3c1596e662365dbb7ac2fd9c6cac6535356a46af0f8bf90334416f8",
+  "verifier_sha256": "f2ffd1f7bbaf6c08afb105703ce226961008d0d07462055c558c90448c393654",
+  "checkpoint_sha256": "f1110aa7c70e2a720b3e2188987fd4e6dcfa329dff5a6a902df47849d7a1b7e8",
+  "analytic_fallback_npz_sha256": "8e9c98add21030e818ac9b191c85ef972888db2a2ba8714d2b96440b581d612d",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "parent_result_sha256": "34268ff4cb0038a275b1c5dd5d19739e5111107f0a81389fd3e8821cf221a741",
+  "original_acquisitions_previously_registered": 18,
+  "original_acquisitions_previously_replayed_R55": 4,
+  "raw_rasters_scored_here": 0,
+  "new_real_measurements": 0,
+  "inherited_covers_nm": [
+    [
+      2.9459799822781156,
+      4.592605894268206
+    ],
+    [
+      -0.09715522614323488,
+      1.4522538179740512
+    ]
+  ],
+  "replayed_analytic_p95_nm": [
+    3.75402570565515,
+    0.6400594736018811
+  ],
+  "replayed_max_readout_error_nm": [
+    0.2,
+    0.1,
+    0.1
+  ],
+  "replayed_analytic_curvature_bounds_nm_inverse": [
+    0.0017408,
+    0.004479644444444444
+  ],
+  "replayed_seven_aperture_fallback_nm": -0.20545744429439936,
+  "outer_duals_returned": 0,
+  "skew_line_gauge": {
+    "interpolation_cap_nm": 1820.4374197074892,
+    "mixed_term_cap_nm": 516915.22304089786,
+    "height_change_cap_nm_after_plane_gauge": 514705.1477809499,
+    "skew_line_bilinear_response": 0.014088479801365355
+  },
+  "R62_witness_necessary_native_curvature_nm_inverse": [
+    0.06436178446136788,
+    1131.1786493715401
+  ],
+  "outer_timeouts": 7,
+  "inner_timeouts": 1
+}

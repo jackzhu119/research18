@@ -1,0 +1,61 @@
+{
+  "activity": "global_outer_lower",
+  "apertures": [
+    {
+      "aperture_index": 92,
+      "old_lower_nm": -0.17364358984867564,
+      "lower_nm": -0.17364358984867564,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "proof": null
+    },
+    {
+      "aperture_index": 91,
+      "old_lower_nm": -0.18235852121837334,
+      "lower_nm": -0.18235852121837334,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "proof": null
+    },
+    {
+      "aperture_index": 65,
+      "old_lower_nm": -0.1853117042127229,
+      "lower_nm": -0.1853117042127229,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "proof": null
+    },
+    {
+      "aperture_index": 64,
+      "old_lower_nm": -0.1866537638168204,
+      "lower_nm": -0.1866537638168204,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "proof": null
+    },
+    {
+      "aperture_index": 38,
+      "old_lower_nm": -0.19844546084465273,
+      "lower_nm": -0.19844546084465273,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "proof": null
+    },
+    {
+      "aperture_index": 37,
+      "old_lower_nm": -0.20012892441976768,
+      "lower_nm": -0.20012892441976768,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "proof": null
+    },
+    {
+      "aperture_index": 11,
+      "old_lower_nm": -0.21535326691871534,
+      "lower_nm": -0.21535326691871534,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "proof": null
+    }
+  ]
+}
