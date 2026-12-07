@@ -1,0 +1,123 @@
+{
+  "result_sha256": "c07ec09e193eb2fb3fc141a02af955cfad417c58d3ea85c6ee7337d37026f009",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verifier_sha256": "c4a3e398a92659351263be50e622d37104366483a404839b780e967d59a7d5d8",
+  "program_sha256": "1096c4a753713504c03036606b9b306fa83dd29e6806b444a49146691b5e1929",
+  "checkpoint_sha256": "2085b4c7289185c5b14eb8ff329d2e0b320980d9a04d6a6da7c8d5a09be9efb2",
+  "protocol_sha256": "7bdba1072d575c014ae8e3806769454ca120300c8bed17d868dcaa62d5ed0f06",
+  "theory_sha256": "03c62036778716382f50dafab1ebc120077be09c0f89571c16c6cd6028bd684a",
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "checked_original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "four_physical_target_distances_checked": true,
+  "nontrivial_projection_duals": 2,
+  "exact_fast_row_replays": 1024,
+  "verified_distance_inequalities": 2,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "methods": {
+    "original_axes": {
+      "mean": {
+        "distance_lower_nm": 0.0,
+        "box_lower_nm": 0.0,
+        "disjoint_lower_nm": 0.0,
+        "full_row_lower_nm": 0.0,
+        "best_physical_distance_nm": 0.4914224213701682,
+        "target_P95_nm": -0.07879113162265731,
+        "exclusion_exceeds_sign_margin": false,
+        "solver_status": 1,
+        "lp_wall_seconds": 16.36161791300401,
+        "fast_row_status_counts": {
+          "-1": 256
+        },
+        "centered_cut_support_size": 0,
+        "row_certificate_sha256": "87a39833f91d20ec7cb5a4a8be03936a6b4b217f9172fa25e5671913c334af17",
+        "candidate": null
+      },
+      "relative": {
+        "distance_lower_nm": 0.0,
+        "box_lower_nm": 0.0,
+        "disjoint_lower_nm": 0.0,
+        "full_row_lower_nm": 0.0,
+        "best_physical_distance_nm": 0.7787802057324729,
+        "target_P95_nm": -0.07879113162266242,
+        "exclusion_exceeds_sign_margin": false,
+        "solver_status": 4,
+        "lp_wall_seconds": 13.34031453996431,
+        "fast_row_status_counts": {
+          "-1": 256
+        },
+        "centered_cut_support_size": 0,
+        "row_certificate_sha256": "87a39833f91d20ec7cb5a4a8be03936a6b4b217f9172fa25e5671913c334af17",
+        "candidate": null
+      }
+    },
+    "rotated_axes": {
+      "mean": {
+        "distance_lower_nm": 0.16051788927172625,
+        "box_lower_nm": 0.15533093903785242,
+        "disjoint_lower_nm": 0.15669393741158275,
+        "full_row_lower_nm": 0.16051788927172594,
+        "best_physical_distance_nm": 0.5210239560712709,
+        "target_P95_nm": -0.07890322976926599,
+        "exclusion_exceeds_sign_margin": true,
+        "solver_status": 0,
+        "lp_wall_seconds": 14.13461880601244,
+        "fast_row_status_counts": {
+          "-1": 128,
+          "0": 128
+        },
+        "centered_cut_support_size": 13,
+        "row_certificate_sha256": "6205d8e5c416edae8bc7b9234af97899cd7c40001d558fcc2140a45761d2e435",
+        "candidate": {
+          "P95_nm": 0.09012740838458706,
+          "distance_nm": 0.17369483247053313,
+          "step": 0.9698546367273463,
+          "checked_fast_stencils": 25655,
+          "fast_violations": 2056,
+          "maximum_excess_nm": 1.1178083126583673
+        }
+      },
+      "relative": {
+        "distance_lower_nm": 0.1581436532293839,
+        "box_lower_nm": 0.15316489227628732,
+        "disjoint_lower_nm": 0.1544697283745255,
+        "full_row_lower_nm": 0.1581436532293838,
+        "best_physical_distance_nm": 0.5406238914115488,
+        "target_P95_nm": -0.07890322957226165,
+        "exclusion_exceeds_sign_margin": true,
+        "solver_status": 0,
+        "lp_wall_seconds": 12.583542752021458,
+        "fast_row_status_counts": {
+          "-1": 131,
+          "0": 125
+        },
+        "centered_cut_support_size": 13,
+        "row_certificate_sha256": "de48def081edc7f9f444057feb3da6a37317a6e334a77acf56b4561914eb619f",
+        "candidate": {
+          "P95_nm": 0.16592313817994112,
+          "distance_nm": 0.25533683027114873,
+          "step": 0.8382465276855428,
+          "checked_fast_stencils": 25655,
+          "fast_violations": 2044,
+          "maximum_excess_nm": 0.7934360412799109
+        }
+      }
+    }
+  }
+}

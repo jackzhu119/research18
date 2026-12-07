@@ -1,0 +1,4 @@
+{"layout": "original_axes", "mode": "mean", "distance_lower_nm": 0.0, "distance_upper_nm": 0.4914224213701682, "excludes_sign_margin": false, "status": 1}
+{"layout": "original_axes", "mode": "relative", "distance_lower_nm": 0.0, "distance_upper_nm": 0.7787802057324729, "excludes_sign_margin": false, "status": 4}
+{"layout": "rotated_axes", "mode": "mean", "distance_lower_nm": 0.16051788927172625, "distance_upper_nm": 0.5210239560712709, "excludes_sign_margin": true, "status": 0}
+{"layout": "rotated_axes", "mode": "relative", "distance_lower_nm": 0.1581436532293839, "distance_upper_nm": 0.5406238914115488, "excludes_sign_margin": true, "status": 0}

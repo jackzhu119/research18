@@ -1,0 +1,485 @@
+{
+  "program_sha256": "1096c4a753713504c03036606b9b306fa83dd29e6806b444a49146691b5e1929",
+  "protocol_sha256": "7bdba1072d575c014ae8e3806769454ca120300c8bed17d868dcaa62d5ed0f06",
+  "theory_sha256": "03c62036778716382f50dafab1ebc120077be09c0f89571c16c6cd6028bd684a",
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "parent_result_sha256": "472a0d7404d6e7f47198d0f4a9b5eb4eaf9f7669d7253218c05cb5182062245b",
+  "parent_verification_sha256": "258ba882b7e5313df4787581b18adb0460e16c311c23e233364e7d5a241cc3a3",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "new_real_acquisitions": 0,
+  "fixed_budget_seconds": 120.0,
+  "per_projection_seconds": 16.0,
+  "per_fast_row_seconds": 0.03125,
+  "controls": {
+    "opposite_distance_nm": 0.2,
+    "coincident_distance_nm": 0.0,
+    "rank_exchange_control_nm": 0.25,
+    "uniform_shift_attains_Lipschitz_constant": true
+  },
+  "stage": "case_completed",
+  "cases": {
+    "original_axes": {
+      "mean": {
+        "system_sha256": "0d3b7b4b77968089d93b53c1af19eff38fb0f91e9f3e420725f5cea07ba197df",
+        "matrix_shape": [
+          30528,
+          27483
+        ],
+        "target_P95_exact_nm": [
+          "-23816572308643626146679240230819",
+          "302274784206740466272310269050880"
+        ],
+        "target_P95_nm": -0.07879113162265731,
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+        "projection_seconds": 16.36161791300401,
+        "dual_returned": false,
+        "numeric_distance_nm": null,
+        "rational_box_projection_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "R65_disjoint_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "all_fast_rows_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "distance_lower_nm": 0.0,
+        "distance_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "physical_distance_upper_nm": 0.4914224213701682,
+        "analytic_seed_distance_exact_nm": [
+          "25396081138080143319234068406117",
+          "30227478420674046627231026905088"
+        ],
+        "R75_witness_distance_exact_nm": [
+          "59417842549608596970599334478447",
+          "120909913682696186508924107620352"
+        ],
+        "global_depth_cut": null,
+        "strictly_excludes_frozen_vector": false,
+        "excludes_entire_sign_margin_ball": false,
+        "exact_finite_candidate": null,
+        "certificate": "original_axes-mean-raw-projection.npz",
+        "certificate_sha256": "87a39833f91d20ec7cb5a4a8be03936a6b4b217f9172fa25e5671913c334af17",
+        "parent_R82_rank_certificate_sha256": "db6c05be6f13b6375509b1be82abbffe87f4203f401d71180fda6399a8976488",
+        "inherited_physical_minimum_bracket_nm": [
+          -0.08286458859717227,
+          0.2808160744574227
+        ]
+      },
+      "relative": {
+        "system_sha256": "a607c89f68d2b86367942669b6dfbc7a0cfc3c6c8d26f3ad099a98edd24e66c2",
+        "matrix_shape": [
+          30530,
+          27483
+        ],
+        "target_P95_exact_nm": [
+          "-11838326436567840711838225636645",
+          "150249478497943342797915984756736"
+        ],
+        "target_P95_nm": -0.07879113162266242,
+        "solver_status": 4,
+        "solver_message": "The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)",
+        "projection_seconds": 13.34031453996431,
+        "dual_returned": false,
+        "numeric_distance_nm": null,
+        "rational_box_projection_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "R65_disjoint_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "all_fast_rows_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "distance_lower_nm": 0.0,
+        "distance_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "physical_distance_upper_nm": 0.7787802057324729,
+        "analytic_seed_distance_exact_nm": [
+          "1309854368378281043318409581917",
+          "1633146505412427639107782443008"
+        ],
+        "R75_witness_distance_exact_nm": [
+          "29252829943956269759038648115395",
+          "37562369624485835699478996189184"
+        ],
+        "global_depth_cut": null,
+        "strictly_excludes_frozen_vector": false,
+        "excludes_entire_sign_margin_ball": false,
+        "exact_finite_candidate": null,
+        "certificate": "original_axes-relative-raw-projection.npz",
+        "certificate_sha256": "87a39833f91d20ec7cb5a4a8be03936a6b4b217f9172fa25e5671913c334af17",
+        "parent_R82_rank_certificate_sha256": "f9c0cf8e912c483260fe13b00e30cd0c149943d9ff271c870df8e4786ba2b740",
+        "inherited_physical_minimum_bracket_nm": [
+          -0.08286458859717227,
+          0.4009506211029042
+        ]
+      }
+    },
+    "rotated_axes": {
+      "mean": {
+        "system_sha256": "ffa4569b736da6875856050921415104fbe508ec24968903378609844f686857",
+        "matrix_shape": [
+          30528,
+          27483
+        ],
+        "target_P95_exact_nm": [
+          "-8041563407735683639283832732371",
+          "101916783777436645956816690216960"
+        ],
+        "target_P95_nm": -0.07890322976926599,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "projection_seconds": 14.13461880601244,
+        "dual_returned": true,
+        "numeric_distance_nm": 0.15534389447246041,
+        "rational_box_projection_lower_exact_nm": [
+          "243757026748436546294465461498136475528653458740096557301",
+          "1569275433846670190958947355801916604025588861116008628224"
+        ],
+        "R65_disjoint_lower_exact_nm": [
+          "1258987246657046996623607961001866235472967387398807626163431962310571",
+          "8034690221294951377709810461705813012611014968913964176506880000000000"
+        ],
+        "all_fast_rows_lower_exact_nm": [
+          "15743548770439968763169978862600283245515516299975440291371998147",
+          "98079714615416886934934209737619787751599303819750539264000000000"
+        ],
+        "distance_lower_nm": 0.16051788927172625,
+        "distance_lower_exact_nm": [
+          "26720823152911392067804279616941736606781052179132102205963497926917198520111629",
+          "166466325181227125228294634284619501007908550742621880354931044180295680000000000"
+        ],
+        "physical_distance_upper_nm": 0.5210239560712709,
+        "analytic_seed_distance_exact_nm": [
+          "12428548364084547389872933458007",
+          "15287517566615496893522503532544"
+        ],
+        "R75_witness_distance_exact_nm": [
+          "15930325762134111583169451570497",
+          "30575035133230993787045007065088"
+        ],
+        "global_depth_cut": {
+          "direction": [
+            [
+              3,
+              "1363469209101839",
+              "9007199254740992"
+            ],
+            [
+              9,
+              "7366123854321149",
+              "72057594037927936"
+            ],
+            [
+              17,
+              "-3295096124844211",
+              "72057594037927936"
+            ],
+            [
+              20,
+              "-4820597094915605",
+              "36028797018963968"
+            ],
+            [
+              26,
+              "-3189229520860923",
+              "288230376151711744"
+            ],
+            [
+              30,
+              "-1850564758492941",
+              "18014398509481984"
+            ],
+            [
+              31,
+              "-481847554064887",
+              "288230376151711744"
+            ],
+            [
+              38,
+              "387686645664015",
+              "9007199254740992"
+            ],
+            [
+              87,
+              "8449770962941817",
+              "72057594037927936"
+            ],
+            [
+              90,
+              "3007379262464577",
+              "36028797018963968"
+            ],
+            [
+              94,
+              "320895453882263",
+              "36028797018963968"
+            ],
+            [
+              98,
+              "-1111377959599923",
+              "18014398509481984"
+            ],
+            [
+              101,
+              "-2468518123516535",
+              "18014398509481984"
+            ]
+          ],
+          "centered_lower_exact_nm": [
+            "-25129172358068764582527244220176644040313850077134604380628001853",
+            "98079714615416886934934209737619787751599303819750539264000000000"
+          ],
+          "target_value_exact_nm": [
+            "-459061725634927363310045962803816209412730894229",
+            "1101581734662871417127174092197341667678102749184"
+          ],
+          "normalized_distance_lower_exact_nm": [
+            "26720823152911392067804279616941736606781052179132102205963497926917198520111629",
+            "166466325181227125228294634284619501007908550742621880354931044180295680000000000"
+          ]
+        },
+        "strictly_excludes_frozen_vector": true,
+        "excludes_entire_sign_margin_ball": true,
+        "exact_finite_candidate": {
+          "shared_raw_line_fraction": [
+            "1934281311383407",
+            "1994403324100608"
+          ],
+          "distance_exact_nm": [
+            "1456880574153362385288552818215869133558908762962627228174759940784972511",
+            "8387587318698834578060686943870211757482018101050755025152007858808684544"
+          ],
+          "P95_exact_nm": [
+            "256548347766015680436328173214414633141415094197835057226423",
+            "2846507542647689477261051386926147584937958009836573548347392"
+          ],
+          "P95_nm": 0.09012740838458706,
+          "distance_nm": 0.17369483247053313,
+          "minimum_encoded_row_slack_exact_nm": [
+            "0",
+            "1"
+          ],
+          "original_known_fast_second_difference_audit": {
+            "known_stencils": 25655,
+            "violations": 2056,
+            "maximum_excess_exact_nm": [
+              "33467158775385637992192880975032784655519",
+              "29939980224153255844130649538560000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              192
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "-3570333268388815486481268935687255",
+              "3065853974953293398438978512748544"
+            ],
+            "maximum_excess_nm": 1.1178083126583673
+          },
+          "continuous_surface_certified": false
+        },
+        "certificate": "rotated_axes-mean-raw-projection.npz",
+        "certificate_sha256": "6205d8e5c416edae8bc7b9234af97899cd7c40001d558fcc2140a45761d2e435",
+        "parent_R82_rank_certificate_sha256": "da8a7c12deac108d6ac84d2a045d1458e836ea6194d7fb8ddd4ff2b182793870",
+        "inherited_physical_minimum_bracket_nm": [
+          -0.08286458859717258,
+          0.3101199788477318
+        ]
+      },
+      "relative": {
+        "system_sha256": "67311eb9f4133c072545cea1a37400b1490d0261be63638878de0c85558574b6",
+        "matrix_shape": [
+          30530,
+          27483
+        ],
+        "target_P95_exact_nm": [
+          "-121457817027320811411042420667517",
+          "1539326307500335798314345399582720"
+        ],
+        "target_P95_nm": -0.07890322957226165,
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "projection_seconds": 12.583542752021458,
+        "dual_returned": true,
+        "numeric_distance_nm": 0.1531649775014113,
+        "rational_box_projection_lower_exact_nm": [
+          "3845726444431188757225299158184284550544847790264454751609",
+          "25108406941546723055343157692830665664409421777856138051584"
+        ],
+        "R65_disjoint_lower_exact_nm": [
+          "19392444000888861987741520636296805689083334927370338868090624946637",
+          "125542034707733615276715788464153328322047108889280690257920000000000"
+        ],
+        "all_fast_rows_lower_exact_nm": [
+          "4963419000632772909949666594051090025901434417890465292671916144319",
+          "31385508676933403819178947116038332080511777222320172564480000000000"
+        ],
+        "distance_lower_nm": 0.1581436532293839,
+        "distance_lower_exact_nm": [
+          "4712478211865130333404436913988184882233752423746869127449610970776889761212168453",
+          "29798718542499989188718798821544524772216198505711153028562909384576860160000000000"
+        ],
+        "physical_distance_upper_nm": 0.5406238914115488,
+        "analytic_seed_distance_exact_nm": [
+          "126692094979305320295166939582673",
+          "153932630750033579831434539958272"
+        ],
+        "R75_witness_distance_exact_nm": [
+          "166439315702600384475404665494295",
+          "307865261500067159662869079916544"
+        ],
+        "global_depth_cut": {
+          "direction": [
+            [
+              3,
+              "650481612569741",
+              "4503599627370496"
+            ],
+            [
+              9,
+              "8312297416090071",
+              "72057594037927936"
+            ],
+            [
+              17,
+              "-6565617193543687",
+              "144115188075855872"
+            ],
+            [
+              20,
+              "-4920438640750791",
+              "36028797018963968"
+            ],
+            [
+              26,
+              "-7267256604081565",
+              "576460752303423488"
+            ],
+            [
+              30,
+              "-1701792597773189",
+              "18014398509481984"
+            ],
+            [
+              38,
+              "47930115148067",
+              "2251799813685248"
+            ],
+            [
+              66,
+              "223313315068403",
+              "18014398509481984"
+            ],
+            [
+              87,
+              "4185474039142887",
+              "36028797018963968"
+            ],
+            [
+              90,
+              "3204998479395231",
+              "36028797018963968"
+            ],
+            [
+              94,
+              "8190290532365549",
+              "1152921504606846976"
+            ],
+            [
+              98,
+              "-589054018041049",
+              "9007199254740992"
+            ],
+            [
+              101,
+              "-5033020095578201",
+              "36028797018963968"
+            ]
+          ],
+          "centered_lower_exact_nm": [
+            "-8211830604437791403224225380148253441452408444876346744448083855681",
+            "31385508676933403819178947116038332080511777222320172564480000000000"
+          ],
+          "target_value_exact_nm": [
+            "-4138925471350745672900630169316900478532197813047",
+            "9859568902912161910452448116966649544262029410304"
+          ],
+          "normalized_distance_lower_exact_nm": [
+            "4712478211865130333404436913988184882233752423746869127449610970776889761212168453",
+            "29798718542499989188718798821544524772216198505711153028562909384576860160000000000"
+          ]
+        },
+        "strictly_excludes_frozen_vector": true,
+        "excludes_entire_sign_margin_ball": true,
+        "exact_finite_candidate": {
+          "shared_raw_line_fraction": [
+            "1934281311383407",
+            "2307532745437184"
+          ],
+          "distance_exact_nm": [
+            "898217730966825157788449955397868462430820147092265722057113289188097484279",
+            "3517775833642896779963623664308455761575626778391555460100498054894653014016"
+          ],
+          "P95_exact_nm": [
+            "5464547122877083779883839869169941715162066523644429240271597",
+            "32934207867686699374862624927193653441892367696225575800668160"
+          ],
+          "P95_nm": 0.16592313817994112,
+          "distance_nm": 0.25533683027114873,
+          "minimum_encoded_row_slack_exact_nm": [
+            "0",
+            "1"
+          ],
+          "original_known_fast_second_difference_audit": {
+            "known_stencils": 25655,
+            "violations": 2044,
+            "maximum_excess_exact_nm": [
+              "329821955778948384464245096448737936978819",
+              "415688144499844778655354516930560000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              127
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "35763299831746168475572839231281595",
+              "42566465996784105334308302533689344"
+            ],
+            "maximum_excess_nm": 0.7934360412799109
+          },
+          "continuous_surface_certified": false
+        },
+        "certificate": "rotated_axes-relative-raw-projection.npz",
+        "certificate_sha256": "de48def081edc7f9f444057feb3da6a37317a6e334a77acf56b4561914eb619f",
+        "parent_R82_rank_certificate_sha256": "1579878cb152915cf96827cbe68c16c968dbd0b3fbd8a92ef6c66bd9b84ed7a7",
+        "inherited_physical_minimum_bracket_nm": [
+          -0.08286458859717258,
+          0.3593433955900263
+        ]
+      }
+    }
+  }
+}

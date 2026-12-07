@@ -1,0 +1,17 @@
+{
+  "checkpoint.json": "2085b4c7289185c5b14eb8ff329d2e0b320980d9a04d6a6da7c8d5a09be9efb2",
+  "exposure.json": "04711da3b0e078994aa38d5f57977ec01c149a272c51656de6f0f87e2e9809b1",
+  "original_axes-mean-raw-projection.npz": "87a39833f91d20ec7cb5a4a8be03936a6b4b217f9172fa25e5671913c334af17",
+  "original_axes-relative-raw-projection.npz": "87a39833f91d20ec7cb5a4a8be03936a6b4b217f9172fa25e5671913c334af17",
+  "p95_adverse_depth_projection.py": "1096c4a753713504c03036606b9b306fa83dd29e6806b444a49146691b5e1929",
+  "protocol.md": "7bdba1072d575c014ae8e3806769454ca120300c8bed17d868dcaa62d5ed0f06",
+  "results.json": "c07ec09e193eb2fb3fc141a02af955cfad417c58d3ea85c6ee7337d37026f009",
+  "review.md": "3969beeb6e53d834a27c60082efec3466321521861cb27a369cae014c1dd3410",
+  "rotated_axes-mean-raw-projection.npz": "6205d8e5c416edae8bc7b9234af97899cd7c40001d558fcc2140a45761d2e435",
+  "rotated_axes-relative-raw-projection.npz": "de48def081edc7f9f444057feb3da6a37317a6e334a77acf56b4561914eb619f",
+  "run.log": "45ebd829e0e541bd851f71c41976e2ee9efb41f0dfd3d373a01cb61abd891b2a",
+  "status.json": "afe3f0794464e49e3815b4865ec56b7f33ea341b28a558602e040174aeba7419",
+  "theory.md": "03c62036778716382f50dafab1ebc120077be09c0f89571c16c6cd6028bd684a",
+  "verification.json": "525b75e76e8245dc2bac8b521b4aae0e8d8d0ccf622fbff185f6221ba5f880b4",
+  "verify_adverse_depth_projection.py": "c4a3e398a92659351263be50e622d37104366483a404839b780e967d59a7d5d8"
+}

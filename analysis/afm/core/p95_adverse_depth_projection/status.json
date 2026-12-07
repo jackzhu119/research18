@@ -1,0 +1,11 @@
+{
+  "round": "round-83",
+  "started_at_utc": "2026-12-07T16:18:01+00:00",
+  "program": "/workspace/afm-research/core/p95_adverse_depth_projection/p95_adverse_depth_projection.py",
+  "state": "completed",
+  "pid": 67813,
+  "identity": "36336860",
+  "result_sha256": "c07ec09e193eb2fb3fc141a02af955cfad417c58d3ea85c6ee7337d37026f009",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T16:19:18+00:00"
+}
