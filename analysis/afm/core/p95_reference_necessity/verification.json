@@ -1,0 +1,120 @@
+{
+  "result_sha256": "05cf3a84ed1a4a89a5944b4c0c6764a762230a7059be6b9e465ba10154a8bbc4",
+  "program_sha256": "a06b08c9aa69e285cba5095dde197ef2394c0c4418a0f2fdcd72c77b4ec4958f",
+  "verifier_sha256": "66aefbb948f102dcf9186927e9b32a52d04b8a5d8a9887f77e16648676366b4b",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "protocol_sha256": "698a9321587bf347cf87818520192789122db25989097263e9b86fb0c44d13c9",
+  "theory_sha256": "53a286bd9402c174992b23496189aebc6486c7214c7fd562771ec2a2d18fc0af",
+  "checkpoint_sha256": "f05403f8bf54f8023c63f3cc5c890213278292c5cc502754566881b698a0b9ba",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "certified_support_LPs": 4,
+  "exact_fast_row_replays": 1024,
+  "old_only_exclusions": 1,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "methods": {
+    "mean": {
+      "target_P95_nm": -0.07879113162265731,
+      "fixed_direction_support_size": 13,
+      "added_raw_rows": 6,
+      "models": {
+        "old_702": {
+          "box_directional_lower_nm": -0.266995820030246,
+          "four_point_directional_lower_nm": -0.2656207992273595,
+          "full_fast_directional_lower_nm": -0.26179501317897585,
+          "physical_directional_upper_nm": -0.11690336092112234,
+          "distance_lower_nm": 0.11303774093324898,
+          "covers_sign_margin": true,
+          "optimizing_columns": 2813,
+          "raw_constraint_rows": 6932,
+          "optimization_seconds": 0.7608779559959657,
+          "numerical_candidate_maximum_raw_excess_nm": 1.4916723978580446e-06,
+          "numerical_candidate_rows_exceeding_rhs": 623,
+          "scored_fast_rows": {
+            "-1": 127,
+            "0": 129
+          },
+          "certificate_sha256": "c7beb562d0e2018333e045505e64f73b7880e09ce94b76159c192efd816e1ed0"
+        },
+        "original_five_and_drift": {
+          "box_directional_lower_nm": -0.26659379886167717,
+          "four_point_directional_lower_nm": -0.26522961986930893,
+          "full_fast_directional_lower_nm": -0.2613906787082625,
+          "physical_directional_upper_nm": -0.11690336092112234,
+          "distance_lower_nm": 0.11344207540396234,
+          "covers_sign_margin": true,
+          "optimizing_columns": 2818,
+          "raw_constraint_rows": 6938,
+          "optimization_seconds": 0.4832520470372401,
+          "numerical_candidate_maximum_raw_excess_nm": 1.398621594158472e-07,
+          "numerical_candidate_rows_exceeding_rhs": 723,
+          "scored_fast_rows": {
+            "-1": 128,
+            "0": 128
+          },
+          "certificate_sha256": "5c3ef105c7a976f6853efa03ca2c4cdd8e122200625b2472a15aea3bc423cc02"
+        }
+      }
+    },
+    "relative": {
+      "target_P95_nm": -0.07879113162266242,
+      "fixed_direction_support_size": 13,
+      "added_raw_rows": 8,
+      "models": {
+        "old_702": {
+          "box_directional_lower_nm": -0.27082210247372707,
+          "four_point_directional_lower_nm": -0.2694968052958774,
+          "full_fast_directional_lower_nm": -0.26579689467574535,
+          "physical_directional_upper_nm": -0.07918060913153699,
+          "distance_lower_nm": 0.0,
+          "covers_sign_margin": false,
+          "optimizing_columns": 2813,
+          "raw_constraint_rows": 6932,
+          "optimization_seconds": 0.5745561770163476,
+          "numerical_candidate_maximum_raw_excess_nm": 5.308761706158526e-06,
+          "numerical_candidate_rows_exceeding_rhs": 668,
+          "scored_fast_rows": {
+            "-1": 131,
+            "0": 125
+          },
+          "certificate_sha256": "f17ee47792213dfc36b8485eeb79a19134e9bdbdae5027f6401aae538286c39b"
+        },
+        "original_five_and_drift": {
+          "box_directional_lower_nm": -0.27086473285659773,
+          "four_point_directional_lower_nm": -0.26952794072294234,
+          "full_fast_directional_lower_nm": -0.26585292102908614,
+          "physical_directional_upper_nm": -0.07918060913153699,
+          "distance_lower_nm": 0.0,
+          "covers_sign_margin": false,
+          "optimizing_columns": 2818,
+          "raw_constraint_rows": 6940,
+          "optimization_seconds": 0.412464811000973,
+          "numerical_candidate_maximum_raw_excess_nm": 9.567203607717288e-07,
+          "numerical_candidate_rows_exceeding_rhs": 745,
+          "scored_fast_rows": {
+            "-1": 129,
+            "0": 127
+          },
+          "certificate_sha256": "640b6ee4487f996c0ef4bef9a9d89a47422e4a4d38f8c45ea7ae8c9696c19654"
+        }
+      }
+    }
+  }
+}

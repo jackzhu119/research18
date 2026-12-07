@@ -1,0 +1,17 @@
+{
+  "checkpoint.json": "f05403f8bf54f8023c63f3cc5c890213278292c5cc502754566881b698a0b9ba",
+  "exposure.json": "551637f8c960a27c1a21be64de8451de0d76b78c71fdb8d494d91a4a8ac23beb",
+  "mean-old_702-support.npz": "c7beb562d0e2018333e045505e64f73b7880e09ce94b76159c192efd816e1ed0",
+  "mean-original_five_and_drift-support.npz": "5c3ef105c7a976f6853efa03ca2c4cdd8e122200625b2472a15aea3bc423cc02",
+  "p95_reference_necessity.py": "a06b08c9aa69e285cba5095dde197ef2394c0c4418a0f2fdcd72c77b4ec4958f",
+  "protocol.md": "698a9321587bf347cf87818520192789122db25989097263e9b86fb0c44d13c9",
+  "relative-old_702-support.npz": "f17ee47792213dfc36b8485eeb79a19134e9bdbdae5027f6401aae538286c39b",
+  "relative-original_five_and_drift-support.npz": "640b6ee4487f996c0ef4bef9a9d89a47422e4a4d38f8c45ea7ae8c9696c19654",
+  "results.json": "05cf3a84ed1a4a89a5944b4c0c6764a762230a7059be6b9e465ba10154a8bbc4",
+  "review.md": "fa1be58ea9e7c013d94b4b09814279ed48f02f09967b3c56c647e0d8030b27bf",
+  "run.log": "7b81fd8d24113c0ef66f4f3098929d1c065ec99b589c1f4a5666a2b893864b55",
+  "status.json": "2d544cab62ad7c080fcbe15a13e831bc9261ba9090bef120fd4260ac5e89425f",
+  "theory.md": "53a286bd9402c174992b23496189aebc6486c7214c7fd562771ec2a2d18fc0af",
+  "verification.json": "8e3ced4c8f7710a0ccdaf6edc010e73c9a793b25a200372e4ea62f0961f78dad",
+  "verify_reference_necessity.py": "66aefbb948f102dcf9186927e9b32a52d04b8a5d8a9887f77e16648676366b4b"
+}

@@ -1,0 +1,11 @@
+{
+  "round": "round-84",
+  "started_at_utc": "2026-12-07T17:15:02+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_necessity/p95_reference_necessity.py",
+  "state": "completed",
+  "pid": 68081,
+  "identity": "36678980",
+  "result_sha256": "05cf3a84ed1a4a89a5944b4c0c6764a762230a7059be6b9e465ba10154a8bbc4",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T17:15:21+00:00"
+}

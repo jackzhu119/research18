@@ -1,0 +1,412 @@
+{
+  "parent_R83_result_sha256": "c07ec09e193eb2fb3fc141a02af955cfad417c58d3ea85c6ee7337d37026f009",
+  "parent_R83_verification_sha256": "525b75e76e8245dc2bac8b521b4aae0e8d8d0ccf622fbff185f6221ba5f880b4",
+  "program_sha256": "a06b08c9aa69e285cba5095dde197ef2394c0c4418a0f2fdcd72c77b4ec4958f",
+  "protocol_sha256": "698a9321587bf347cf87818520192789122db25989097263e9b86fb0c44d13c9",
+  "theory_sha256": "53a286bd9402c174992b23496189aebc6486c7214c7fd562771ec2a2d18fc0af",
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "new_real_acquisitions": 0,
+  "fixed_budget_seconds": 120.0,
+  "per_support_lp_seconds": 16.0,
+  "per_fast_row_seconds": 0.03125,
+  "controls": {
+    "independent_box_lower_nm": -0.4,
+    "mean_reference_lower_nm": -0.4,
+    "difference_reference_lower_nm": -0.1
+  },
+  "stage": "condition_completed",
+  "cases": {
+    "mean": {
+      "R83_donor_certificate_sha256": "6205d8e5c416edae8bc7b9234af97899cd7c40001d558fcc2140a45761d2e435",
+      "R82_original_target_certificate_sha256": "db6c05be6f13b6375509b1be82abbffe87f4203f401d71180fda6399a8976488",
+      "unit_l1_centered_direction": [
+        [
+          3,
+          "21815507345629424",
+          "144115188075855895"
+        ],
+        [
+          9,
+          "14732247708642298",
+          "144115188075855895"
+        ],
+        [
+          17,
+          "-6590192249688422",
+          "144115188075855895"
+        ],
+        [
+          20,
+          "-3856477675932484",
+          "28823037615171179"
+        ],
+        [
+          26,
+          "-3189229520860923",
+          "288230376151711790"
+        ],
+        [
+          30,
+          "-14804518067943528",
+          "144115188075855895"
+        ],
+        [
+          31,
+          "-481847554064887",
+          "288230376151711790"
+        ],
+        [
+          38,
+          "1240597266124848",
+          "28823037615171179"
+        ],
+        [
+          87,
+          "16899541925883634",
+          "144115188075855895"
+        ],
+        [
+          90,
+          "12029517049858308",
+          "144115188075855895"
+        ],
+        [
+          94,
+          "1283581815529052",
+          "144115188075855895"
+        ],
+        [
+          98,
+          "-8891023676799384",
+          "144115188075855895"
+        ],
+        [
+          101,
+          "-3949628997626456",
+          "28823037615171179"
+        ]
+      ],
+      "directional_target_exact_nm": [
+        "-326572192721065771349958253943175838118896049271",
+        "871247747530863149119516334408031238839706058752"
+      ],
+      "target_P95_exact_nm": [
+        "-23816572308643626146679240230819",
+        "302274784206740466272310269050880"
+      ],
+      "known_analytic_distance_nm": 0.8401653880831331,
+      "known_R75_physical_distance_nm": 0.4914224213701682,
+      "comparison": {
+        "old_702": {
+          "solver_status": 0,
+          "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lp_wall_seconds": 0.7608779559959657,
+          "lp_dual_available": true,
+          "uses_added_reference_constraints": false,
+          "raw_constraint_system_sha256": "ed58fffb18fec9f51a78ef1a3c3ed63a8e3087ee8121e7b70839b30a14318c19",
+          "reduced_constraint_system_sha256": "af63f604582ee7fcc1686a52fbc527d74f6eaf7070ac3f88390c4623a19d9690",
+          "full_raw_matrix_shape": [
+            6932,
+            27374
+          ],
+          "optimization_matrix_shape": [
+            6932,
+            2813
+          ],
+          "eliminated_box_support_exact_nm": [
+            "-270496250754660383957321837518849412948619688983225740153",
+            "1569275433846670441406769409612625713069299930897412259840"
+          ],
+          "numeric_box_directional_optimum_nm": -0.26142880006756863,
+          "original_box_directional_lower_exact_nm": [
+            "-31657987910587054342067400323543279870615003658232190099610713600078638967831617",
+            "118571099379011803037039097842765902423894063707146744877867020810271473260298240"
+          ],
+          "R65_disjoint_directional_lower_exact_nm": [
+            "-61513574574843331402239091427813314612131071718987091409470583417289827306546515310587",
+            "231584178474632427806716987974152153171668093178020986089584025020061471211520000000000"
+          ],
+          "full_fast_directional_lower_exact_nm": [
+            "-37892239409880435076137245920490496284879626316009775903074989970462613984560998531",
+            "144740111546645267379198117483845095732292558236263116305990015637538419507200000000"
+          ],
+          "physical_directional_upper_exact_nm": [
+            "-2427987814651626967483983238318383",
+            "20769187434139313828771311061565440"
+          ],
+          "target_distance_from_box_exact_nm": [
+            "42910001344709487542387930328631763407663441572986484215020474275619743834337974581214329113817",
+            "397915627980380507061718154436923878165276737579512797105294900007539968934140608451735569039360"
+          ],
+          "target_distance_from_full_fast_exact_nm": [
+            "54906596275558259860723698867758619004143694473296567816550046929598575975838057451605995360982091",
+            "485736850561987923659323918990385593463472580053116207403924438485766563640308359926435020800000000"
+          ],
+          "target_distance_from_full_fast_nm": 0.11303774093324898,
+          "covers_target_sign_margin": true,
+          "row_solver_status_counts": {
+            "-1": 127,
+            "0": 129
+          },
+          "certificate": "mean-old_702-support.npz",
+          "certificate_sha256": "c7beb562d0e2018333e045505e64f73b7880e09ce94b76159c192efd816e1ed0"
+        },
+        "original_five_and_drift": {
+          "solver_status": 0,
+          "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lp_wall_seconds": 0.4832520470372401,
+          "lp_dual_available": true,
+          "uses_added_reference_constraints": true,
+          "raw_constraint_system_sha256": "4417ba34af4e3af762381ec328b0447460767ac9b81b8d66a2a7c9393215a84e",
+          "reduced_constraint_system_sha256": "01cc88d951dfbfdb3d215749827c90a14e420e48a2476f8089020ef93116eac2",
+          "full_raw_matrix_shape": [
+            6938,
+            27374
+          ],
+          "optimization_matrix_shape": [
+            6938,
+            2818
+          ],
+          "eliminated_box_support_exact_nm": [
+            "-270294360015311240699501032586039076737831865404330168161",
+            "1569275433846670441406769409612625713069299930897412259840"
+          ],
+          "numeric_box_directional_optimum_nm": -0.26135165070568867,
+          "original_box_directional_lower_exact_nm": [
+            "-493911247166503282425909406013525305739925933217462644726998640229287794051839",
+            "1852673427797059422453735903793217225373344745424167888716672200160491769692160"
+          ],
+          "R65_disjoint_directional_lower_exact_nm": [
+            "-3838936476535809739485371235450319007994823750717148304245391660850267746122551242717",
+            "14474011154664526737919811748384509573229255823626311630599001563753841950720000000000"
+          ],
+          "full_fast_directional_lower_exact_nm": [
+            "-189168579967436139900827137665740804024148176341668839986527820085622229294652990183",
+            "723700557733226336895990587419225478661462791181315581529950078187692097536000000000"
+          ],
+          "physical_directional_upper_exact_nm": [
+            "-2427987814651626967483983238318383",
+            "20769187434139313828771311061565440"
+          ],
+          "target_distance_from_box_exact_nm": [
+            "672968310163468284993703654545472993690421736889594960641205567918269272813539518724093904999",
+            "6217431687193445422839346163076935596332449024679887454770232812617812014595947007058368266240"
+          ],
+          "target_distance_from_full_fast_exact_nm": [
+            "275514982139681105220974098810915380377182602686350269190552559869655608087050970503645503827829263",
+            "2428684252809939618296619594951927967317362900265581037019622192428832818201541799632175104000000000"
+          ],
+          "target_distance_from_full_fast_nm": 0.11344207540396234,
+          "covers_target_sign_margin": true,
+          "row_solver_status_counts": {
+            "-1": 128,
+            "0": 128
+          },
+          "certificate": "mean-original_five_and_drift-support.npz",
+          "certificate_sha256": "5c3ef105c7a976f6853efa03ca2c4cdd8e122200625b2472a15aea3bc423cc02"
+        }
+      }
+    },
+    "relative": {
+      "R83_donor_certificate_sha256": "de48def081edc7f9f444057feb3da6a37317a6e334a77acf56b4561914eb619f",
+      "R82_original_target_certificate_sha256": "f9c0cf8e912c483260fe13b00e30cd0c149943d9ff271c870df8e4786ba2b740",
+      "unit_l1_centered_direction": [
+        [
+          3,
+          "166523292817853696",
+          "1152921504606846991"
+        ],
+        [
+          9,
+          "132996758657441136",
+          "1152921504606846991"
+        ],
+        [
+          17,
+          "-52524937548349496",
+          "1152921504606846991"
+        ],
+        [
+          20,
+          "-157454036504025312",
+          "1152921504606846991"
+        ],
+        [
+          26,
+          "-14534513208163130",
+          "1152921504606846991"
+        ],
+        [
+          30,
+          "-108914726257484096",
+          "1152921504606846991"
+        ],
+        [
+          38,
+          "24540218955810304",
+          "1152921504606846991"
+        ],
+        [
+          66,
+          "14292052164377792",
+          "1152921504606846991"
+        ],
+        [
+          87,
+          "133935169252572384",
+          "1152921504606846991"
+        ],
+        [
+          90,
+          "102559951340647392",
+          "1152921504606846991"
+        ],
+        [
+          94,
+          "8190290532365549",
+          "1152921504606846991"
+        ],
+        [
+          98,
+          "-75398914309254272",
+          "1152921504606846991"
+        ],
+        [
+          101,
+          "-161056643058502432",
+          "1152921504606846991"
+        ]
+      ],
+      "directional_target_exact_nm": [
+        "169628817319628318773542488890742920195390166385",
+        "43306463704060735902789245619193494917842777145344"
+      ],
+      "target_P95_exact_nm": [
+        "-11838326436567840711838225636645",
+        "150249478497943342797915984756736"
+      ],
+      "known_analytic_distance_nm": 0.8020433953948891,
+      "known_R75_physical_distance_nm": 0.7787802057324729,
+      "comparison": {
+        "old_702": {
+          "solver_status": 0,
+          "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lp_wall_seconds": 0.5745561770163476,
+          "lp_dual_available": true,
+          "uses_added_reference_constraints": false,
+          "raw_constraint_system_sha256": "ed58fffb18fec9f51a78ef1a3c3ed63a8e3087ee8121e7b70839b30a14318c19",
+          "reduced_constraint_system_sha256": "af63f604582ee7fcc1686a52fbc527d74f6eaf7070ac3f88390c4623a19d9690",
+          "full_raw_matrix_shape": [
+            6932,
+            27374
+          ],
+          "optimization_matrix_shape": [
+            6932,
+            2813
+          ],
+          "eliminated_box_support_exact_nm": [
+            "-550292255720447733210239010664892618507637446997001302545",
+            "3138550867693340422751778742116448823656130614044202631168"
+          ],
+          "numeric_box_directional_optimum_nm": -0.26668540516498923,
+          "original_box_directional_lower_exact_nm": [
+            "-30624079157300191058100454467983688401361848377241389412975067717358128947",
+            "113078212145816598564526759278800089036972115464336429593772354178985754624"
+          ],
+          "R65_disjoint_directional_lower_exact_nm": [
+            "-9751749414997456870106497003996121468828260377310301490136685118591699347264972508127",
+            "36185027886661311540648562969216028491831076948587657470007153337275441479680000000000"
+          ],
+          "full_fast_directional_lower_exact_nm": [
+            "-4808934023014912123504547530607540143925216169815459679640542264756250688269871466641",
+            "18092513943330655770324281484608014245915538474293828735003576668637720739840000000000"
+          ],
+          "physical_directional_upper_exact_nm": [
+            "-411129228050553614118294157054183",
+            "5192296858534827696084490739777536"
+          ],
+          "target_distance_from_box_exact_nm": [
+            "0",
+            "1"
+          ],
+          "target_distance_from_full_fast_exact_nm": [
+            "0",
+            "1"
+          ],
+          "target_distance_from_full_fast_nm": 0.0,
+          "covers_target_sign_margin": false,
+          "row_solver_status_counts": {
+            "-1": 131,
+            "0": 125
+          },
+          "certificate": "relative-old_702-support.npz",
+          "certificate_sha256": "f17ee47792213dfc36b8485eeb79a19134e9bdbdae5027f6401aae538286c39b"
+        },
+        "original_five_and_drift": {
+          "solver_status": 0,
+          "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lp_wall_seconds": 0.412464811000973,
+          "lp_dual_available": true,
+          "uses_added_reference_constraints": true,
+          "raw_constraint_system_sha256": "be0ef76ae777c664a0fe6023753cb8d5aa1cc4dc8f74b9eb3a98b9e61a895c05",
+          "reduced_constraint_system_sha256": "e24122b8dbe2b8d4d62b236e14a676f32cdfd76050678d846e6cd4f2e9f36a99",
+          "full_raw_matrix_shape": [
+            6940,
+            27374
+          ],
+          "optimization_matrix_shape": [
+            6940,
+            2818
+          ],
+          "eliminated_box_support_exact_nm": [
+            "-549880153376200469379126949196063376763533421014832141609",
+            "3138550867693340422751778742116448823656130614044202631168"
+          ],
+          "numeric_box_directional_optimum_nm": -0.266576073798918,
+          "original_box_directional_lower_exact_nm": [
+            "-490062395596452722498846201809913852212453151522004769213238215091757455511",
+            "1809251394333065577032428148460801424591553847429382873500357666863772073984"
+          ],
+          "R65_disjoint_directional_lower_exact_nm": [
+            "-4876438025647032654444773641715822005939557947731996655903661608246060614945596281581",
+            "18092513943330655770324281484608014245915538474293828735003576668637720739840000000000"
+          ],
+          "full_fast_directional_lower_exact_nm": [
+            "-15031086501856014750463941086876330909728532127830238395861190107879096830040529057",
+            "56539106072908299282263379639400044518486057732168214796886177089492877312000000000"
+          ],
+          "physical_directional_upper_exact_nm": [
+            "-411129228050553614118294157054183",
+            "5192296858534827696084490739777536"
+          ],
+          "target_distance_from_box_exact_nm": [
+            "0",
+            "1"
+          ],
+          "target_distance_from_full_fast_exact_nm": [
+            "0",
+            "1"
+          ],
+          "target_distance_from_full_fast_nm": 0.0,
+          "covers_target_sign_margin": false,
+          "row_solver_status_counts": {
+            "-1": 129,
+            "0": 127
+          },
+          "certificate": "relative-original_five_and_drift-support.npz",
+          "certificate_sha256": "640b6ee4487f996c0ef4bef9a9d89a47422e4a4d38f8c45ea7ae8c9696c19654"
+        }
+      }
+    }
+  }
+}

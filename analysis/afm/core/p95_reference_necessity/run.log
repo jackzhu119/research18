@@ -1,0 +1,4 @@
+{"mode": "mean", "condition": "old_702", "distance_nm": 0.11303774093324898, "covers_sign_margin": true, "status": 0}
+{"mode": "mean", "condition": "original_five_and_drift", "distance_nm": 0.11344207540396234, "covers_sign_margin": true, "status": 0}
+{"mode": "relative", "condition": "old_702", "distance_nm": 0.0, "covers_sign_margin": false, "status": 0}
+{"mode": "relative", "condition": "original_five_and_drift", "distance_nm": 0.0, "covers_sign_margin": false, "status": 0}
