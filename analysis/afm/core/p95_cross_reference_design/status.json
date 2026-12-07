@@ -1,0 +1,11 @@
+{
+  "round": "round-73",
+  "started_at_utc": "2026-12-07T05:21:40+00:00",
+  "program": "/workspace/afm-research/core/p95_cross_reference_design/p95_cross_reference_design.py",
+  "state": "completed",
+  "pid": 56679,
+  "identity": "32398782",
+  "result_sha256": "16c3d585d8e42602e6c637453929a344ad2791e6d78ecbc76efc40c656486e7e",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T05:22:11+00:00"
+}
