@@ -1,0 +1,13 @@
+{
+  "checkpoint.json": "568cb9572957fef68cb75388519cec1df99c8eb506ef1e5fa2e078b7c46836ba",
+  "exposure.json": "dcb02ab1978e5a1e5355a35fcb72cf62145c17d41f8cb7d8fa7b75be97e9ca9f",
+  "global-spline-witness.npz": "9bcf4f6e4cbb5dc0adb8305424da78017573c899494aee996c01bfbda5cad9bc",
+  "p95_spline_readout_box.py": "242026aeb65cdb59f637420c77a77acad4fbfa8104463ffbcb4e4419d2cc385b",
+  "protocol.md": "cfe0b992bfcc27acc77a69492724bdb868dbde82551ce84f48e50d5bbd856b20",
+  "results.json": "84e7c81ee17c8ad1656e757761427cdcee1b58d4960d9a68e361f0d493ae6bce",
+  "review.md": "67346a3ce572bd5414b68b380ff31e0a5324c4ce34dd0d348d9817977006bbbf",
+  "run.log": "2dd03b750cf80833988828da9e128d4e888a07df6c8f55eb171b836e0c6c46bd",
+  "theory.md": "ffec27b6fb9a6ac85eec4dd5cebafeac477a481a126531f47107377f8cf10c1c",
+  "verification.json": "1bb682f7363c37a00b050f7d058d43fb1740d6ffdd5e3cf304f1cc1647e15e88",
+  "verify_spline_witness.py": "39256bc3fa3b8ddec944e76ce8b16b7e0363715e7cf26a029dd28909a36463c3"
+}

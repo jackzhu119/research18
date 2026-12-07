@@ -1,0 +1,43 @@
+{
+  "stage": "verified",
+  "candidate": {
+    "p95_nm": [
+      3.7958695582199433,
+      0.11202462226624649
+    ],
+    "native_shift_nm": 0.2000000000000001,
+    "native_row_cancellation_residual_nm": 9.423017921506016e-13,
+    "maximum_readout_error_nm": [
+      0.2000000000000001,
+      0.09999800149468996,
+      0.0999980000004598
+    ],
+    "continuous_curvature_bounds_nm_inverse": [
+      0.0030629829776027163,
+      0.0052958399031363184
+    ],
+    "readout_margin_nm_by_kind": [
+      -8.326672684688674e-17,
+      1.998505310046861e-06,
+      1.9999995402031345e-06
+    ],
+    "curvature_margin_nm_inverse_by_axis": [
+      1.3107198406020829e-07,
+      1.3107192037026955e-07
+    ],
+    "strictly_negative_verified": false
+  },
+  "solver": {
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 1.1672647230443545,
+    "lp_shape": [
+      12421,
+      2980
+    ],
+    "lp_nonzeros": 250337,
+    "solver_budget_seconds": 120.0,
+    "fixed_group_upper_nm": 0.11202411285686008
+  },
+  "coefficient_witness_sha256": "9bcf4f6e4cbb5dc0adb8305424da78017573c899494aee996c01bfbda5cad9bc"
+}

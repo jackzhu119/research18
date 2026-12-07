@@ -1,0 +1,45 @@
+{
+  "result_sha256": "84e7c81ee17c8ad1656e757761427cdcee1b58d4960d9a68e361f0d493ae6bce",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "program_sha256": "242026aeb65cdb59f637420c77a77acad4fbfa8104463ffbcb4e4419d2cc385b",
+  "verifier_sha256": "39256bc3fa3b8ddec944e76ce8b16b7e0363715e7cf26a029dd28909a36463c3",
+  "protocol_sha256": "cfe0b992bfcc27acc77a69492724bdb868dbde82551ce84f48e50d5bbd856b20",
+  "theory_sha256": "ffec27b6fb9a6ac85eec4dd5cebafeac477a481a126531f47107377f8cf10c1c",
+  "parent_result_sha256": "debc9945f2bf7fb49dc8cac6228caff4c44c5860e787f1e5772f0e4ec0a020ed",
+  "checkpoint_sha256": "568cb9572957fef68cb75388519cec1df99c8eb506ef1e5fa2e078b7c46836ba",
+  "witness_npz_sha256": "9bcf4f6e4cbb5dc0adb8305424da78017573c899494aee996c01bfbda5cad9bc",
+  "original_acquisitions_previously_registered": 18,
+  "original_acquisitions_previously_replayed_R55": 4,
+  "new_real_measurements": 0,
+  "verified_readout_counts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "replay": {
+    "verified_p95_nm": [
+      3.795869558219926,
+      0.11202462226623315
+    ],
+    "verified_native_error_shift_nm": 0.20000000000000007,
+    "native_row_cancellation_residual_nm": 5.399986013898683e-13,
+    "readout_max_nm": [
+      0.20000000000050022,
+      0.09999800149469174,
+      0.09999800000023243
+    ],
+    "curvature_bound_nm_inverse": [
+      0.003062982977588129,
+      0.005295839903136342
+    ],
+    "native_lower_bound_active_pixels": 1806,
+    "native_upper_bound_active_pixels": 27639
+  },
+  "recomputed_fixed_group_upper_nm": 0.11202467164595205,
+  "recomputed_minus_reported_solver_epigraph_nm": 5.587890919700467e-07,
+  "p95_change_from_analytic_control_nm": [
+    0.041843852564776185,
+    -0.528034851335648
+  ]
+}
