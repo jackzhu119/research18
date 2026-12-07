@@ -1,0 +1,802 @@
+{
+  "program_sha256": "a594342bbabff4958bb2924e9acf3f6a690057ff4858acb5810dcaca93e8328d",
+  "parent_result_sha256": "aba6ca4ba38277eba7e013972296da6e8e57a8ad9f2362750596d329d67a6bbc",
+  "protocol_sha256": "dff5b1ad343737527ff1d8303534a4b0d8bc982ec2b07cfb2cd3333781b3c2cb",
+  "theory_sha256": "6e3b6c378ea0242324b9397acb53c634e89b8ff9d80fb5c333e6b2fce523c2b3",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "original_error_box_nm": [
+    0.2,
+    0.1,
+    0.1
+  ],
+  "R71_baseline_second_fold_bracket_nm": [
+    -0.08286458859717258,
+    0.11202462226624649
+  ],
+  "fixed_budget_seconds": 120.0,
+  "small_controls": {
+    "pair_only_compensation_ratio": [
+      "1",
+      "2"
+    ],
+    "paired_positive_response": [
+      "1",
+      "1"
+    ],
+    "single_lead_incompatible": true,
+    "coincident_opposite_signs_positive_gain": false
+  },
+  "negative_positive_saturation_counts": [
+    1525,
+    7492
+  ],
+  "methods": {
+    "single_coefficient": {
+      "original_saturated_violations": [
+        5656,
+        5657,
+        8731,
+        24656,
+        24912,
+        24913,
+        25697,
+        26752,
+        27709,
+        27965,
+        28221,
+        28477,
+        28733,
+        29004,
+        62335
+      ],
+      "unresolved_saturated_violations": [
+        26752
+      ],
+      "repair_history": [
+        {
+          "original_index": 5656,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            271
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "676587101",
+            "1955143089"
+          ],
+          "old_readout_nm": [
+            "-840101755",
+            "70441453496611203975217152"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "840101755",
+              "24376619327578273132576768"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 146,
+          "eligible_templates": 16
+        },
+        {
+          "original_index": 8731,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            430
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "541787",
+            "1591812"
+          ],
+          "old_readout_nm": [
+            "-56003",
+            "9558511906725178638336"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "168009",
+              "9759966925256715665408"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 354,
+          "eligible_templates": 16
+        },
+        {
+          "original_index": 24656,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1077
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "728385095",
+            "1955143089"
+          ],
+          "old_readout_nm": [
+            "-483135791",
+            "10435770888386845033365504"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "13044666357",
+              "104971354957575146533027840"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 420,
+          "eligible_templates": 8
+        },
+        {
+          "original_index": 25697,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1133
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "6366617039",
+            "17596287801"
+          ],
+          "old_readout_nm": [
+            "-15473393089",
+            "15215353955268020058646904832"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "15473393089",
+              "5505157271894601715100418048"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 247,
+          "eligible_templates": 16
+        },
+        {
+          "original_index": 27709,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1177
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "37630",
+            "5865429267"
+          ],
+          "old_readout_nm": [
+            "-18793457105",
+            "31307312665160535100096512"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "101484668367",
+              "1084610905458891292672"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 352,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 27965,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1177
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "293810",
+            "52788863403"
+          ],
+          "old_readout_nm": [
+            "-6475605134298535",
+            "1262986255889857929721065504768"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "22017057456615019",
+              "23900214759965763802497024"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 352,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 28221,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1230
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "276296",
+            "52788863403"
+          ],
+          "old_readout_nm": [
+            "-51420796778447605",
+            "3287075842350953656934593462272"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "874153545233609285",
+              "292476469896337172272775168"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 226,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 28477,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1230
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "36424",
+            "5865429267"
+          ],
+          "old_readout_nm": [
+            "-1028149940475677314895",
+            "37841912789091628816516684802162688"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "602708585796086701835",
+              "137756417321174808140477104128"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 226,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 28733,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1230
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "352936",
+            "52788863403"
+          ],
+          "old_readout_nm": [
+            "-451008952418489215",
+            "9861227527052860970803780386816"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "7667152191114316655",
+              "1120814004321455861466660864"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 226,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 29004,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1235
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "7450983859",
+            "17596287801"
+          ],
+          "old_readout_nm": [
+            "-5657188393465",
+            "30430707910536040117293809664"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "5657188393465",
+              "12885599282279416438588440576"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 205,
+          "eligible_templates": 8
+        },
+        {
+          "original_index": 62335,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            2621
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "519625",
+            "5865429267"
+          ],
+          "old_readout_nm": [
+            "-3960740701",
+            "13207772530614600745353216"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "3960740701",
+              "1170091478186196992000"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 1,
+          "eligible_templates": 4
+        }
+      ],
+      "applied_steps": 11,
+      "nonzero_corrected_coefficients": 8,
+      "maximum_raster_fraction": [
+        "0",
+        "1"
+      ],
+      "maximum_raster_fraction_decimal": 0.0,
+      "remaining_unscaled_raster_violations": 285,
+      "limiting_original_indices": [
+        26752
+      ],
+      "unscaled_coefficient_perturbation_max_nm": 1.420467552033545e-08,
+      "state": "saturated_geometry_blocks_all_positive_steps",
+      "qualified": false,
+      "elapsed_seconds": 0.14575654704822227
+    },
+    "two_coefficients": {
+      "original_saturated_violations": [
+        5656,
+        5657,
+        8731,
+        24656,
+        24912,
+        24913,
+        25697,
+        26752,
+        27709,
+        27965,
+        28221,
+        28477,
+        28733,
+        29004,
+        62335
+      ],
+      "unresolved_saturated_violations": [],
+      "repair_history": [
+        {
+          "original_index": 5656,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            271
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "676587101",
+            "1955143089"
+          ],
+          "old_readout_nm": [
+            "-840101755",
+            "70441453496611203975217152"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "840101755",
+              "24376619327578273132576768"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 146,
+          "eligible_templates": 16
+        },
+        {
+          "original_index": 8731,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            430
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "541787",
+            "1591812"
+          ],
+          "old_readout_nm": [
+            "-56003",
+            "9558511906725178638336"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "168009",
+              "9759966925256715665408"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 354,
+          "eligible_templates": 16
+        },
+        {
+          "original_index": 24656,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1077
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "728385095",
+            "1955143089"
+          ],
+          "old_readout_nm": [
+            "-483135791",
+            "10435770888386845033365504"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "13044666357",
+              "104971354957575146533027840"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 420,
+          "eligible_templates": 8
+        },
+        {
+          "original_index": 25697,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1133
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "6366617039",
+            "17596287801"
+          ],
+          "old_readout_nm": [
+            "-15473393089",
+            "15215353955268020058646904832"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "15473393089",
+              "5505157271894601715100418048"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 247,
+          "eligible_templates": 16
+        },
+        {
+          "original_index": 26752,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1139,
+            1192
+          ],
+          "ratio": [
+            "12452",
+            "15683"
+          ],
+          "gain": [
+            "2325916551770",
+            "16233093034299"
+          ],
+          "old_readout_nm": [
+            "-450710219844523",
+            "60861415821072080234587619328"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "7068488377821654209",
+              "136761559733288522085448569323520"
+            ],
+            [
+              "-1403060914376000099",
+              "34190389933322130521362142330880"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 22,
+          "eligible_templates": 96
+        },
+        {
+          "original_index": 27709,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1177
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "37630",
+            "5865429267"
+          ],
+          "old_readout_nm": [
+            "-18793457105",
+            "31307312665160535100096512"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "101484668367",
+              "1084610905458891292672"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 352,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 27965,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1177
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "293810",
+            "52788863403"
+          ],
+          "old_readout_nm": [
+            "-6475605134298535",
+            "1262986255889857929721065504768"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "22017057456615019",
+              "23900214759965763802497024"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 352,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 28221,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1230
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "276296",
+            "52788863403"
+          ],
+          "old_readout_nm": [
+            "-51420796778447605",
+            "3287075842350953656934593462272"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "874153545233609285",
+              "292476469896337172272775168"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 226,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 28477,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1230
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "36424",
+            "5865429267"
+          ],
+          "old_readout_nm": [
+            "-1028149940475677314895",
+            "37841912789091628816516684802162688"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "602708585796086701835",
+              "137756417321174808140477104128"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 226,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 28733,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1230
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "352936",
+            "52788863403"
+          ],
+          "old_readout_nm": [
+            "-451008952418489215",
+            "9861227527052860970803780386816"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "7667152191114316655",
+              "1120814004321455861466660864"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 226,
+          "eligible_templates": 4
+        },
+        {
+          "original_index": 29004,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            1235
+          ],
+          "ratio": [
+            "0",
+            "1"
+          ],
+          "gain": [
+            "7450983859",
+            "17596287801"
+          ],
+          "old_readout_nm": [
+            "-5657188393465",
+            "30430707910536040117293809664"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "5657188393465",
+              "12885599282279416438588440576"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 205,
+          "eligible_templates": 8
+        },
+        {
+          "original_index": 62335,
+          "saturation_sign": 1,
+          "coefficient_indices": [
+            2622,
+            2571
+          ],
+          "ratio": [
+            "404625752",
+            "494834037"
+          ],
+          "gain": [
+            "22023075734980",
+            "256782627879993"
+          ],
+          "old_readout_nm": [
+            "-3960740701",
+            "13207772530614600745353216"
+          ],
+          "applied_coefficient_changes_nm": [
+            [
+              "173397267149079",
+              "49591557836804070159983575040"
+            ],
+            [
+              "-48190332109067",
+              "16855105190924837774184939520"
+            ]
+          ],
+          "all_touched_saturated_rows_weakly_improved": 2,
+          "eligible_templates": 100
+        }
+      ],
+      "applied_steps": 12,
+      "nonzero_corrected_coefficients": 11,
+      "maximum_raster_fraction": [
+        "190191924440850261290858991",
+        "190191924446482246627718065"
+      ],
+      "maximum_raster_fraction_decimal": 0.9999999999703879,
+      "remaining_unscaled_raster_violations": 281,
+      "limiting_original_indices": [
+        50285
+      ],
+      "unscaled_coefficient_perturbation_max_nm": 1.420467552033545e-08,
+      "exact_postrepair_native": {
+        "original_native_readouts_replayed": 65536,
+        "native_maximum_shift_nm": 0.39999999998815533,
+        "native_maximum_error_nm": 0.2,
+        "native_minimum_slack_nm": [
+          "0",
+          "1"
+        ]
+      },
+      "reference": {
+        "signed_margin_nm": [
+          1.9930193605156645e-06,
+          1.99999961005329e-06
+        ],
+        "maximum_reference_error_nm": [
+          0.09999800698063949,
+          0.09999800000038996
+        ],
+        "all_references_pass": true
+      },
+      "curvature": {
+        "continuous_curvature_upper_nm_inverse": [
+          0.003062982981624609,
+          0.005295840151810122
+        ],
+        "signed_margin_nm_inverse": [
+          1.3106796216750803e-07,
+          1.3082324656655924e-07
+        ],
+        "full_continuous_curvature_pass": true
+      },
+      "state": "physically_verified",
+      "qualified": true,
+      "new_aperture_P95_nm": [
+        3.776681052132517,
+        0.07861523206009999
+      ],
+      "P95_movement_upper_nm": 1.1278594767714278e-07,
+      "certificate_npz": "two_coefficients-certificate.npz",
+      "certificate_npz_sha256": "e7e34937aea3a9989a75bd5038e586ff8efedb733d2dd0fb789bf881192210dc",
+      "elapsed_seconds": 0.897641567979008
+    }
+  },
+  "original_R69_p95_nm": [
+    3.776681052133526,
+    0.07861523204813528
+  ],
+  "P95_reporting_outward_nm": 1e-09,
+  "same_observation_improved_upper_adopted": true,
+  "negative_witness_certified": false,
+  "R67_source_npz_sha256": "9bcf4f6e4cbb5dc0adb8305424da78017573c899494aee996c01bfbda5cad9bc",
+  "R69_source_npz_sha256": "4aa4acae3eb169003b0ac76a971bae20628567c22068680b6aad9478e634be10",
+  "full_model_second_fold_minimum_bracket_nm": [
+    -0.08286458859717258,
+    0.0786152330601
+  ],
+  "certification_status": "completed",
+  "elapsed_seconds": 2.730552358960267,
+  "checkpoint_sha256": "3d3ff0db0014ef9470bc03a6c1f2b706008500fe6271dd4466174c294b069a07"
+}

@@ -1,0 +1,3 @@
+{"method": "single_coefficient", "state": "saturated_geometry_blocks_all_positive_steps", "remaining_saturated": 1, "P95_nm": null}
+{"method": "two_coefficients", "state": "physically_verified", "remaining_saturated": 0, "P95_nm": [3.776681052132517, 0.07861523206009999]}
+{"certification_status": "completed", "same_observation_improved_upper_adopted": true, "full_model_second_fold_minimum_bracket_nm": [-0.08286458859717258, 0.0786152330601]}

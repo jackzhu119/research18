@@ -1,0 +1,13 @@
+{
+  "new_real_measurements": 0,
+  "raw_rasters_scored": 0,
+  "new_independent_calibrations": 0,
+  "prior_R39_denominator": 18,
+  "prior_R55_replayed_acquisitions": 4,
+  "prior_R55_replayed_acquisition_ids": ["map_0261", "map_0285", "map_0363", "map_0387"],
+  "prior_R61_simulated_observations_reused": 1,
+  "fixed_apertures": 216,
+  "native_readouts": 65536,
+  "reference_readouts": 702,
+  "scope": "Original simulated R61 readouts and already exposed R67/R69 surfaces. The new witness is certified against the original observation boxes and continuous curvature. This adds no acquisition."
+}

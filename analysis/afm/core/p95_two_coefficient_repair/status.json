@@ -1,0 +1,11 @@
+{
+  "round": "round-72",
+  "started_at_utc": "2026-12-07T04:25:48+00:00",
+  "program": "/workspace/afm-research/core/p95_two_coefficient_repair/p95_two_coefficient_repair.py",
+  "state": "completed",
+  "pid": 55949,
+  "identity": "32063498",
+  "result_sha256": "c928e442607fdb00f5259701bac53c9dee6f3f074bab7a558483b1b943919aab",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T04:25:51+00:00"
+}

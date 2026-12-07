@@ -1,0 +1,14 @@
+{
+  "checkpoint.json": "3d3ff0db0014ef9470bc03a6c1f2b706008500fe6271dd4466174c294b069a07",
+  "exposure.json": "7657f45ebe811326c9b033172f05ce514893afb34fdbb4f01e3540d0a08966a2",
+  "p95_two_coefficient_repair.py": "a594342bbabff4958bb2924e9acf3f6a690057ff4858acb5810dcaca93e8328d",
+  "protocol.md": "dff5b1ad343737527ff1d8303534a4b0d8bc982ec2b07cfb2cd3333781b3c2cb",
+  "results.json": "c928e442607fdb00f5259701bac53c9dee6f3f074bab7a558483b1b943919aab",
+  "review.md": "be7759ca85c2beacfb85e6176bd10cee892f5acacd04bca3abe8a839e04a43cc",
+  "run.log": "f214bf9394edb7c5c81cf98e5b864bd97d94740fe65535dd7fad6bca1c4859fe",
+  "status.json": "f24cab79adec1922266f25df83ea4d6b86ee927c6885ef013df55473f6d57d36",
+  "theory.md": "6e3b6c378ea0242324b9397acb53c634e89b8ff9d80fb5c333e6b2fce523c2b3",
+  "two_coefficients-certificate.npz": "e7e34937aea3a9989a75bd5038e586ff8efedb733d2dd0fb789bf881192210dc",
+  "verification.json": "c017324571197cd4e552c319707ef6844f4aade2172bcc2fa9f16c9727926e52",
+  "verify_two_coefficient.py": "bb78fd025ed942b2330760650a958820b68f8303f5e1e3c61ca5767b5d97ed2d"
+}

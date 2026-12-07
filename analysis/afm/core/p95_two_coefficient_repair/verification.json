@@ -1,0 +1,78 @@
+{
+  "result_sha256": "c928e442607fdb00f5259701bac53c9dee6f3f074bab7a558483b1b943919aab",
+  "verifier_sha256": "bb78fd025ed942b2330760650a958820b68f8303f5e1e3c61ca5767b5d97ed2d",
+  "program_sha256": "a594342bbabff4958bb2924e9acf3f6a690057ff4858acb5810dcaca93e8328d",
+  "protocol_sha256": "dff5b1ad343737527ff1d8303534a4b0d8bc982ec2b07cfb2cd3333781b3c2cb",
+  "theory_sha256": "6e3b6c378ea0242324b9397acb53c634e89b8ff9d80fb5c333e6b2fce523c2b3",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "checkpoint_sha256": "3d3ff0db0014ef9470bc03a6c1f2b706008500fe6271dd4466174c294b069a07",
+  "certificate_npz_sha256": "e7e34937aea3a9989a75bd5038e586ff8efedb733d2dd0fb789bf881192210dc",
+  "checked_original_native": 65536,
+  "independent_reference_replays": 702,
+  "saturated_sign_rows": [
+    1525,
+    7492
+  ],
+  "single_blocked_index": 26752,
+  "paired_ratio_intervals": [
+    {
+      "readout_index": 26752,
+      "selected": [
+        1139,
+        1192
+      ],
+      "ratio_lower": [
+        "12452",
+        "15683"
+      ],
+      "ratio_upper": [
+        "144068",
+        "108637"
+      ]
+    },
+    {
+      "readout_index": 62335,
+      "selected": [
+        2622,
+        2571
+      ],
+      "ratio_lower": [
+        "404625752",
+        "494834037"
+      ],
+      "ratio_upper": [
+        "363978606",
+        "137523601"
+      ]
+    }
+  ],
+  "single_raster_step": [
+    "0",
+    "1"
+  ],
+  "paired_raster_step": [
+    "190191924440850261290858991",
+    "190191924446482246627718065"
+  ],
+  "exact_full_native_raster_matches_path_replay": true,
+  "readout_maxima_nm": [
+    0.2,
+    0.09999800698063949,
+    0.09999800000038996
+  ],
+  "directional_curvature_upper_nm_inverse": [
+    0.003062982981624609,
+    0.005295840151810122
+  ],
+  "replayed_p95_nm": [
+    3.776681052132563,
+    0.07861523206012128
+  ],
+  "reported_minimum_bracket_nm": [
+    -0.08286458859717258,
+    0.0786152330601
+  ],
+  "prior_registered_R39_acquisitions": 18,
+  "prior_exposed_R55_replays": 4,
+  "new_real_measurements": 0
+}
