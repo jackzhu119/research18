@@ -1,0 +1,59 @@
+{
+  "result_sha256": "0a17c3cdda3d2b08ef1c7af169e47d4d7b4bba253d704ccb09c3871ecea6c4d3",
+  "program_sha256": "9d963fc02f35a3216986f7d7f491429f6bc1d04c96e5e9d0031d36f585cb4b07",
+  "verifier_sha256": "9e087172094468ef50a6632f189d357fb9eff64057fc3950996f7fe56c5f8075",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "checkpoint_sha256": "68ffe7d1ee3a30d73c1a991d6e3c82bd0527d44517ba03d7c424b1781487b945",
+  "best_witness_sha256": "a4e1c1db3164837fa341f9248a4e981ab3896eb205e5cc84ddb81f57ead8e7ac",
+  "parent_result_sha256": "84e7c81ee17c8ad1656e757761427cdcee1b58d4960d9a68e361f0d493ae6bce",
+  "parent_curve_sha256": "9bcf4f6e4cbb5dc0adb8305424da78017573c899494aee996c01bfbda5cad9bc",
+  "protocol_sha256": "1425b476395ed082aa63ebe871a969614e4e9622356586a107e76f0af1c07e95",
+  "theory_sha256": "45b7ea6d03763967552170478c874012a621ae67b7cadd3eae013ce4742ca0a9",
+  "previously_registered_original_acquisitions": 18,
+  "previously_replayed_original_acquisitions_R55": 4,
+  "readout_counts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "collocation_grid_points": 2809,
+  "collocation_inverse_residual": 4.230049417229548e-16,
+  "master_shape_rebuilt": [
+    46148,
+    2980
+  ],
+  "master_nnz_rebuilt": 789969,
+  "seeded_upper_native_constraints": 4547,
+  "seeded_lower_native_constraints": 29180,
+  "seeded_numerical_residual_nm": 1.4946879567379057e-09,
+  "initial_master_timed_out": true,
+  "new_solver_vector_available": false,
+  "new_rank_dual_available": false,
+  "best_is_R67_surface": true,
+  "original_readouts_replayed": {
+    "verified_p95_nm": [
+      3.795869558219926,
+      0.11202462226623315
+    ],
+    "verified_native_error_shift_nm": 0.20000000000000007,
+    "native_row_cancellation_residual_nm": 5.399986013898683e-13,
+    "readout_max_nm": [
+      0.20000000000050022,
+      0.09999800149469174,
+      0.09999800000023243
+    ],
+    "curvature_bound_nm_inverse": [
+      0.003062982977588129,
+      0.005295839903136342
+    ],
+    "native_lower_bound_active_pixels": 1806,
+    "native_upper_bound_active_pixels": 27639
+  },
+  "controls_replayed": {
+    "rank_kink_step": 0.5,
+    "rank_kink_p95_nm": 0.5,
+    "rank_breaks": 3,
+    "known_box_maximal_step": 0.25
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "history": [
+    {
+      "iteration": 1,
+      "lp_shape": [
+        46148,
+        2980
+      ],
+      "lp_nonzeros": 789969,
+      "solver_status": 1,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "solver_objective_nm": null
+    }
+  ],
+  "best": {
+    "p95_nm": [
+      3.79586955821994,
+      0.11202462226624683
+    ],
+    "native_shift_nm": 0.2000000000000001,
+    "readout_error_max_nm": [
+      0.2000000000000001,
+      0.09999800149468996,
+      0.0999980000004598
+    ],
+    "readout_margin_nm": [
+      -8.326672684688674e-17,
+      1.998505310046861e-06,
+      1.9999995402031345e-06
+    ],
+    "native_cancellation_replay_nm": 9.423017921506016e-13,
+    "curvature_bound_nm_inverse": [
+      0.0030629829776027163,
+      0.005295839903136096
+    ],
+    "negative_with_readout_margin": false,
+    "negative_needs_boundary_check": false
+  },
+  "dual": null
+}
