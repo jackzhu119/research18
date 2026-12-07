@@ -1,0 +1,114 @@
+{
+  "result_sha256": "a88ae588b9bcc756ace832eb8a6b8fcc7fa0ba294dd5ad7cfa3ee1576ad6caaf",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verifier_sha256": "e82f660d52a207cc50bb492727ff8577df996e35333f2e1f8e254a66683b534b",
+  "program_sha256": "75554c348bbb8bee124f7f068f83e978851ba556a6f1ecd7772643f3e1cc4dff",
+  "protocol_sha256": "f52c7f4f9d9b178e295fad60b51d5666ad0f4ad7550fe2a55db0b9961b36f19b",
+  "theory_sha256": "c62405ece07f73fe061dc8f43477d02cc6b01effdb641e8ed9e8610040c7adff",
+  "checkpoint_sha256": "67a1ed6170e531f6aa3e642e6d1f4a78ca30068f558eba16e711c807e9ac67f3",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "verified_pairs": 3,
+  "strict_local_pair_certificates": 1,
+  "certified_pairs": [
+    [
+      0,
+      1
+    ]
+  ],
+  "exact_fast_row_replays": 256,
+  "R85_full_reference_rounded_lower_nm": 0.22955739304721123,
+  "target_P95_nm": -0.07879113162266242,
+  "physical_distance_upper_nm": 0.778780205890721,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "methods": [
+    {
+      "tracks": [
+        0,
+        1
+      ],
+      "solver_status": 0,
+      "moment_adjusted_distance_lower_nm": 0.105187489129818,
+      "rounded_reference_isolation": true,
+      "exact_nonzero_dual_reference_counts_by_track": {
+        "0": 107,
+        "1": 108,
+        "4": 3
+      },
+      "old_box_distance_lower_nm": 0.10321500791269765,
+      "disjoint_four_point_distance_lower_nm": 0.10375537738999634,
+      "full_fast_distance_lower_nm": 0.10518748928806512,
+      "physical_distance_upper_nm": 0.7787802057324729,
+      "covers_sign_margin": true,
+      "lp_shape": [
+        6684,
+        26147
+      ],
+      "lp_wall_seconds": 14.522856721000153,
+      "raw_candidate": {
+        "distance_nm": 0.32524441134267407,
+        "P95_nm": 0.2015878293584661,
+        "retraction_fraction": 0.6689820677283967,
+        "raw_fast_stencils": 25655,
+        "fast_three_point_excesses": 2530,
+        "largest_fast_three_point_excess_nm": 0.4998101822153316
+      },
+      "exact_certificate_sha256": "ec979c90b42a0fccd0e139c599cfbf5612c4c9c67c765c929a347fce1d38d523",
+      "original_row_status_counts": {
+        "-1": 139,
+        "0": 117
+      }
+    },
+    {
+      "tracks": [
+        0,
+        2
+      ],
+      "solver_status": 1,
+      "moment_adjusted_distance_lower_nm": 0.0,
+      "rounded_reference_isolation": false,
+      "exact_nonzero_dual_reference_counts_by_track": {},
+      "lp_shape": [
+        6684,
+        26147
+      ],
+      "lp_wall_seconds": 16.277193471999908,
+      "raw_candidate": null,
+      "exact_certificate_sha256": "c81ec52b83bd95818a0dff51fc5a99525b0304695c149422ea4219e1d0fe5385"
+    },
+    {
+      "tracks": [
+        1,
+        2
+      ],
+      "solver_status": 1,
+      "moment_adjusted_distance_lower_nm": 0.0,
+      "rounded_reference_isolation": false,
+      "exact_nonzero_dual_reference_counts_by_track": {},
+      "lp_shape": [
+        6684,
+        26147
+      ],
+      "lp_wall_seconds": 16.255368479000026,
+      "raw_candidate": null,
+      "exact_certificate_sha256": "c81ec52b83bd95818a0dff51fc5a99525b0304695c149422ea4219e1d0fe5385"
+    }
+  ]
+}

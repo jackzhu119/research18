@@ -1,0 +1,11 @@
+{
+  "round": "round-87",
+  "started_at_utc": "2026-12-07T21:16:17+00:00",
+  "program": "/workspace/afm-research/core/p95_two_track_joint_projection/p95_two_track_joint_projection.py",
+  "state": "completed",
+  "pid": 905,
+  "identity": "327620",
+  "result_sha256": "a88ae588b9bcc756ace832eb8a6b8fcc7fa0ba294dd5ad7cfa3ee1576ad6caaf",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T21:17:18+00:00"
+}
