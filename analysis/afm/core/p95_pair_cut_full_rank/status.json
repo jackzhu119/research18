@@ -1,0 +1,11 @@
+{
+  "round": "round-78",
+  "started_at_utc": "2026-12-07T11:15:50+00:00",
+  "program": "/workspace/afm-research/core/p95_pair_cut_full_rank/p95_pair_cut_full_rank.py",
+  "state": "completed",
+  "pid": 64314,
+  "identity": "34523715",
+  "result_sha256": "9ace02ec1b981f5fe0a52ce9512be24ecb93c5ff890d9aee35e0946c4fcdbbe2",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T11:17:14+00:00"
+}
