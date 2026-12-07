@@ -1,0 +1,110 @@
+{
+  "results_sha256": "5ba5175d9ce465b98c018e68ff085d8f85a20dafcd7bbafcd2d0318acbde5b23",
+  "program_sha256": "08eb3d5d667b5e2b182074e6e1df23ee08be7ba1ca360b9e33ceeac006a3e454",
+  "verifier_sha256": "d997fd6aff8c9ecf7658e8a4f1d7b4f39be27db646c405a15f39f842cd1a632c",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "protocol_sha256": "31f2764a826d0d87f76ff615553538e82307ebf8115fc5798170ceaaea44c2c3",
+  "theory_sha256": "09ea5194b699b294e6540dd4dcaff494210f062a31148cc7f5b306fd02092664",
+  "checkpoint_sha256": "32f701dc43be0bd3de3c2d61b8bf2770824971e40b0da57d1782915088e4dc72",
+  "witness_npz_sha256": "e6d039083dead50df6253ce0b7ee4b8dbfde1b75a119077e21e5a8dd2e804701",
+  "old_verification_sha256": "d7f84cbbee0a3178f533f178a309527cf8015116cde28446756f29fa47cb3603",
+  "independently_replayed_native_count_per_witness": 65536,
+  "original_reference_count_per_witness": 702,
+  "acquisitions_registered": 18,
+  "prior_exposed_replays": 4,
+  "new_real_acquisitions": 0,
+  "layout_replays": {
+    "original_axes": {
+      "nominal": {
+        "critical_per_scalar_nm": 565.0897297838784,
+        "verified_minimum_change_nm": 0.06523243418895734,
+        "mean_calibrated_p95_nm": [
+          3.764210066739401,
+          0.4578467705138815
+        ],
+        "relative_calibrated_p95_nm": [
+          3.760774388380636,
+          0.5230792047028511
+        ],
+        "relative_rank_minimum_count": 1,
+        "original_max_raw_error_nm": 0.2,
+        "original_max_reference_errors_nm": [
+          0.09999954578532357,
+          0.0999995457838446
+        ],
+        "directional_curvature_upper_nm_inverse": [
+          0.0020523928048314178,
+          0.004676323371618363
+        ]
+      },
+      "any_allowed_new_error": {
+        "critical_per_scalar_nm": 565.0897297838784,
+        "verified_minimum_change_nm": 0.12013454664547259,
+        "mean_calibrated_p95_nm": [
+          3.779546515891702,
+          0.2808160744574207
+        ],
+        "relative_calibrated_p95_nm": [
+          3.7675467931684654,
+          0.40095062110290197
+        ],
+        "relative_rank_minimum_count": 1,
+        "original_max_raw_error_nm": 0.2,
+        "original_max_reference_errors_nm": [
+          0.09999909157064713,
+          0.09999909156768919
+        ],
+        "directional_curvature_upper_nm_inverse": [
+          0.0023639856096628353,
+          0.004873002298792282
+        ]
+      }
+    },
+    "rotated_axes": {
+      "nominal": {
+        "critical_per_scalar_nm": 4.059247805883793,
+        "verified_minimum_change_nm": 0.027554897950120217,
+        "mean_calibrated_p95_nm": [
+          3.763398700354859,
+          0.472547325492324
+        ],
+        "relative_calibrated_p95_nm": [
+          3.7591202862687356,
+          0.5001022234424447
+        ],
+        "relative_rank_minimum_count": 1,
+        "original_max_raw_error_nm": 0.2,
+        "original_max_reference_errors_nm": [
+          0.09999949975473052,
+          0.09999949800269695
+        ],
+        "directional_curvature_upper_nm_inverse": [
+          0.0020850389506644144,
+          0.004696881246816495
+        ]
+      },
+      "any_allowed_new_error": {
+        "critical_per_scalar_nm": 4.059247805883793,
+        "verified_minimum_change_nm": 0.04922341674228975,
+        "mean_calibrated_p95_nm": [
+          3.7767126733066965,
+          0.31011997884772635
+        ],
+        "relative_calibrated_p95_nm": [
+          3.764214866882317,
+          0.35934339559002637
+        ],
+        "relative_rank_minimum_count": 1,
+        "original_max_raw_error_nm": 0.2,
+        "original_max_reference_errors_nm": [
+          0.09999899950946103,
+          0.09999899600539389
+        ],
+        "directional_curvature_upper_nm_inverse": [
+          0.002429277901328828,
+          0.004914118049188545
+        ]
+      }
+    }
+  }
+}

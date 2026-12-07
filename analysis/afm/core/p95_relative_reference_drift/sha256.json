@@ -1,0 +1,14 @@
+{
+  "checkpoint.json": "32f701dc43be0bd3de3c2d61b8bf2770824971e40b0da57d1782915088e4dc72",
+  "exposure.json": "4a67cbb25789c23e36c8ce0350c4c3d25b2a263bc26271a9f2c00456e31c55b1",
+  "p95_relative_reference_drift.py": "08eb3d5d667b5e2b182074e6e1df23ee08be7ba1ca360b9e33ceeac006a3e454",
+  "protocol.md": "31f2764a826d0d87f76ff615553538e82307ebf8115fc5798170ceaaea44c2c3",
+  "relative-drift-witnesses.npz": "e6d039083dead50df6253ce0b7ee4b8dbfde1b75a119077e21e5a8dd2e804701",
+  "results.json": "5ba5175d9ce465b98c018e68ff085d8f85a20dafcd7bbafcd2d0318acbde5b23",
+  "review.md": "5883053d72c6147648f0945f37d2d3bbf9a315d2e6a9869c8de9cffb35a4e889",
+  "run.log": "87625b46908f964051371abbd287a82378ecce58ba3407f0a1e50b5d8df895a1",
+  "status.json": "ab957f9e631778c0ad77bbf888ffe14ef36cc177216f393056c1b75c0b47d8ce",
+  "theory.md": "09ea5194b699b294e6540dd4dcaff494210f062a31148cc7f5b306fd02092664",
+  "verification.json": "9d09a8a418a22972c6a10022d3cac6cce56de611f5b46de28c70251b6e67bf37",
+  "verify_relative_drift.py": "d997fd6aff8c9ecf7658e8a4f1d7b4f39be27db646c405a15f39f842cd1a632c"
+}

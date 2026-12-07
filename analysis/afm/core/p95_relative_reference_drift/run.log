@@ -1,0 +1,5 @@
+{"layout": "original_axes", "mode": "nominal", "critical_calibration_nm": 565.0897297838784, "delta_minimum_nm": 0.06523243418895734, "new_p95_nm": 0.523079204702853}
+{"layout": "original_axes", "mode": "any_allowed_new_error", "critical_calibration_nm": 565.0897297838784, "delta_minimum_nm": 0.12013454664547259, "new_p95_nm": 0.4009506211029042}
+{"layout": "rotated_axes", "mode": "nominal", "critical_calibration_nm": 4.059247805883793, "delta_minimum_nm": 0.027554897950120217, "new_p95_nm": 0.5001022234424446}
+{"layout": "rotated_axes", "mode": "any_allowed_new_error", "critical_calibration_nm": 4.059247805883793, "delta_minimum_nm": 0.04922341674228975, "new_p95_nm": 0.3593433955900263}
+{"certification_status": "completed"}
