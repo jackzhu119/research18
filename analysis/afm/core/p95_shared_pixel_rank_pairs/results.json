@@ -1,0 +1,2238 @@
+{
+  "parent_result_sha256": "ff170f0ce634a4e2bb7227d578cb0f7ef8e37a743eebe4f1f52cf38ecfb72a57",
+  "parent_verification_sha256": "fa29400f66cad8d7844ececed053d801c716e0061e7e576f1c18a96d671b60cd",
+  "program_sha256": "837d32f72bc97d4f3c016e190c900abb61ab21e96d0ea0e9867fb1dbfb5fabca",
+  "protocol_sha256": "16625902d28e13b8d8d392f75d083ba535d448c8eef15e7494b33c274d8ae2bc",
+  "theory_sha256": "44f3046a6e48748c80921cdc66c1b96d4d777ed5d4c199b22b4cadee324d75d6",
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "new_real_acquisitions": 0,
+  "fixed_budget_seconds": 120.0,
+  "pair_budget_seconds": 1.0,
+  "controls": {
+    "opposite_error_sign": {
+      "pair_minimum_nm": 0.5,
+      "separate_marginal_lower_nm": -0.5,
+      "lower_hull_vertices": 2
+    },
+    "same_error_sign": {
+      "pair_minimum_nm": -0.5,
+      "separate_marginal_lower_nm": -0.5,
+      "lower_hull_vertices": 1
+    }
+  },
+  "common_system_sha256": "2c2bf2004bda30fd923f5a41a379c393af466b10ec97d8af6dec816efe33178a",
+  "number_of_distinct_omitted_pixels_in_pair_endpoints": 10276,
+  "active_original_raster_pixels": 2115,
+  "fixed_apertures": [
+    92,
+    91,
+    65,
+    64,
+    38,
+    37,
+    11
+  ],
+  "cases": {
+    "original_axes": {
+      "mean": {
+        "pairs": [
+          {
+            "pair": [
+              92,
+              91
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.11028397743748963,
+            "pair_lower_nm": -0.10468970893291586,
+            "blend_on_first": [
+              "13",
+              "20"
+            ],
+            "dual_key": "pair_92_91",
+            "paired_dual_lower_nm": -0.10468970893291586,
+            "omitted_shared_radius_nm": 0.333640285559833,
+            "omitted_separate_radius_nm": 0.339179780654412,
+            "omitted_box_cancellation_nm": 0.0055394950945790175,
+            "dual_rhs_nm": -0.16324771455001472,
+            "stationarity_residual_box_loss_nm": 0.2777557103788035,
+            "outward_rounding_and_pad_nm": 1.366591404204688e-06,
+            "relaxed_primal_pair_nm": -0.10468834148941249,
+            "relaxed_primal_max_violation": 1.1934519239531483e-07
+          },
+          {
+            "pair": [
+              92,
+              65
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 112,
+            "marginal_baseline_nm": -0.10983108501023385,
+            "pair_lower_nm": -0.0932514564961935,
+            "blend_on_first": [
+              "6239506159234937",
+              "11258999068426240"
+            ],
+            "dual_key": "pair_92_65",
+            "paired_dual_lower_nm": -0.0932514564961935,
+            "omitted_shared_radius_nm": 0.3306583534061542,
+            "omitted_separate_radius_nm": 0.3365104594998457,
+            "omitted_box_cancellation_nm": 0.005852106093691523,
+            "dual_rhs_nm": -0.1572262867036914,
+            "stationarity_residual_box_loss_nm": 0.2643955764698441,
+            "outward_rounding_and_pad_nm": 1.3448430506362136e-06,
+            "relaxed_primal_pair_nm": -0.09325010543269471,
+            "relaxed_primal_max_violation": 3.376804726118454e-07
+          },
+          {
+            "pair": [
+              92,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 164,
+            "marginal_baseline_nm": -0.11138440481289853,
+            "pair_lower_nm": -0.08900952998887775,
+            "blend_on_first": [
+              "204590269191635411",
+              "360287970189639700"
+            ],
+            "dual_key": "pair_92_64",
+            "paired_dual_lower_nm": -0.08900952998887775,
+            "omitted_shared_radius_nm": 0.32826234097986823,
+            "omitted_separate_radius_nm": 0.33976655185560284,
+            "omitted_box_cancellation_nm": 0.011504210875734581,
+            "dual_rhs_nm": -0.15918020892587523,
+            "stationarity_residual_box_loss_nm": 0.27162316497368133,
+            "outward_rounding_and_pad_nm": 1.3576416088284589e-06,
+            "relaxed_primal_pair_nm": -0.08900817059410754,
+            "relaxed_primal_max_violation": 7.009057680085196e-07
+          },
+          {
+            "pair": [
+              92,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 233,
+            "marginal_baseline_nm": -0.11446249223868121,
+            "pair_lower_nm": -0.050042592005559834,
+            "blend_on_first": [
+              "24303163788189389",
+              "45035996273704960"
+            ],
+            "dual_key": "pair_92_38",
+            "paired_dual_lower_nm": -0.050042592005559834,
+            "omitted_shared_radius_nm": 0.3144984854581313,
+            "omitted_separate_radius_nm": 0.33650417559673607,
+            "omitted_box_cancellation_nm": 0.02200569013860476,
+            "dual_rhs_nm": -0.14462285967852134,
+            "stationarity_residual_box_loss_nm": 0.24357413604942044,
+            "outward_rounding_and_pad_nm": 1.3173527043393032e-06,
+            "relaxed_primal_pair_nm": -0.050041274226091156,
+            "relaxed_primal_max_violation": 2.726176912271061e-07
+          },
+          {
+            "pair": [
+              92,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 292,
+            "marginal_baseline_nm": -0.11617832945174114,
+            "pair_lower_nm": -0.04563599324714746,
+            "blend_on_first": [
+              "67163417780646767",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_92_37",
+            "paired_dual_lower_nm": -0.04563599324714746,
+            "omitted_shared_radius_nm": 0.3127757293736094,
+            "omitted_separate_radius_nm": 0.33987227105546935,
+            "omitted_box_cancellation_nm": 0.02709654168185995,
+            "dual_rhs_nm": -0.14651008445719899,
+            "stationarity_residual_box_loss_nm": 0.2504426700625807,
+            "outward_rounding_and_pad_nm": 1.3292692791678419e-06,
+            "relaxed_primal_pair_nm": -0.04563466336653445,
+            "relaxed_primal_max_violation": 9.028563799640121e-07
+          },
+          {
+            "pair": [
+              92,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 397,
+            "marginal_baseline_nm": -0.12075665791742496,
+            "pair_lower_nm": -0.0044558120146267486,
+            "blend_on_first": [
+              "63263431563984083",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_92_11",
+            "paired_dual_lower_nm": -0.0044558120146267486,
+            "omitted_shared_radius_nm": 0.2923607509639847,
+            "omitted_separate_radius_nm": 0.33646334450061455,
+            "omitted_box_cancellation_nm": 0.04410259353662987,
+            "dual_rhs_nm": -0.12621711519004783,
+            "stationarity_residual_box_loss_nm": 0.22949603452318457,
+            "outward_rounding_and_pad_nm": 1.2798801218543e-06,
+            "relaxed_primal_pair_nm": 0.011936657303214488,
+            "relaxed_primal_max_violation": 1.651896253812568e-06
+          },
+          {
+            "pair": [
+              91,
+              65
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.11717553837404979,
+            "pair_lower_nm": -0.0931071067427386,
+            "blend_on_first": [
+              "44511723694666099",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_65",
+            "paired_dual_lower_nm": -0.0931071067427386,
+            "omitted_shared_radius_nm": 0.3285257612813267,
+            "omitted_separate_radius_nm": 0.34031056843888946,
+            "omitted_box_cancellation_nm": 0.011784807157562726,
+            "dual_rhs_nm": -0.15933190881398707,
+            "stationarity_residual_box_loss_nm": 0.2723717835789712,
+            "outward_rounding_and_pad_nm": 1.3588295716797188e-06,
+            "relaxed_primal_pair_nm": -0.09310574704086533,
+            "relaxed_primal_max_violation": 3.3968806936734985e-07
+          },
+          {
+            "pair": [
+              91,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 112,
+            "marginal_baseline_nm": -0.11911705168579087,
+            "pair_lower_nm": -0.10079231559219205,
+            "blend_on_first": [
+              "46922410342448041",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_64",
+            "paired_dual_lower_nm": -0.10079231559219205,
+            "omitted_shared_radius_nm": 0.33807758213976796,
+            "omitted_separate_radius_nm": 0.3441252382435617,
+            "omitted_box_cancellation_nm": 0.006047656103793762,
+            "dual_rhs_nm": -0.16162025906788627,
+            "stationarity_residual_box_loss_nm": 0.28103757899032517,
+            "outward_rounding_and_pad_nm": 1.3739766750852084e-06,
+            "relaxed_primal_pair_nm": -0.10079093208581462,
+            "relaxed_primal_max_violation": 1.985600365517204e-07
+          },
+          {
+            "pair": [
+              91,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 292,
+            "marginal_baseline_nm": -0.12219513911157355,
+            "pair_lower_nm": -0.04991959642273775,
+            "blend_on_first": [
+              "566450914252721",
+              "1125899906842624"
+            ],
+            "dual_key": "pair_91_38",
+            "paired_dual_lower_nm": -0.04991959642273775,
+            "omitted_shared_radius_nm": 0.3129844112644586,
+            "omitted_separate_radius_nm": 0.34037129300889557,
+            "omitted_box_cancellation_nm": 0.027386881744436962,
+            "dual_rhs_nm": -0.14649867790818943,
+            "stationarity_residual_box_loss_nm": 0.25109672233715635,
+            "outward_rounding_and_pad_nm": 1.3302234263105293e-06,
+            "relaxed_primal_pair_nm": -0.049918265274685666,
+            "relaxed_primal_max_violation": 7.770945377461036e-07
+          },
+          {
+            "pair": [
+              91,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 233,
+            "marginal_baseline_nm": -0.12391097632463348,
+            "pair_lower_nm": -0.05533070060292495,
+            "blend_on_first": [
+              "46623117717545041",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_37",
+            "paired_dual_lower_nm": -0.05533070060292495,
+            "omitted_shared_radius_nm": 0.3214805107289022,
+            "omitted_separate_radius_nm": 0.344169207505947,
+            "omitted_box_cancellation_nm": 0.02268869677704476,
+            "dual_rhs_nm": -0.14841332819684652,
+            "stationarity_residual_box_loss_nm": 0.25870566586205895,
+            "outward_rounding_and_pad_nm": 1.3429611755294892e-06,
+            "relaxed_primal_pair_nm": -0.05532935713207111,
+            "relaxed_primal_max_violation": 8.532351531143068e-07
+          },
+          {
+            "pair": [
+              91,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 421,
+            "marginal_baseline_nm": -0.1284893047903173,
+            "pair_lower_nm": 0.011223476282263998,
+            "blend_on_first": [
+              "11494857295978147",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_91_11",
+            "paired_dual_lower_nm": 0.011223476282263998,
+            "omitted_shared_radius_nm": 0.2924725347435633,
+            "omitted_separate_radius_nm": 0.3403850246317484,
+            "omitted_box_cancellation_nm": 0.047912489888185174,
+            "dual_rhs_nm": -0.12789282846739222,
+            "stationarity_residual_box_loss_nm": 0.22035472126707448,
+            "outward_rounding_and_pad_nm": 1.2910945998386361e-06,
+            "relaxed_primal_pair_nm": 0.011224768838638866,
+            "relaxed_primal_max_violation": 9.861169583680329e-08
+          },
+          {
+            "pair": [
+              65,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.11827596574945869,
+            "pair_lower_nm": -0.1126375072963224,
+            "blend_on_first": [
+              "139524005159388469",
+              "240191980126426460"
+            ],
+            "dual_key": "pair_65_64",
+            "paired_dual_lower_nm": -0.1126375072963224,
+            "omitted_shared_radius_nm": 0.3338061897470723,
+            "omitted_separate_radius_nm": 0.33969401533950083,
+            "omitted_box_cancellation_nm": 0.005887825592428501,
+            "dual_rhs_nm": -0.1635466733476306,
+            "stationarity_residual_box_loss_nm": 0.27897377914642213,
+            "outward_rounding_and_pad_nm": 1.362226391006243e-06,
+            "relaxed_primal_pair_nm": -0.1126361443995909,
+            "relaxed_primal_max_violation": 1.9128490272302123e-07
+          },
+          {
+            "pair": [
+              65,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.12135405317524137,
+            "pair_lower_nm": -0.10503955197221355,
+            "blend_on_first": [
+              "51970969974219697",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_65_38",
+            "paired_dual_lower_nm": -0.10503955197221355,
+            "omitted_shared_radius_nm": 0.33078242199872154,
+            "omitted_separate_radius_nm": 0.3365291464778129,
+            "omitted_box_cancellation_nm": 0.005746724479091345,
+            "dual_rhs_nm": -0.15715295460746728,
+            "stationarity_residual_box_loss_nm": 0.26452304076765476,
+            "outward_rounding_and_pad_nm": 1.3388177197285928e-06,
+            "relaxed_primal_pair_nm": -0.10503821131536493,
+            "relaxed_primal_max_violation": 1.4649125223975545e-07
+          },
+          {
+            "pair": [
+              65,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.1230698903883013,
+            "pair_lower_nm": -0.1008468600281441,
+            "blend_on_first": [
+              "218562858760726511",
+              "360287970189639700"
+            ],
+            "dual_key": "pair_65_37",
+            "paired_dual_lower_nm": -0.1008468600281441,
+            "omitted_shared_radius_nm": 0.3282796993874016,
+            "omitted_separate_radius_nm": 0.33953610701926795,
+            "omitted_box_cancellation_nm": 0.011256407631866347,
+            "dual_rhs_nm": -0.1589916535686078,
+            "stationarity_residual_box_loss_nm": 0.27118201496872035,
+            "outward_rounding_and_pad_nm": 1.3505592480776435e-06,
+            "relaxed_primal_pair_nm": -0.10084550766035937,
+            "relaxed_primal_max_violation": 2.538888596831379e-06
+          },
+          {
+            "pair": [
+              65,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 235,
+            "marginal_baseline_nm": -0.1276482188539851,
+            "pair_lower_nm": -0.06391950185480079,
+            "blend_on_first": [
+              "10017451570456517",
+              "18014398509481984"
+            ],
+            "dual_key": "pair_65_11",
+            "paired_dual_lower_nm": -0.06391950185480079,
+            "omitted_shared_radius_nm": 0.3146025225579247,
+            "omitted_separate_radius_nm": 0.3364901647995153,
+            "omitted_box_cancellation_nm": 0.021887642241590614,
+            "dual_rhs_nm": -0.14453192825163894,
+            "stationarity_residual_box_loss_nm": 0.2437374262562228,
+            "outward_rounding_and_pad_nm": 1.312113912527033e-06,
+            "relaxed_primal_pair_nm": -0.06391818933504796,
+            "relaxed_primal_max_violation": 2.645462117423225e-07
+          },
+          {
+            "pair": [
+              64,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 164,
+            "marginal_baseline_nm": -0.12423878995161863,
+            "pair_lower_nm": -0.1013304580253211,
+            "blend_on_first": [
+              "46257027627792283",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_64_38",
+            "paired_dual_lower_nm": -0.1013304580253211,
+            "omitted_shared_radius_nm": 0.3286733502054609,
+            "omitted_separate_radius_nm": 0.3403984014694939,
+            "omitted_box_cancellation_nm": 0.011725051264033006,
+            "dual_rhs_nm": -0.15928944799042197,
+            "stationarity_residual_box_loss_nm": 0.27286122380095873,
+            "outward_rounding_and_pad_nm": 1.35307726614823e-06,
+            "relaxed_primal_pair_nm": -0.10132908817448183,
+            "relaxed_primal_max_violation": 3.6300423658652825e-07
+          },
+          {
+            "pair": [
+              64,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.1259546271646786,
+            "pair_lower_nm": -0.1087140246505864,
+            "blend_on_first": [
+              "139524005159388469",
+              "240191980126426460"
+            ],
+            "dual_key": "pair_64_37",
+            "paired_dual_lower_nm": -0.1087140246505864,
+            "omitted_shared_radius_nm": 0.3382139625390589,
+            "omitted_separate_radius_nm": 0.34411012624058746,
+            "omitted_box_cancellation_nm": 0.005896163701528608,
+            "dual_rhs_nm": -0.16165258396408724,
+            "stationarity_residual_box_loss_nm": 0.28137407224194955,
+            "outward_rounding_and_pad_nm": 1.3680433258829956e-06,
+            "relaxed_primal_pair_nm": -0.10871265604831316,
+            "relaxed_primal_max_violation": 3.2137998809411705e-07
+          },
+          {
+            "pair": [
+              64,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 293,
+            "marginal_baseline_nm": -0.13053295563036238,
+            "pair_lower_nm": -0.06028862352923054,
+            "blend_on_first": [
+              "189783370578584423",
+              "360287970189639700"
+            ],
+            "dual_key": "pair_64_11",
+            "paired_dual_lower_nm": -0.06028862352923054,
+            "omitted_shared_radius_nm": 0.31322937737146433,
+            "omitted_separate_radius_nm": 0.34045684505163143,
+            "omitted_box_cancellation_nm": 0.027227467680167088,
+            "dual_rhs_nm": -0.14649508730351585,
+            "stationarity_residual_box_loss_nm": 0.2518439389643554,
+            "outward_rounding_and_pad_nm": 1.325850763308027e-06,
+            "relaxed_primal_pair_nm": -0.06028729108387762,
+            "relaxed_primal_max_violation": 2.809277327708859e-07
+          },
+          {
+            "pair": [
+              38,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.13167107524113214,
+            "pair_lower_nm": -0.12605458849170317,
+            "blend_on_first": [
+              "887613339537790979",
+              "1441151880758558500"
+            ],
+            "dual_key": "pair_38_37",
+            "paired_dual_lower_nm": -0.12605458849170317,
+            "omitted_shared_radius_nm": 0.3337208908364124,
+            "omitted_separate_radius_nm": 0.3394560960161349,
+            "omitted_box_cancellation_nm": 0.005735205179722515,
+            "dual_rhs_nm": -0.16313841573306076,
+            "stationarity_residual_box_loss_nm": 0.2783731330290916,
+            "outward_rounding_and_pad_nm": 1.354536846472547e-06,
+            "relaxed_primal_pair_nm": -0.12605319957106104,
+            "relaxed_primal_max_violation": 3.45410676422242e-07
+          },
+          {
+            "pair": [
+              38,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.13624940370681596,
+            "pair_lower_nm": -0.125327551200031,
+            "blend_on_first": [
+              "11672287772195885",
+              "18014398509481984"
+            ],
+            "dual_key": "pair_38_11",
+            "paired_dual_lower_nm": -0.125327551200031,
+            "omitted_shared_radius_nm": 0.3310597421058076,
+            "omitted_separate_radius_nm": 0.33648978127905405,
+            "omitted_box_cancellation_nm": 0.005430039173246479,
+            "dual_rhs_nm": -0.15716002382993766,
+            "stationarity_residual_box_loss_nm": 0.2702388654194363,
+            "outward_rounding_and_pad_nm": 1.3333314204784945e-06,
+            "relaxed_primal_pair_nm": -0.11997489655235188,
+            "relaxed_primal_max_violation": 1.7435692260259206e-06
+          },
+          {
+            "pair": [
+              37,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.1394359585310701,
+            "pair_lower_nm": -0.11692802110974927,
+            "blend_on_first": [
+              "12186332611578073",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_37_11",
+            "paired_dual_lower_nm": -0.11692802110974927,
+            "omitted_shared_radius_nm": 0.32894569754318276,
+            "omitted_separate_radius_nm": 0.34061675697529276,
+            "omitted_box_cancellation_nm": 0.011671059432109996,
+            "dual_rhs_nm": -0.15915843624642081,
+            "stationarity_residual_box_loss_nm": 0.27345158340570563,
+            "outward_rounding_and_pad_nm": 1.3476004590599565e-06,
+            "relaxed_primal_pair_nm": -0.11692667321078942,
+            "relaxed_primal_max_violation": 1.2655430273178503e-07
+          }
+        ],
+        "duals_replayed": 21,
+        "solver_optimal_count": 21,
+        "marginal_lower_nm": -0.1394359585310701,
+        "paired_seven_lower_nm": -0.12605458849170317,
+        "prior_ranking_lower_nm": -0.08286458859717227,
+        "certified_p95_lower_nm": -0.08286458859717227,
+        "known_attainable_upper_nm": 0.2808160744574227,
+        "strict_positive": false,
+        "weakest_pair": [
+          38,
+          37
+        ],
+        "numeric_reduced_primal_pair_key": "pair_91_11",
+        "numeric_reduced_primal_pair_nm": 0.011224768838638866,
+        "analytic_relaxed_max_violation": -1.0000000000000002e-10,
+        "npz": "original_axes-mean-pair-duals.npz",
+        "npz_sha256": "39879ae6f28c13b973b0790d47d4b803d7f5c1d157ede0f9fec1277c462a8fd6"
+      },
+      "relative": {
+        "pairs": [
+          {
+            "pair": [
+              92,
+              91
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.11011584621472408,
+            "pair_lower_nm": -0.10452273835129085,
+            "blend_on_first": [
+              "13",
+              "20"
+            ],
+            "dual_key": "pair_92_91",
+            "paired_dual_lower_nm": -0.10452273835129085,
+            "omitted_shared_radius_nm": 0.333640285559833,
+            "omitted_separate_radius_nm": 0.339179780654412,
+            "omitted_box_cancellation_nm": 0.0055394950945790175,
+            "dual_rhs_nm": -0.16312217451443564,
+            "stationarity_residual_box_loss_nm": 0.2777142798933475,
+            "outward_rounding_and_pad_nm": 1.366530814147299e-06,
+            "relaxed_primal_pair_nm": -0.10452137120800438,
+            "relaxed_primal_max_violation": 2.9096244716364517e-07
+          },
+          {
+            "pair": [
+              92,
+              65
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 112,
+            "marginal_baseline_nm": -0.10967525728014131,
+            "pair_lower_nm": -0.0930906640393488,
+            "blend_on_first": [
+              "19963449253162253",
+              "36028797018963964"
+            ],
+            "dual_key": "pair_92_65",
+            "paired_dual_lower_nm": -0.0930906640393488,
+            "omitted_shared_radius_nm": 0.3306580979720274,
+            "omitted_separate_radius_nm": 0.3365104632288754,
+            "omitted_box_cancellation_nm": 0.0058523652568480125,
+            "dual_rhs_nm": -0.15709232012366073,
+            "stationarity_residual_box_loss_nm": 0.2643681293498871,
+            "outward_rounding_and_pad_nm": 1.3447360914359198e-06,
+            "relaxed_primal_pair_nm": -0.09308931844546811,
+            "relaxed_primal_max_violation": 1.4320554328484114e-07
+          },
+          {
+            "pair": [
+              92,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 164,
+            "marginal_baseline_nm": -0.11120826712051436,
+            "pair_lower_nm": -0.08882675814700915,
+            "blend_on_first": [
+              "12786891824479861",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_92_64",
+            "paired_dual_lower_nm": -0.08882675814700915,
+            "omitted_shared_radius_nm": 0.3282623409798682,
+            "omitted_separate_radius_nm": 0.33976655185560195,
+            "omitted_box_cancellation_nm": 0.011504210875733776,
+            "dual_rhs_nm": -0.15905050768123302,
+            "stationarity_residual_box_loss_nm": 0.27157009446060426,
+            "outward_rounding_and_pad_nm": 1.3575556646318896e-06,
+            "relaxed_primal_pair_nm": -0.08882539815319238,
+            "relaxed_primal_max_violation": 6.268597221581462e-07
+          },
+          {
+            "pair": [
+              92,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 233,
+            "marginal_baseline_nm": -0.11430946508959092,
+            "pair_lower_nm": -0.049889918038029286,
+            "blend_on_first": [
+              "24303163788189389",
+              "45035996273704960"
+            ],
+            "dual_key": "pair_92_38",
+            "paired_dual_lower_nm": -0.049889918038029286,
+            "omitted_shared_radius_nm": 0.3144984854581313,
+            "omitted_separate_radius_nm": 0.33650417559673607,
+            "omitted_box_cancellation_nm": 0.02200569013860476,
+            "dual_rhs_nm": -0.14449066650796977,
+            "stationarity_residual_box_loss_nm": 0.24355365535510073,
+            "outward_rounding_and_pad_nm": 1.31725004506984e-06,
+            "relaxed_primal_pair_nm": -0.04988859910343694,
+            "relaxed_primal_max_violation": 2.1612626256717338e-07
+          },
+          {
+            "pair": [
+              92,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 292,
+            "marginal_baseline_nm": -0.11600448977521702,
+            "pair_lower_nm": -0.04546342566677803,
+            "blend_on_first": [
+              "67163417780646767",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_92_37",
+            "paired_dual_lower_nm": -0.04546342566677803,
+            "omitted_shared_radius_nm": 0.3127757293736094,
+            "omitted_separate_radius_nm": 0.33987227105546935,
+            "omitted_box_cancellation_nm": 0.02709654168185995,
+            "dual_rhs_nm": -0.14638194854648215,
+            "stationarity_residual_box_loss_nm": 0.2503982384898243,
+            "outward_rounding_and_pad_nm": 1.3291723829526149e-06,
+            "relaxed_primal_pair_nm": -0.04546209605506794,
+            "relaxed_primal_max_violation": 2.949470735980064e-07
+          },
+          {
+            "pair": [
+              92,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 397,
+            "marginal_baseline_nm": -0.12066235561961447,
+            "pair_lower_nm": 0.012039138887120158,
+            "blend_on_first": [
+              "63263431563984083",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_92_11",
+            "paired_dual_lower_nm": 0.012039138887120158,
+            "omitted_shared_radius_nm": 0.2923607509639847,
+            "omitted_separate_radius_nm": 0.33646334450061455,
+            "omitted_box_cancellation_nm": 0.04410259353662987,
+            "dual_rhs_nm": -0.12609850035978512,
+            "stationarity_residual_box_loss_nm": 0.21311969854534035,
+            "outward_rounding_and_pad_nm": 1.279786481837349e-06,
+            "relaxed_primal_pair_nm": 0.012040422250209593,
+            "relaxed_primal_max_violation": 7.262654340423058e-06
+          },
+          {
+            "pair": [
+              91,
+              65
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.11698580513244901,
+            "pair_lower_nm": -0.09292358208739783,
+            "blend_on_first": [
+              "2781982730916631",
+              "5629499534213120"
+            ],
+            "dual_key": "pair_91_65",
+            "paired_dual_lower_nm": -0.09292358208739783,
+            "omitted_shared_radius_nm": 0.3285257612813267,
+            "omitted_separate_radius_nm": 0.34031056843888946,
+            "omitted_box_cancellation_nm": 0.011784807157562726,
+            "dual_rhs_nm": -0.15920249323528046,
+            "stationarity_residual_box_loss_nm": 0.27231767459661205,
+            "outward_rounding_and_pad_nm": 1.358734359641289e-06,
+            "relaxed_primal_pair_nm": -0.09292222231374328,
+            "relaxed_primal_max_violation": 2.816135883793036e-07
+          },
+          {
+            "pair": [
+              91,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 112,
+            "marginal_baseline_nm": -0.11889646263103587,
+            "pair_lower_nm": -0.10056366852324368,
+            "blend_on_first": [
+              "46922410342448041",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_64",
+            "paired_dual_lower_nm": -0.10056366852324368,
+            "omitted_shared_radius_nm": 0.33807758213976796,
+            "omitted_separate_radius_nm": 0.3441252382435617,
+            "omitted_box_cancellation_nm": 0.006047656103793762,
+            "dual_rhs_nm": -0.16149531812199547,
+            "stationarity_residual_box_loss_nm": 0.2809338729432894,
+            "outward_rounding_and_pad_nm": 1.373900653316181e-06,
+            "relaxed_primal_pair_nm": -0.10056229287087357,
+            "relaxed_primal_max_violation": 3.0261497363515133e-07
+          },
+          {
+            "pair": [
+              91,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 292,
+            "marginal_baseline_nm": -0.12199766060011243,
+            "pair_lower_nm": -0.04974486703677073,
+            "blend_on_first": [
+              "5664509142527213",
+              "11258999068426240"
+            ],
+            "dual_key": "pair_91_38",
+            "paired_dual_lower_nm": -0.04974486703677073,
+            "omitted_shared_radius_nm": 0.3129844112644586,
+            "omitted_separate_radius_nm": 0.34037129300889557,
+            "omitted_box_cancellation_nm": 0.027386881744436962,
+            "dual_rhs_nm": -0.14637106014865817,
+            "stationarity_residual_box_loss_nm": 0.2510496108022631,
+            "outward_rounding_and_pad_nm": 1.3301292247434837e-06,
+            "relaxed_primal_pair_nm": -0.04974353555762807,
+            "relaxed_primal_max_violation": 2.1235394909169258e-07
+          },
+          {
+            "pair": [
+              91,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 233,
+            "marginal_baseline_nm": -0.12369268528573851,
+            "pair_lower_nm": -0.05511407755949683,
+            "blend_on_first": [
+              "46623117717545041",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_37",
+            "paired_dual_lower_nm": -0.05511407755949683,
+            "omitted_shared_radius_nm": 0.3214805107289022,
+            "omitted_separate_radius_nm": 0.344169207505947,
+            "omitted_box_cancellation_nm": 0.02268869677704476,
+            "dual_rhs_nm": -0.14829047733670067,
+            "stationarity_residual_box_loss_nm": 0.25861189375950433,
+            "outward_rounding_and_pad_nm": 1.3428804479463753e-06,
+            "relaxed_primal_pair_nm": -0.05511273422895303,
+            "relaxed_primal_max_violation": 3.154102383162716e-07
+          },
+          {
+            "pair": [
+              91,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 421,
+            "marginal_baseline_nm": -0.128350551130136,
+            "pair_lower_nm": 0.011371541205923095,
+            "blend_on_first": [
+              "46075254765831859",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_11",
+            "paired_dual_lower_nm": 0.011371541205923095,
+            "omitted_shared_radius_nm": 0.29248855310978444,
+            "omitted_separate_radius_nm": 0.3403932603164175,
+            "omitted_box_cancellation_nm": 0.04790470720663308,
+            "dual_rhs_nm": -0.12778596984912174,
+            "stationarity_residual_box_loss_nm": 0.2203615984175387,
+            "outward_rounding_and_pad_nm": 1.2910799548211522e-06,
+            "relaxed_primal_pair_nm": 0.011372832652133812,
+            "relaxed_primal_max_violation": 2.871357584199874e-07
+          },
+          {
+            "pair": [
+              65,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.11807822603823931,
+            "pair_lower_nm": -0.11243829324682482,
+            "blend_on_first": [
+              "139524005159388469",
+              "240191980126426460"
+            ],
+            "dual_key": "pair_65_64",
+            "paired_dual_lower_nm": -0.11243829324682482,
+            "omitted_shared_radius_nm": 0.3338061897470723,
+            "omitted_separate_radius_nm": 0.33969401533950083,
+            "omitted_box_cancellation_nm": 0.005887825592428501,
+            "dual_rhs_nm": -0.1634129229460865,
+            "stationarity_residual_box_loss_nm": 0.2789083155861607,
+            "outward_rounding_and_pad_nm": 1.3621386989693509e-06,
+            "relaxed_primal_pair_nm": -0.11243690850753521,
+            "relaxed_primal_max_violation": 5.982431469653271e-08
+          },
+          {
+            "pair": [
+              65,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.12117942400731586,
+            "pair_lower_nm": -0.10486906208728243,
+            "blend_on_first": [
+              "51970969974219697",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_65_38",
+            "paired_dual_lower_nm": -0.10486906208728243,
+            "omitted_shared_radius_nm": 0.33078242199872154,
+            "omitted_separate_radius_nm": 0.3365291464778129,
+            "omitted_box_cancellation_nm": 0.005746724479091345,
+            "dual_rhs_nm": -0.15701679937001814,
+            "stationarity_residual_box_loss_nm": 0.26448870622507653,
+            "outward_rounding_and_pad_nm": 1.3387128159351373e-06,
+            "relaxed_primal_pair_nm": -0.1048677217489423,
+            "relaxed_primal_max_violation": 2.1922486277692332e-07
+          },
+          {
+            "pair": [
+              65,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.12287444869294195,
+            "pair_lower_nm": -0.10065796622154068,
+            "blend_on_first": [
+              "437125717521591769",
+              "720575940379279340"
+            ],
+            "dual_key": "pair_65_37",
+            "paired_dual_lower_nm": -0.10065796622154068,
+            "omitted_shared_radius_nm": 0.32827969938740187,
+            "omitted_separate_radius_nm": 0.33953610701926645,
+            "omitted_box_cancellation_nm": 0.011256407631864591,
+            "dual_rhs_nm": -0.15885901838052593,
+            "stationarity_residual_box_loss_nm": 0.2711257564527987,
+            "outward_rounding_and_pad_nm": 1.350459290112162e-06,
+            "relaxed_primal_pair_nm": -0.10065661527667204,
+            "relaxed_primal_max_violation": 4.0909759553564573e-07
+          },
+          {
+            "pair": [
+              65,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 235,
+            "marginal_baseline_nm": -0.12753231453733943,
+            "pair_lower_nm": -0.0637959757220284,
+            "blend_on_first": [
+              "10017451570456517",
+              "18014398509481984"
+            ],
+            "dual_key": "pair_65_11",
+            "paired_dual_lower_nm": -0.0637959757220284,
+            "omitted_shared_radius_nm": 0.3146025225579247,
+            "omitted_separate_radius_nm": 0.3364901647995153,
+            "omitted_box_cancellation_nm": 0.021887642241590614,
+            "dual_rhs_nm": -0.14440759634770112,
+            "stationarity_residual_box_loss_nm": 0.24373823212449322,
+            "outward_rounding_and_pad_nm": 1.3120168074619036e-06,
+            "relaxed_primal_pair_nm": -0.06379465987408345,
+            "relaxed_primal_max_violation": 6.793369637381197e-07
+          },
+          {
+            "pair": [
+              64,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 164,
+            "marginal_baseline_nm": -0.1240264422822944,
+            "pair_lower_nm": -0.10113273398638829,
+            "blend_on_first": [
+              "23191895455965353",
+              "45035996273704960"
+            ],
+            "dual_key": "pair_64_38",
+            "paired_dual_lower_nm": -0.10113273398638829,
+            "omitted_shared_radius_nm": 0.3286868767091574,
+            "omitted_separate_radius_nm": 0.34040902866203293,
+            "omitted_box_cancellation_nm": 0.011722151952875522,
+            "dual_rhs_nm": -0.15916632224151464,
+            "stationarity_residual_box_loss_nm": 0.2728275568593894,
+            "outward_rounding_and_pad_nm": 1.3530361676898728e-06,
+            "relaxed_primal_pair_nm": -0.1011313717626713,
+            "relaxed_primal_max_violation": 1.200556786901119e-07
+          },
+          {
+            "pair": [
+              64,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.1257214669679205,
+            "pair_lower_nm": -0.10848092551787682,
+            "blend_on_first": [
+              "52379655076540969",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_64_37",
+            "paired_dual_lower_nm": -0.10848092551787682,
+            "omitted_shared_radius_nm": 0.3382168865667518,
+            "omitted_separate_radius_nm": 0.34411006693325624,
+            "omitted_box_cancellation_nm": 0.0058931803665043985,
+            "dual_rhs_nm": -0.16152547143016224,
+            "stationarity_residual_box_loss_nm": 0.2812740808815725,
+            "outward_rounding_and_pad_nm": 1.3679977687123117e-06,
+            "relaxed_primal_pair_nm": -0.10847955414795728,
+            "relaxed_primal_max_violation": 2.7016730635986974e-07
+          },
+          {
+            "pair": [
+              64,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 293,
+            "marginal_baseline_nm": -0.13037933281231795,
+            "pair_lower_nm": -0.06011633252137372,
+            "blend_on_first": [
+              "9037652392234697",
+              "17156570009030460"
+            ],
+            "dual_key": "pair_64_11",
+            "paired_dual_lower_nm": -0.06011633252137372,
+            "omitted_shared_radius_nm": 0.31322968745299073,
+            "omitted_separate_radius_nm": 0.3404570004439966,
+            "omitted_box_cancellation_nm": 0.02722731299100588,
+            "dual_rhs_nm": -0.14637350607278748,
+            "stationarity_residual_box_loss_nm": 0.251794081451178,
+            "outward_rounding_and_pad_nm": 1.3257640311375168e-06,
+            "relaxed_primal_pair_nm": -0.06011500589983402,
+            "relaxed_primal_max_violation": 3.268847579562806e-07
+          },
+          {
+            "pair": [
+              38,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.13148083462477697,
+            "pair_lower_nm": -0.12586955061443503,
+            "blend_on_first": [
+              "887613339537790979",
+              "1441151880758558500"
+            ],
+            "dual_key": "pair_38_37",
+            "paired_dual_lower_nm": -0.12586955061443503,
+            "omitted_shared_radius_nm": 0.3337208908364124,
+            "omitted_separate_radius_nm": 0.3394560960161349,
+            "omitted_box_cancellation_nm": 0.005735205179722515,
+            "dual_rhs_nm": -0.16300784490427114,
+            "stationarity_residual_box_loss_nm": 0.2783186660714317,
+            "outward_rounding_and_pad_nm": 1.3544460278404438e-06,
+            "relaxed_primal_pair_nm": -0.12586819559867318,
+            "relaxed_primal_max_violation": 2.245731708844234e-06
+          },
+          {
+            "pair": [
+              38,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.13613870046917442,
+            "pair_lower_nm": -0.11984815581358528,
+            "blend_on_first": [
+              "11672287772195885",
+              "18014398509481984"
+            ],
+            "dual_key": "pair_38_11",
+            "paired_dual_lower_nm": -0.11984815581358528,
+            "omitted_shared_radius_nm": 0.3310597421058076,
+            "omitted_separate_radius_nm": 0.33648978127905405,
+            "omitted_box_cancellation_nm": 0.005430039173246479,
+            "dual_rhs_nm": -0.15703766010182063,
+            "stationarity_residual_box_loss_nm": 0.2648818338528176,
+            "outward_rounding_and_pad_nm": 1.3332397105081097e-06,
+            "relaxed_primal_pair_nm": -0.11984682166982234,
+            "relaxed_primal_max_violation": 8.058127545784721e-08
+          },
+          {
+            "pair": [
+              37,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.13928660345676575,
+            "pair_lower_nm": -0.11677447289100741,
+            "blend_on_first": [
+              "12186332611578073",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_37_11",
+            "paired_dual_lower_nm": -0.11677447289100741,
+            "omitted_shared_radius_nm": 0.32894569754318276,
+            "omitted_separate_radius_nm": 0.34061675697529276,
+            "omitted_box_cancellation_nm": 0.011671059432109996,
+            "dual_rhs_nm": -0.15904201632135545,
+            "stationarity_residual_box_loss_nm": 0.27341445518770324,
+            "outward_rounding_and_pad_nm": 1.347524784948687e-06,
+            "relaxed_primal_pair_nm": -0.1167731249812908,
+            "relaxed_primal_max_violation": 8.956538674609327e-08
+          }
+        ],
+        "duals_replayed": 21,
+        "solver_optimal_count": 21,
+        "marginal_lower_nm": -0.13928660345676575,
+        "paired_seven_lower_nm": -0.12586955061443503,
+        "prior_ranking_lower_nm": -0.08286458859717227,
+        "certified_p95_lower_nm": -0.08286458859717227,
+        "known_attainable_upper_nm": 0.4009506211029042,
+        "strict_positive": false,
+        "weakest_pair": [
+          38,
+          37
+        ],
+        "numeric_reduced_primal_pair_key": "pair_38_11",
+        "numeric_reduced_primal_pair_nm": -0.11984682166982234,
+        "analytic_relaxed_max_violation": -1.0000000000000002e-10,
+        "npz": "original_axes-relative-pair-duals.npz",
+        "npz_sha256": "9e51f27191ae1be113f55d6aa741c699f45980d21e00be1ff698af797b7a8944"
+      }
+    },
+    "rotated_axes": {
+      "mean": {
+        "pairs": [
+          {
+            "pair": [
+              92,
+              91
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.11034282674249049,
+            "pair_lower_nm": -0.10476318642292783,
+            "blend_on_first": [
+              "13",
+              "20"
+            ],
+            "dual_key": "pair_92_91",
+            "paired_dual_lower_nm": -0.10476318642292783,
+            "omitted_shared_radius_nm": 0.333640285559833,
+            "omitted_separate_radius_nm": 0.339179780654412,
+            "omitted_box_cancellation_nm": 0.0055394950945790175,
+            "dual_rhs_nm": -0.16320230909336692,
+            "stationarity_residual_box_loss_nm": 0.277874593294239,
+            "outward_rounding_and_pad_nm": 1.3666226283913755e-06,
+            "relaxed_primal_pair_nm": -0.104761817653439,
+            "relaxed_primal_max_violation": 3.4420667124890336e-07
+          },
+          {
+            "pair": [
+              92,
+              65
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 112,
+            "marginal_baseline_nm": -0.10990370886248857,
+            "pair_lower_nm": -0.09318972558484369,
+            "blend_on_first": [
+              "6239506159234937",
+              "11258999068426240"
+            ],
+            "dual_key": "pair_92_65",
+            "paired_dual_lower_nm": -0.09318972558484369,
+            "omitted_shared_radius_nm": 0.3306583534061542,
+            "omitted_separate_radius_nm": 0.3365104594998457,
+            "omitted_box_cancellation_nm": 0.005852106093691523,
+            "dual_rhs_nm": -0.15713708506195628,
+            "stationarity_residual_box_loss_nm": 0.2644230472407171,
+            "outward_rounding_and_pad_nm": 1.3448025629029735e-06,
+            "relaxed_primal_pair_nm": -0.09318837955858458,
+            "relaxed_primal_max_violation": 1.569471143325618e-07
+          },
+          {
+            "pair": [
+              92,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 164,
+            "marginal_baseline_nm": -0.11141665241627402,
+            "pair_lower_nm": -0.08894375072317402,
+            "blend_on_first": [
+              "204590269191635411",
+              "360287970189639700"
+            ],
+            "dual_key": "pair_92_64",
+            "paired_dual_lower_nm": -0.08894375072317402,
+            "omitted_shared_radius_nm": 0.32826234097986823,
+            "omitted_separate_radius_nm": 0.33976655185560284,
+            "omitted_box_cancellation_nm": 0.011504210875734581,
+            "dual_rhs_nm": -0.1591043192586285,
+            "stationarity_residual_box_loss_nm": 0.27163327542743254,
+            "outward_rounding_and_pad_nm": 1.3575894006311177e-06,
+            "relaxed_primal_pair_nm": -0.0889423926137541,
+            "relaxed_primal_max_violation": 7.734948428983479e-08
+          },
+          {
+            "pair": [
+              92,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 233,
+            "marginal_baseline_nm": -0.11447679260333053,
+            "pair_lower_nm": -0.05009151193731088,
+            "blend_on_first": [
+              "48608922221152357",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_92_38",
+            "paired_dual_lower_nm": -0.05009151193731088,
+            "omitted_shared_radius_nm": 0.3144986999910512,
+            "omitted_separate_radius_nm": 0.3365041747281953,
+            "omitted_box_cancellation_nm": 0.022005474737144128,
+            "dual_rhs_nm": -0.14457459596521485,
+            "stationarity_residual_box_loss_nm": 0.2436718008147307,
+            "outward_rounding_and_pad_nm": 1.3173254875500504e-06,
+            "relaxed_primal_pair_nm": -0.05009019337948185,
+            "relaxed_primal_max_violation": 1.1821115689092387e-07
+          },
+          {
+            "pair": [
+              92,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 292,
+            "marginal_baseline_nm": -0.1161704948528526,
+            "pair_lower_nm": -0.04566929232491541,
+            "blend_on_first": [
+              "67163417780646767",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_92_37",
+            "paired_dual_lower_nm": -0.04566929232491541,
+            "omitted_shared_radius_nm": 0.3127757293736094,
+            "omitted_separate_radius_nm": 0.33987227105546935,
+            "omitted_box_cancellation_nm": 0.02709654168185995,
+            "dual_rhs_nm": -0.14645988451583525,
+            "stationarity_residual_box_loss_nm": 0.2505261691298412,
+            "outward_rounding_and_pad_nm": 1.329221150325585e-06,
+            "relaxed_primal_pair_nm": -0.04566796241626523,
+            "relaxed_primal_max_violation": 1.3499040632525272e-07
+          },
+          {
+            "pair": [
+              92,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 397,
+            "marginal_baseline_nm": -0.12074385358034163,
+            "pair_lower_nm": 0.01191566215445605,
+            "blend_on_first": [
+              "63263431563984083",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_92_11",
+            "paired_dual_lower_nm": 0.01191566215445605,
+            "omitted_shared_radius_nm": 0.2923607509639847,
+            "omitted_separate_radius_nm": 0.33646334450061455,
+            "omitted_box_cancellation_nm": 0.04410259353662987,
+            "dual_rhs_nm": -0.12618442631301754,
+            "stationarity_residual_box_loss_nm": 0.21315724920978135,
+            "outward_rounding_and_pad_nm": 1.2799014725196925e-06,
+            "relaxed_primal_pair_nm": 0.011916942648538665,
+            "relaxed_primal_max_violation": 3.318898950943616e-07
+          },
+          {
+            "pair": [
+              91,
+              65
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.11723789877175932,
+            "pair_lower_nm": -0.09303946413663135,
+            "blend_on_first": [
+              "2796189693335803",
+              "5629499534213120"
+            ],
+            "dual_key": "pair_91_65",
+            "paired_dual_lower_nm": -0.09303946413663135,
+            "omitted_shared_radius_nm": 0.3285439398715438,
+            "omitted_separate_radius_nm": 0.34032984674085587,
+            "omitted_box_cancellation_nm": 0.011785906869312048,
+            "dual_rhs_nm": -0.15926021552162772,
+            "stationarity_residual_box_loss_nm": 0.27242908443533653,
+            "outward_rounding_and_pad_nm": 1.3587961615758634e-06,
+            "relaxed_primal_pair_nm": -0.09303810511636851,
+            "relaxed_primal_max_violation": 2.9729727427096897e-07
+          },
+          {
+            "pair": [
+              91,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 112,
+            "marginal_baseline_nm": -0.11912722907983213,
+            "pair_lower_nm": -0.10065153886545626,
+            "blend_on_first": [
+              "46922410342448041",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_64",
+            "paired_dual_lower_nm": -0.10065153886545626,
+            "omitted_shared_radius_nm": 0.33807758213976796,
+            "omitted_separate_radius_nm": 0.3441252382435617,
+            "omitted_box_cancellation_nm": 0.006047656103793762,
+            "dual_rhs_nm": -0.16155500254901833,
+            "stationarity_residual_box_loss_nm": 0.28096205886879744,
+            "outward_rounding_and_pad_nm": 1.3738903350050116e-06,
+            "relaxed_primal_pair_nm": -0.10065016099179569,
+            "relaxed_primal_max_violation": 1.0383888648102246e-06
+          },
+          {
+            "pair": [
+              91,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 292,
+            "marginal_baseline_nm": -0.12218736926688864,
+            "pair_lower_nm": -0.04993299649202843,
+            "blend_on_first": [
+              "5669639144598173",
+              "11258999068426240"
+            ],
+            "dual_key": "pair_91_38",
+            "paired_dual_lower_nm": -0.04993299649202843,
+            "omitted_shared_radius_nm": 0.31298891383541333,
+            "omitted_separate_radius_nm": 0.3403747804870391,
+            "omitted_box_cancellation_nm": 0.02738586665162578,
+            "dual_rhs_nm": -0.14647933740586438,
+            "stationarity_residual_box_loss_nm": 0.25114401388103413,
+            "outward_rounding_and_pad_nm": 1.3302051228532113e-06,
+            "relaxed_primal_pair_nm": -0.04993166485008402,
+            "relaxed_primal_max_violation": 1.0647500348071048e-06
+          },
+          {
+            "pair": [
+              91,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 233,
+            "marginal_baseline_nm": -0.1238810715164107,
+            "pair_lower_nm": -0.055290482931063485,
+            "blend_on_first": [
+              "46623117717545041",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_37",
+            "paired_dual_lower_nm": -0.055290482931063485,
+            "omitted_shared_radius_nm": 0.3214805107289022,
+            "omitted_separate_radius_nm": 0.344169207505947,
+            "omitted_box_cancellation_nm": 0.02268869677704476,
+            "dual_rhs_nm": -0.1483942356892587,
+            "stationarity_residual_box_loss_nm": 0.25868454078344605,
+            "outward_rounding_and_pad_nm": 1.3428755148150128e-06,
+            "relaxed_primal_pair_nm": -0.05528913940331758,
+            "relaxed_primal_max_violation": 1.99897074115718e-07
+          },
+          {
+            "pair": [
+              91,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 421,
+            "marginal_baseline_nm": -0.12845443024389974,
+            "pair_lower_nm": 0.011246220986646292,
+            "blend_on_first": [
+              "45909485072093719",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_11",
+            "paired_dual_lower_nm": 0.011246220986646292,
+            "omitted_shared_radius_nm": 0.29246102612985847,
+            "omitted_separate_radius_nm": 0.34037901331788145,
+            "omitted_box_cancellation_nm": 0.047917987188022995,
+            "dual_rhs_nm": -0.12788303686199093,
+            "stationarity_residual_box_loss_nm": 0.22030648828802127,
+            "outward_rounding_and_pad_nm": 1.2909969936187495e-06,
+            "relaxed_primal_pair_nm": 0.011247523296160862,
+            "relaxed_primal_max_violation": 1.447766246609472e-07
+          },
+          {
+            "pair": [
+              65,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.11831172444554285,
+            "pair_lower_nm": -0.11266913009165515,
+            "blend_on_first": [
+              "139524005159388469",
+              "240191980126426460"
+            ],
+            "dual_key": "pair_65_64",
+            "paired_dual_lower_nm": -0.11266913009165515,
+            "omitted_shared_radius_nm": 0.3338061897470723,
+            "omitted_separate_radius_nm": 0.33969401533950083,
+            "omitted_box_cancellation_nm": 0.005887825592428501,
+            "dual_rhs_nm": -0.163493594161377,
+            "stationarity_residual_box_loss_nm": 0.2790584811850932,
+            "outward_rounding_and_pad_nm": 1.3621693062824606e-06,
+            "relaxed_primal_pair_nm": -0.11266776661949676,
+            "relaxed_primal_max_violation": 1.2013817864142684e-06
+          },
+          {
+            "pair": [
+              65,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.12137186463259936,
+            "pair_lower_nm": -0.10489548403490186,
+            "blend_on_first": [
+              "25665185961352817",
+              "45035996273704960"
+            ],
+            "dual_key": "pair_65_38",
+            "paired_dual_lower_nm": -0.10489548403490186,
+            "omitted_shared_radius_nm": 0.3307519666521669,
+            "omitted_separate_radius_nm": 0.3365290392382029,
+            "omitted_box_cancellation_nm": 0.005777072586036002,
+            "dual_rhs_nm": -0.15703307450601434,
+            "stationarity_residual_box_loss_nm": 0.2644331969442263,
+            "outward_rounding_and_pad_nm": 1.3386126052676748e-06,
+            "relaxed_primal_pair_nm": -0.10489414429083438,
+            "relaxed_primal_max_violation": 8.761313598226739e-08
+          },
+          {
+            "pair": [
+              65,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.12306556688212142,
+            "pair_lower_nm": -0.10073663597144446,
+            "blend_on_first": [
+              "885086476139801269",
+              "1441151880758558780"
+            ],
+            "dual_key": "pair_65_37",
+            "paired_dual_lower_nm": -0.10073663597144446,
+            "omitted_shared_radius_nm": 0.32829091650898484,
+            "omitted_separate_radius_nm": 0.3394787575641047,
+            "omitted_box_cancellation_nm": 0.011187841055119871,
+            "dual_rhs_nm": -0.15890763657745643,
+            "stationarity_residual_box_loss_nm": 0.2710591339612744,
+            "outward_rounding_and_pad_nm": 1.3502981162744056e-06,
+            "relaxed_primal_pair_nm": -0.1007352851868023,
+            "relaxed_primal_max_violation": 5.208193944172823e-07
+          },
+          {
+            "pair": [
+              65,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 235,
+            "marginal_baseline_nm": -0.12763892560961046,
+            "pair_lower_nm": -0.0638673309732279,
+            "blend_on_first": [
+              "12521814463070647",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_65_11",
+            "paired_dual_lower_nm": -0.0638673309732279,
+            "omitted_shared_radius_nm": 0.3146025225579247,
+            "omitted_separate_radius_nm": 0.3364901647995153,
+            "omitted_box_cancellation_nm": 0.021887642241590614,
+            "dual_rhs_nm": -0.1445103662922062,
+            "stationarity_residual_box_loss_nm": 0.2437068174049905,
+            "outward_rounding_and_pad_nm": 1.3120407483439177e-06,
+            "relaxed_primal_pair_nm": -0.063866017736994,
+            "relaxed_primal_max_violation": 7.5702695140345e-08
+          },
+          {
+            "pair": [
+              64,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 164,
+            "marginal_baseline_nm": -0.12418161694677232,
+            "pair_lower_nm": -0.10111394720527046,
+            "blend_on_first": [
+              "46136376599481493",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_64_38",
+            "paired_dual_lower_nm": -0.10111394720527046,
+            "omitted_shared_radius_nm": 0.32866047592099024,
+            "omitted_separate_radius_nm": 0.34038828669756604,
+            "omitted_box_cancellation_nm": 0.01172781077657578,
+            "dual_rhs_nm": -0.15919467720493544,
+            "stationarity_residual_box_loss_nm": 0.27270052626369357,
+            "outward_rounding_and_pad_nm": 1.3528930558500438e-06,
+            "relaxed_primal_pair_nm": -0.10111259395185118,
+            "relaxed_primal_max_violation": 1.879960407069614e-07
+          },
+          {
+            "pair": [
+              64,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.1258753191962944,
+            "pair_lower_nm": -0.10852944570796043,
+            "blend_on_first": [
+              "72050204333953943",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_64_37",
+            "paired_dual_lower_nm": -0.10852944570796043,
+            "omitted_shared_radius_nm": 0.3383008852951598,
+            "omitted_separate_radius_nm": 0.344108376028106,
+            "omitted_box_cancellation_nm": 0.0058074907329462595,
+            "dual_rhs_nm": -0.16166046881622867,
+            "stationarity_residual_box_loss_nm": 0.2813578997333079,
+            "outward_rounding_and_pad_nm": 1.368134387354221e-06,
+            "relaxed_primal_pair_nm": -0.10852807676378995,
+            "relaxed_primal_max_violation": 3.643953758458718e-07
+          },
+          {
+            "pair": [
+              64,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 293,
+            "marginal_baseline_nm": -0.13044867792378342,
+            "pair_lower_nm": -0.060165648073979235,
+            "blend_on_first": [
+              "190184819234136983",
+              "360287970189639700"
+            ],
+            "dual_key": "pair_64_11",
+            "paired_dual_lower_nm": -0.060165648073979235,
+            "omitted_shared_radius_nm": 0.31324662994804864,
+            "omitted_separate_radius_nm": 0.34046535596075655,
+            "omitted_box_cancellation_nm": 0.027218726012707965,
+            "dual_rhs_nm": -0.14650549953029968,
+            "stationarity_residual_box_loss_nm": 0.2517569562157866,
+            "outward_rounding_and_pad_nm": 1.3258413401595676e-06,
+            "relaxed_primal_pair_nm": -0.060164320933761416,
+            "relaxed_primal_max_violation": 1.1953852990798097e-07
+          },
+          {
+            "pair": [
+              38,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.1315584366865422,
+            "pair_lower_nm": -0.1259456289559098,
+            "blend_on_first": [
+              "887613339537790979",
+              "1441151880758558500"
+            ],
+            "dual_key": "pair_38_37",
+            "paired_dual_lower_nm": -0.1259456289559098,
+            "omitted_shared_radius_nm": 0.3337208908364124,
+            "omitted_separate_radius_nm": 0.3394560960161349,
+            "omitted_box_cancellation_nm": 0.005735205179722515,
+            "dual_rhs_nm": -0.16313291461517396,
+            "stationarity_residual_box_loss_nm": 0.27826967457987123,
+            "outward_rounding_and_pad_nm": 1.354568160287917e-06,
+            "relaxed_primal_pair_nm": -0.12594427367289487,
+            "relaxed_primal_max_violation": 1.9228036307605834e-07
+          },
+          {
+            "pair": [
+              38,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.13613179541403125,
+            "pair_lower_nm": -0.11990945813722027,
+            "blend_on_first": [
+              "11672288094450611",
+              "18014398509481984"
+            ],
+            "dual_key": "pair_38_11",
+            "paired_dual_lower_nm": -0.11990945813722027,
+            "omitted_shared_radius_nm": 0.33105974222550083,
+            "omitted_separate_radius_nm": 0.3364897812806122,
+            "omitted_box_cancellation_nm": 0.00543003905511136,
+            "dual_rhs_nm": -0.15715155263536723,
+            "stationarity_residual_box_loss_nm": 0.26482924368278427,
+            "outward_rounding_and_pad_nm": 1.3334100216474667e-06,
+            "relaxed_primal_pair_nm": -0.11990811742007222,
+            "relaxed_primal_max_violation": 5.431145841117146e-07
+          },
+          {
+            "pair": [
+              37,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.13927724244885795,
+            "pair_lower_nm": -0.11683090819784599,
+            "blend_on_first": [
+              "12186332611578073",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_37_11",
+            "paired_dual_lower_nm": -0.11683090819784599,
+            "omitted_shared_radius_nm": 0.32894569754318276,
+            "omitted_separate_radius_nm": 0.34061675697529276,
+            "omitted_box_cancellation_nm": 0.011671059432109996,
+            "dual_rhs_nm": -0.15916960934194976,
+            "stationarity_residual_box_loss_nm": 0.2733432973147537,
+            "outward_rounding_and_pad_nm": 1.3476839786753437e-06,
+            "relaxed_primal_pair_nm": -0.11682955978511264,
+            "relaxed_primal_max_violation": 2.426193139032362e-07
+          }
+        ],
+        "duals_replayed": 21,
+        "solver_optimal_count": 21,
+        "marginal_lower_nm": -0.13927724244885795,
+        "paired_seven_lower_nm": -0.1259456289559098,
+        "prior_ranking_lower_nm": -0.08286458859717258,
+        "certified_p95_lower_nm": -0.08286458859717258,
+        "known_attainable_upper_nm": 0.3101199788477318,
+        "strict_positive": false,
+        "weakest_pair": [
+          38,
+          37
+        ],
+        "numeric_reduced_primal_pair_key": "pair_65_38",
+        "numeric_reduced_primal_pair_nm": -0.10489414429083438,
+        "analytic_relaxed_max_violation": -1.0000000000000002e-10,
+        "npz": "rotated_axes-mean-pair-duals.npz",
+        "npz_sha256": "85f8691a3746dfc07c478d9ee4b1ad54f59256b35911db50a41166667163859e"
+      },
+      "relative": {
+        "pairs": [
+          {
+            "pair": [
+              92,
+              91
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.1103414628145415,
+            "pair_lower_nm": -0.10476313936329458,
+            "blend_on_first": [
+              "13",
+              "20"
+            ],
+            "dual_key": "pair_92_91",
+            "paired_dual_lower_nm": -0.10476313936329458,
+            "omitted_shared_radius_nm": 0.333640285559833,
+            "omitted_separate_radius_nm": 0.339179780654412,
+            "omitted_box_cancellation_nm": 0.0055394950945790175,
+            "dual_rhs_nm": -0.16320228366173176,
+            "stationarity_residual_box_loss_nm": 0.2778745715742159,
+            "outward_rounding_and_pad_nm": 1.3667146534569509e-06,
+            "relaxed_primal_pair_nm": -0.10476177130966627,
+            "relaxed_primal_max_violation": 3.0836598421957184e-07
+          },
+          {
+            "pair": [
+              92,
+              65
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 112,
+            "marginal_baseline_nm": -0.10983771417814964,
+            "pair_lower_nm": -0.09314110676230015,
+            "blend_on_first": [
+              "6239506159234937",
+              "11258999068426240"
+            ],
+            "dual_key": "pair_92_65",
+            "paired_dual_lower_nm": -0.09314110676230015,
+            "omitted_shared_radius_nm": 0.3306583534061542,
+            "omitted_separate_radius_nm": 0.3365104594998457,
+            "omitted_box_cancellation_nm": 0.005852106093691523,
+            "dual_rhs_nm": -0.15708182107300916,
+            "stationarity_residual_box_loss_nm": 0.2644296923835172,
+            "outward_rounding_and_pad_nm": 1.3448261663920328e-06,
+            "relaxed_primal_pair_nm": -0.09313976025179546,
+            "relaxed_primal_max_violation": 4.982796553421043e-07
+          },
+          {
+            "pair": [
+              92,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 164,
+            "marginal_baseline_nm": -0.1113592972750413,
+            "pair_lower_nm": -0.08888761424227772,
+            "blend_on_first": [
+              "12786891824479861",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_92_64",
+            "paired_dual_lower_nm": -0.08888761424227772,
+            "omitted_shared_radius_nm": 0.3282623409798682,
+            "omitted_separate_radius_nm": 0.33976655185560195,
+            "omitted_box_cancellation_nm": 0.011504210875733776,
+            "dual_rhs_nm": -0.15905242999837588,
+            "stationarity_residual_box_loss_nm": 0.2716290281799232,
+            "outward_rounding_and_pad_nm": 1.3576144713723828e-06,
+            "relaxed_primal_pair_nm": -0.08888625612199823,
+            "relaxed_primal_max_violation": 1.3753615507594574e-07
+          },
+          {
+            "pair": [
+              92,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 233,
+            "marginal_baseline_nm": -0.11447288918191352,
+            "pair_lower_nm": -0.049910535455572676,
+            "blend_on_first": [
+              "97217844442304707",
+              "180143985094819820"
+            ],
+            "dual_key": "pair_92_38",
+            "paired_dual_lower_nm": -0.049910535455572676,
+            "omitted_shared_radius_nm": 0.3144986999910512,
+            "omitted_separate_radius_nm": 0.3365041747281953,
+            "omitted_box_cancellation_nm": 0.022005474737144128,
+            "dual_rhs_nm": -0.14447393227626024,
+            "stationarity_residual_box_loss_nm": 0.24359148808775252,
+            "outward_rounding_and_pad_nm": 1.317260804782574e-06,
+            "relaxed_primal_pair_nm": -0.04990921775717973,
+            "relaxed_primal_max_violation": 6.107487429685143e-08
+          },
+          {
+            "pair": [
+              92,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 292,
+            "marginal_baseline_nm": -0.1161606572289587,
+            "pair_lower_nm": -0.0454571392396998,
+            "blend_on_first": [
+              "67163417780646767",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_92_37",
+            "paired_dual_lower_nm": -0.0454571392396998,
+            "omitted_shared_radius_nm": 0.3127757293736094,
+            "omitted_separate_radius_nm": 0.33987227105546935,
+            "omitted_box_cancellation_nm": 0.02709654168185995,
+            "dual_rhs_nm": -0.1463636693854899,
+            "stationarity_residual_box_loss_nm": 0.25041023124917117,
+            "outward_rounding_and_pad_nm": 1.3291469501382641e-06,
+            "relaxed_primal_pair_nm": -0.04545580960609478,
+            "relaxed_primal_max_violation": 1.6439809061297161e-07
+          },
+          {
+            "pair": [
+              92,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 397,
+            "marginal_baseline_nm": -0.12073903765940985,
+            "pair_lower_nm": 0.012074172889693756,
+            "blend_on_first": [
+              "38179881802612859",
+              "72057594037927924"
+            ],
+            "dual_key": "pair_92_11",
+            "paired_dual_lower_nm": 0.012074172889693756,
+            "omitted_shared_radius_nm": 0.29239237150735387,
+            "omitted_separate_radius_nm": 0.336463519819373,
+            "omitted_box_cancellation_nm": 0.04407114831201916,
+            "dual_rhs_nm": -0.12612053368608647,
+            "stationarity_residual_box_loss_nm": 0.21316210137405595,
+            "outward_rounding_and_pad_nm": 1.279966263999347e-06,
+            "relaxed_primal_pair_nm": 0.0120754532565776,
+            "relaxed_primal_max_violation": 2.6583800760704435e-07
+          },
+          {
+            "pair": [
+              91,
+              65
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.1171144877291724,
+            "pair_lower_nm": -0.09299085909771367,
+            "blend_on_first": [
+              "59652046791163801",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_91_65",
+            "paired_dual_lower_nm": -0.09299085909771367,
+            "omitted_shared_radius_nm": 0.3285439398715438,
+            "omitted_separate_radius_nm": 0.34032984674085587,
+            "omitted_box_cancellation_nm": 0.011785906869312048,
+            "dual_rhs_nm": -0.159199805875013,
+            "stationarity_residual_box_loss_nm": 0.2724408890228646,
+            "outward_rounding_and_pad_nm": 1.35881369231579e-06,
+            "relaxed_primal_pair_nm": -0.09298949874511281,
+            "relaxed_primal_max_violation": 1.584315933167435e-07
+          },
+          {
+            "pair": [
+              91,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 112,
+            "marginal_baseline_nm": -0.11906785537154281,
+            "pair_lower_nm": -0.10061361288051703,
+            "blend_on_first": [
+              "46922410342448041",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_64",
+            "paired_dual_lower_nm": -0.10061361288051703,
+            "omitted_shared_radius_nm": 0.33807758213976796,
+            "omitted_separate_radius_nm": 0.3441252382435617,
+            "omitted_box_cancellation_nm": 0.006047656103793762,
+            "dual_rhs_nm": -0.16152103733153478,
+            "stationarity_residual_box_loss_nm": 0.2809580980308601,
+            "outward_rounding_and_pad_nm": 1.3739608166544656e-06,
+            "relaxed_primal_pair_nm": -0.10061223630604565,
+            "relaxed_primal_max_violation": 5.638808679153673e-07
+          },
+          {
+            "pair": [
+              91,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 292,
+            "marginal_baseline_nm": -0.12218144727841503,
+            "pair_lower_nm": -0.04979377256250717,
+            "blend_on_first": [
+              "708063610798603",
+              "1407374883553280"
+            ],
+            "dual_key": "pair_91_38",
+            "paired_dual_lower_nm": -0.04979377256250717,
+            "omitted_shared_radius_nm": 0.3129844110396475,
+            "omitted_separate_radius_nm": 0.3403712928347676,
+            "omitted_box_cancellation_nm": 0.027386881795120027,
+            "dual_rhs_nm": -0.14636385227533913,
+            "stationarity_residual_box_loss_nm": 0.2511057234993325,
+            "outward_rounding_and_pad_nm": 1.330107247715628e-06,
+            "relaxed_primal_pair_nm": -0.04979244182945876,
+            "relaxed_primal_max_violation": 1.7103626911985081e-07
+          },
+          {
+            "pair": [
+              91,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 233,
+            "marginal_baseline_nm": -0.1238692153254602,
+            "pair_lower_nm": -0.055136322481547935,
+            "blend_on_first": [
+              "46623117717545041",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_37",
+            "paired_dual_lower_nm": -0.055136322481547935,
+            "omitted_shared_radius_nm": 0.3214805107289022,
+            "omitted_separate_radius_nm": 0.344169207505947,
+            "omitted_box_cancellation_nm": 0.02268869677704476,
+            "dual_rhs_nm": -0.14828106187935994,
+            "stationarity_residual_box_loss_nm": 0.2586435541994132,
+            "outward_rounding_and_pad_nm": 1.342819930868052e-06,
+            "relaxed_primal_pair_nm": -0.05513497299867842,
+            "relaxed_primal_max_violation": 1.7441298229281532e-06
+          },
+          {
+            "pair": [
+              91,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 421,
+            "marginal_baseline_nm": -0.1284475957559114,
+            "pair_lower_nm": 0.011306985461374484,
+            "blend_on_first": [
+              "46211512623753961",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_91_11",
+            "paired_dual_lower_nm": 0.011306985461374484,
+            "omitted_shared_radius_nm": 0.29251198222327274,
+            "omitted_separate_radius_nm": 0.3404049709340736,
+            "omitted_box_cancellation_nm": 0.0478929887108009,
+            "dual_rhs_nm": -0.12785111351060943,
+            "stationarity_residual_box_loss_nm": 0.22042872992418672,
+            "outward_rounding_and_pad_nm": 1.2912174199962812e-06,
+            "relaxed_primal_pair_nm": 0.01130827701899872,
+            "relaxed_primal_max_violation": 2.2342326741475738e-07
+          },
+          {
+            "pair": [
+              65,
+              64
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.1181323221896722,
+            "pair_lower_nm": -0.1124736041449342,
+            "blend_on_first": [
+              "418572015478367401",
+              "720575940379279340"
+            ],
+            "dual_key": "pair_65_64",
+            "paired_dual_lower_nm": -0.1124736041449342,
+            "omitted_shared_radius_nm": 0.33380618974707144,
+            "omitted_separate_radius_nm": 0.3396940153394987,
+            "omitted_box_cancellation_nm": 0.005887825592427256,
+            "dual_rhs_nm": -0.16338306603535466,
+            "stationarity_residual_box_loss_nm": 0.2789734834480241,
+            "outward_rounding_and_pad_nm": 1.3620859292965125e-06,
+            "relaxed_primal_pair_nm": -0.11247221315429286,
+            "relaxed_primal_max_violation": 2.1711990930151082e-07
+          },
+          {
+            "pair": [
+              65,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.12124591409654442,
+            "pair_lower_nm": -0.10486322949196748,
+            "blend_on_first": [
+              "12558303906361127",
+              "21835634556947860"
+            ],
+            "dual_key": "pair_65_38",
+            "paired_dual_lower_nm": -0.10486322949196748,
+            "omitted_shared_radius_nm": 0.33077443653309946,
+            "omitted_separate_radius_nm": 0.3365291183593275,
+            "omitted_box_cancellation_nm": 0.005754681826227986,
+            "dual_rhs_nm": -0.1569953842368264,
+            "stationarity_residual_box_loss_nm": 0.2644870736046822,
+            "outward_rounding_and_pad_nm": 1.3386626275953888e-06,
+            "relaxed_primal_pair_nm": -0.1048618894641995,
+            "relaxed_primal_max_violation": 8.610202098524589e-08
+          },
+          {
+            "pair": [
+              65,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.1229336821435896,
+            "pair_lower_nm": -0.1006324345485425,
+            "blend_on_first": [
+              "55258508561745979",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_65_37",
+            "paired_dual_lower_nm": -0.1006324345485425,
+            "omitted_shared_radius_nm": 0.32828993265763473,
+            "omitted_separate_radius_nm": 0.33948378767262877,
+            "omitted_box_cancellation_nm": 0.01119385501499406,
+            "dual_rhs_nm": -0.15884930002651426,
+            "stationarity_residual_box_loss_nm": 0.2710217483582986,
+            "outward_rounding_and_pad_nm": 1.3503046213183605e-06,
+            "relaxed_primal_pair_nm": -0.10063108327679682,
+            "relaxed_primal_max_violation": 1.8212934377315193e-07
+          },
+          {
+            "pair": [
+              65,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 235,
+            "marginal_baseline_nm": -0.12751206257404077,
+            "pair_lower_nm": -0.07055197166618345,
+            "blend_on_first": [
+              "12521814463070647",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_65_11",
+            "paired_dual_lower_nm": -0.07055197166618345,
+            "omitted_shared_radius_nm": 0.3146025225579247,
+            "omitted_separate_radius_nm": 0.3364901647995153,
+            "omitted_box_cancellation_nm": 0.021887642241590614,
+            "dual_rhs_nm": -0.14450911633437183,
+            "stationarity_residual_box_loss_nm": 0.25039270798013613,
+            "outward_rounding_and_pad_nm": 1.3121163926320145e-06,
+            "relaxed_primal_pair_nm": -0.06385304685523668,
+            "relaxed_primal_max_violation": 2.4337744650160253e-07
+          },
+          {
+            "pair": [
+              64,
+              38
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 164,
+            "marginal_baseline_nm": -0.12407171127648609,
+            "pair_lower_nm": -0.10108681077838245,
+            "blend_on_first": [
+              "46368778772981893",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_64_38",
+            "paired_dual_lower_nm": -0.10108681077838245,
+            "omitted_shared_radius_nm": 0.32868527481193327,
+            "omitted_separate_radius_nm": 0.34040777012023893,
+            "omitted_box_cancellation_nm": 0.011722495308305667,
+            "dual_rhs_nm": -0.1591869378328986,
+            "stationarity_residual_box_loss_nm": 0.27275617069958485,
+            "outward_rounding_and_pad_nm": 1.3530427578092464e-06,
+            "relaxed_primal_pair_nm": -0.10108545302465154,
+            "relaxed_primal_max_violation": 2.6308406889108404e-07
+          },
+          {
+            "pair": [
+              64,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.1257594793235313,
+            "pair_lower_nm": -0.10845759483494523,
+            "blend_on_first": [
+              "72050204333953943",
+              "120095990063213220"
+            ],
+            "dual_key": "pair_64_37",
+            "paired_dual_lower_nm": -0.10845759483494523,
+            "omitted_shared_radius_nm": 0.3383008852951598,
+            "omitted_separate_radius_nm": 0.344108376028106,
+            "omitted_box_cancellation_nm": 0.0058074907329462595,
+            "dual_rhs_nm": -0.16162882434267115,
+            "stationarity_residual_box_loss_nm": 0.2813176932884269,
+            "outward_rounding_and_pad_nm": 1.3681798106686217e-06,
+            "relaxed_primal_pair_nm": -0.10845622349055924,
+            "relaxed_primal_max_violation": 4.931972706068155e-07
+          },
+          {
+            "pair": [
+              64,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 293,
+            "marginal_baseline_nm": -0.13033785975398246,
+            "pair_lower_nm": -0.060156328756662554,
+            "blend_on_first": [
+              "190184819234136983",
+              "360287970189639700"
+            ],
+            "dual_key": "pair_64_11",
+            "paired_dual_lower_nm": -0.060156328756662554,
+            "omitted_shared_radius_nm": 0.31324662994804864,
+            "omitted_separate_radius_nm": 0.34046535596075655,
+            "omitted_box_cancellation_nm": 0.027218726012707965,
+            "dual_rhs_nm": -0.14650518552014177,
+            "stationarity_residual_box_loss_nm": 0.2517479508262509,
+            "outward_rounding_and_pad_nm": 1.325923717059068e-06,
+            "relaxed_primal_pair_nm": -0.060155002388608915,
+            "relaxed_primal_max_violation": 9.901784595034435e-08
+          },
+          {
+            "pair": [
+              38,
+              37
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 115,
+            "marginal_baseline_nm": -0.1315418642934368,
+            "pair_lower_nm": -0.12591100680881148,
+            "blend_on_first": [
+              "887613339537790979",
+              "1441151880758558500"
+            ],
+            "dual_key": "pair_38_37",
+            "paired_dual_lower_nm": -0.12591100680881148,
+            "omitted_shared_radius_nm": 0.3337208908364124,
+            "omitted_separate_radius_nm": 0.3394560960161349,
+            "omitted_box_cancellation_nm": 0.005735205179722515,
+            "dual_rhs_nm": -0.16312976278347255,
+            "stationarity_residual_box_loss_nm": 0.2782382042007654,
+            "outward_rounding_and_pad_nm": 1.3546318691523266e-06,
+            "relaxed_primal_pair_nm": -0.12590965181384692,
+            "relaxed_primal_max_violation": 1.7302583844858166e-07
+          },
+          {
+            "pair": [
+              38,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 113,
+            "marginal_baseline_nm": -0.13612024472388798,
+            "pair_lower_nm": -0.1275363003931906,
+            "blend_on_first": [
+              "58361440255533337",
+              "90071992547409920"
+            ],
+            "dual_key": "pair_38_11",
+            "paired_dual_lower_nm": -0.1275363003931906,
+            "omitted_shared_radius_nm": 0.3310597422094018,
+            "omitted_separate_radius_nm": 0.33648978128040263,
+            "omitted_box_cancellation_nm": 0.005430039071000784,
+            "dual_rhs_nm": -0.1571515598931943,
+            "stationarity_residual_box_loss_nm": 0.272456078584,
+            "outward_rounding_and_pad_nm": 1.3334771228867834e-06,
+            "relaxed_primal_pair_nm": -0.11990495391887837,
+            "relaxed_primal_max_violation": 0.0001494848865492837
+          },
+          {
+            "pair": [
+              37,
+              11
+            ],
+            "solver_status": 0,
+            "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "omitted_box_lower_vertices": 165,
+            "marginal_baseline_nm": -0.1392546710969719,
+            "pair_lower_nm": -0.11682452051265081,
+            "blend_on_first": [
+              "12186332611578073",
+              "22517998136852480"
+            ],
+            "dual_key": "pair_37_11",
+            "paired_dual_lower_nm": -0.11682452051265081,
+            "omitted_shared_radius_nm": 0.32894569754318276,
+            "omitted_separate_radius_nm": 0.34061675697529276,
+            "omitted_box_cancellation_nm": 0.011671059432109996,
+            "dual_rhs_nm": -0.15916965116684767,
+            "stationarity_residual_box_loss_nm": 0.2733368677380862,
+            "outward_rounding_and_pad_nm": 1.3477505531523822e-06,
+            "relaxed_primal_pair_nm": -0.11682317119292497,
+            "relaxed_primal_max_violation": 3.82366327572603e-07
+          }
+        ],
+        "duals_replayed": 21,
+        "solver_optimal_count": 21,
+        "marginal_lower_nm": -0.1392546710969719,
+        "paired_seven_lower_nm": -0.1275363003931906,
+        "prior_ranking_lower_nm": -0.08286458859717258,
+        "certified_p95_lower_nm": -0.08286458859717258,
+        "known_attainable_upper_nm": 0.3593433955900263,
+        "strict_positive": false,
+        "weakest_pair": [
+          38,
+          11
+        ],
+        "numeric_reduced_primal_pair_key": "pair_65_38",
+        "numeric_reduced_primal_pair_nm": -0.1048618894641995,
+        "analytic_relaxed_max_violation": -1.0000000000000002e-10,
+        "npz": "rotated_axes-relative-pair-duals.npz",
+        "npz_sha256": "9eaa3585b02282799a0ad236f768ebc383f7eb8dbe8786375eb5638f258bc546"
+      }
+    }
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "certification_status": "completed",
+  "checkpoint_sha256": "86f5d5429acc4db091290a5a97331dba7c3629ae444d64ae089ca36af09cadfd",
+  "elapsed_seconds": 74.8895666700555
+}

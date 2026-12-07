@@ -1,0 +1,11 @@
+{
+  "round": "round-77",
+  "started_at_utc": "2026-12-07T10:24:36+00:00",
+  "program": "/workspace/afm-research/core/p95_shared_pixel_rank_pairs/p95_shared_pixel_rank_pairs.py",
+  "state": "completed",
+  "pid": 64009,
+  "identity": "34216293",
+  "result_sha256": "7439f4b186734c96610e3278d425a2c3489eb46783b1453023fcc1daf33f5089",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T10:25:52+00:00"
+}

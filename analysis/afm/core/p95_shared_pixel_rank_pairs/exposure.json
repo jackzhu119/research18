@@ -1,0 +1,15 @@
+{
+  "new_real_measurements": 0,
+  "new_independent_calibrations": 0,
+  "new_simulated_measurements": 0,
+  "raw_rasters_rescored": 0,
+  "original_registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": ["map_0261", "map_0285", "map_0363", "map_0387"],
+  "original_native_readouts": 65536,
+  "original_reference_readouts": 702,
+  "fixed_ring_apertures": 216,
+  "fixed_second_fold_apertures_used_for_pairs": [92, 91, 65, 64, 38, 37, 11],
+  "unique_pairs_per_condition": 21,
+  "scope": "Previously exposed R61 simulation, R73 placements and aperture selection, and R75–R76 drift conditions. The uncertainty calculation changes on the same readouts."
+}

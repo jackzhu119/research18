@@ -1,0 +1,17 @@
+{
+  "checkpoint.json": "86f5d5429acc4db091290a5a97331dba7c3629ae444d64ae089ca36af09cadfd",
+  "exposure.json": "07d043f212f56b83d30729517d25afba42a4056a649aee2b37046ec1e61e7e47",
+  "original_axes-mean-pair-duals.npz": "39879ae6f28c13b973b0790d47d4b803d7f5c1d157ede0f9fec1277c462a8fd6",
+  "original_axes-relative-pair-duals.npz": "9e51f27191ae1be113f55d6aa741c699f45980d21e00be1ff698af797b7a8944",
+  "p95_shared_pixel_rank_pairs.py": "837d32f72bc97d4f3c016e190c900abb61ab21e96d0ea0e9867fb1dbfb5fabca",
+  "protocol.md": "16625902d28e13b8d8d392f75d083ba535d448c8eef15e7494b33c274d8ae2bc",
+  "results.json": "7439f4b186734c96610e3278d425a2c3489eb46783b1453023fcc1daf33f5089",
+  "review.md": "d9228e760c4e4c3fa949f938696dd266c55e0f5bd87bcf0724c4ac37da2cabb0",
+  "rotated_axes-mean-pair-duals.npz": "85f8691a3746dfc07c478d9ee4b1ad54f59256b35911db50a41166667163859e",
+  "rotated_axes-relative-pair-duals.npz": "9eaa3585b02282799a0ad236f768ebc383f7eb8dbe8786375eb5638f258bc546",
+  "run.log": "ac45ed3c121d2cbd618c8d270beae5b8f8e84fa2621235f0a2260e34db80b326",
+  "status.json": "d9e1b0a3af023928f8d06f00c2c985e9ec5277ab77d85e91b259fad2ab20258c",
+  "theory.md": "44f3046a6e48748c80921cdc66c1b96d4d777ed5d4c199b22b4cadee324d75d6",
+  "verification.json": "67c0e0e88b4a751d7ef507c26d7f891e31d41d504c7cc07649e68365433a9baa",
+  "verify_shared_pixel_rank_pairs.py": "d79c3dc3ab3108824460a7a1d749dcd7eb5417b062beb0680a495ed4b3481497"
+}
