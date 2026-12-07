@@ -1,0 +1,11 @@
+{
+  "round": "round-76",
+  "started_at_utc": "2026-12-07T09:17:23+00:00",
+  "program": "/workspace/afm-research/core/p95_drift_full_model_bound/p95_drift_full_model_bound.py",
+  "state": "completed",
+  "pid": 63538,
+  "identity": "33813019",
+  "result_sha256": "ff170f0ce634a4e2bb7227d578cb0f7ef8e37a743eebe4f1f52cf38ecfb72a57",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T09:17:48+00:00"
+}
