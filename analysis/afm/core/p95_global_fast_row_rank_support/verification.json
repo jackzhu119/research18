@@ -1,0 +1,289 @@
+{
+  "results_sha256": "e87e83e731be709295b225b80b4d9bf10ba93ae5b1a739096367bc77b2b1264d",
+  "verifier_sha256": "2b6f649d046984868dfafd4ec64d98c77df0caa93187628d8f1758e6ff90adbb",
+  "program_sha256": "ccc39e152c024cb6d3c5468a0e5829e7f71dc33af84ac842b918ad750374e244",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "checkpoint_sha256": "ac60ea1c85c1f86aee6870076df9e53b235151550341754e8b54cc8c00e05bb9",
+  "protocol_sha256": "e42b11df83d775e51308b802a426e354944c7a7ae8e240c729d0d26338306a26",
+  "theory_sha256": "afce94939d9cf4506bfe724e3ec1565dbdcf06b1ef54c638d375e68685660ca4",
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "positive_distinct_condition_rank_cases": 4,
+  "exact_physical_row_replays": 1024,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "methods": {
+    "original_axes": {
+      "mean": {
+        "certificate_sha256": "a8a03599467f36a18bac63ec910d14eb28eb75182de22d107081cb66a487f9dc",
+        "exact_positive_fixed_group_lower_nm": 0.01509150650264387,
+        "exact_significant_gain_nm": 0.021098320961377953,
+        "R65_four_point_lower_nm": -0.0007294139260673757,
+        "row_LP_outcomes": {
+          "-1": 131,
+          "0": 125
+        },
+        "fully_known_stencils": {
+          "fast_second": {
+            "known_stencils": 25655,
+            "violations": 1882,
+            "maximum_excess_exact_nm": [
+              "175757835083512022936026776509",
+              "184467440737095516160000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              127
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "18880484829148567366797",
+              "18889465931478580854784"
+            ],
+            "maximum_excess_nm": 0.9527851331444637
+          },
+          "fast_third": {
+            "known_stencils": 25193,
+            "violations": 2851,
+            "maximum_excess_exact_nm": [
+              "10039500420748231183002932978837288085800613",
+              "6490371073168534535663120411525120000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              127
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "-1074640343513394669755767082230128653",
+              "664613997892457936451903530140172288"
+            ],
+            "maximum_excess_nm": 1.5468299589605818
+          },
+          "slow_second": {
+            "known_stencils": 26120,
+            "violations": 2952,
+            "maximum_excess_exact_nm": [
+              "325044417454772125636719385497205063167109",
+              "202824096036516704239472512860160000000000"
+            ],
+            "at_first_pixel_yx": [
+              167,
+              12
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "34962908545776057598323705438325997",
+              "20769187434139310514121985316880384"
+            ],
+            "maximum_excess_nm": 1.60259270869005
+          }
+        }
+      },
+      "relative": {
+        "certificate_sha256": "287150a6626e04ea6eb7d2323d0e10db89d90101969ea778c3c597d7d7ad9661",
+        "exact_positive_fixed_group_lower_nm": 0.015316324824035126,
+        "exact_significant_gain_nm": 0.021154796678827758,
+        "R65_four_point_lower_nm": -0.0005483155898357878,
+        "row_LP_outcomes": {
+          "-1": 131,
+          "0": 125
+        },
+        "fully_known_stencils": {
+          "fast_second": {
+            "known_stencils": 25655,
+            "violations": 1601,
+            "maximum_excess_exact_nm": [
+              "905068150108496948916544385209185926496561",
+              "811296384146066816957890051440640000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              192
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "-96561936942943962278294948547069433",
+              "83076749736557242056487941267521536"
+            ],
+            "maximum_excess_nm": 1.1155826252832741
+          },
+          "fast_third": {
+            "known_stencils": 25193,
+            "violations": 2443,
+            "maximum_excess_exact_nm": [
+              "1372339450349377385898134400553825926496561",
+              "811296384146066816957890051440640000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              191
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "-146351997269373218893002305766360569",
+              "83076749736557242056487941267521536"
+            ],
+            "maximum_excess_nm": 1.6915389704267432
+          },
+          "slow_second": {
+            "known_stencils": 26120,
+            "violations": 2768,
+            "maximum_excess_exact_nm": [
+              "335143511417614018433913282710136537231947741",
+              "207691874341393105141219853168803840000000000"
+            ],
+            "at_first_pixel_yx": [
+              167,
+              12
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "36037336412332844827151327881652072709",
+              "21267647932558653966460912964485513216"
+            ],
+            "maximum_excess_nm": 1.6136573107656709
+          }
+        }
+      }
+    },
+    "rotated_axes": {
+      "mean": {
+        "certificate_sha256": "285cb0f67e6a3803fd5f9f30068821ba708c90baab1030094537062293e0fdbd",
+        "exact_positive_fixed_group_lower_nm": 0.014979185905481293,
+        "exact_significant_gain_nm": 0.021081132609184504,
+        "R65_four_point_lower_nm": -0.0008819180818561475,
+        "row_LP_outcomes": {
+          "-1": 131,
+          "0": 125
+        },
+        "fully_known_stencils": {
+          "fast_second": {
+            "known_stencils": 25655,
+            "violations": 1982,
+            "maximum_excess_exact_nm": [
+              "386931965834866896015738659968470429068593",
+              "405648192073033408478945025720320000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              127
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "41563312487407307506632040531595769",
+              "41538374868278621028243970633760768"
+            ],
+            "maximum_excess_nm": 0.953860940085746
+          },
+          "fast_third": {
+            "known_stencils": 25193,
+            "violations": 2920,
+            "maximum_excess_exact_nm": [
+              "10036689227185177831056559238395321796738113",
+              "6490371073168534535663120411525120000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              127
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "-1074352477292538006516458411208871305",
+              "664613997892457936451903530140172288"
+            ],
+            "maximum_excess_nm": 1.5463968260115775
+          },
+          "slow_second": {
+            "known_stencils": 26120,
+            "violations": 3044,
+            "maximum_excess_exact_nm": [
+              "835174077209046742919076434584993938145536107",
+              "415383748682786210282439706337607680000000000"
+            ],
+            "at_first_pixel_yx": [
+              167,
+              12
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "88959107192544725153950642365771561859",
+              "42535295865117307932921825928971026432"
+            ],
+            "maximum_excess_nm": 2.0106084550911003
+          }
+        }
+      },
+      "relative": {
+        "certificate_sha256": "3eac77f0c59ad0e985734b2bcee91073c074b1cccf3321f266bab01ad1798a60",
+        "exact_positive_fixed_group_lower_nm": 0.015322517261345868,
+        "exact_significant_gain_nm": 0.021189572433055873,
+        "R65_four_point_lower_nm": -0.0005937628889450707,
+        "row_LP_outcomes": {
+          "-1": 131,
+          "0": 125
+        },
+        "fully_known_stencils": {
+          "fast_second": {
+            "known_stencils": 25655,
+            "violations": 1850,
+            "maximum_excess_exact_nm": [
+              "1810136981135550397155783784296623835414997",
+              "1622592768292133633915780102881280000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              192
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "-193123943611948110087233866515271869",
+              "166153499473114484112975882535043072"
+            ],
+            "maximum_excess_nm": 1.1155830449317343
+          },
+          "fast_third": {
+            "known_stencils": 25193,
+            "violations": 2754,
+            "maximum_excess_exact_nm": [
+              "2744679580241569352656993401991343835414997",
+              "1622592768292133633915780102881280000000000"
+            ],
+            "at_first_pixel_yx": [
+              243,
+              191
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "-292704064123930650866142810663211197",
+              "166153499473114484112975882535043072"
+            ],
+            "maximum_excess_nm": 1.6915393892273367
+          },
+          "slow_second": {
+            "known_stencils": 26120,
+            "violations": 2995,
+            "maximum_excess_exact_nm": [
+              "10664279008509614198141072781907306660019363",
+              "6490371073168534535663120411525120000000000"
+            ],
+            "at_first_pixel_yx": [
+              167,
+              12
+            ],
+            "signed_value_at_peak_exact_nm": [
+              "1145729696820421035749602344496498555",
+              "664613997892457936451903530140172288"
+            ],
+            "maximum_excess_nm": 1.643092342223111
+          }
+        }
+      }
+    }
+  }
+}

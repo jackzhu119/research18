@@ -1,0 +1,11 @@
+{
+  "round": "round-81",
+  "started_at_utc": "2026-12-07T14:21:06+00:00",
+  "program": "/workspace/afm-research/core/p95_global_fast_row_rank_support/p95_global_fast_row_rank_support.py",
+  "state": "completed",
+  "pid": 67167,
+  "identity": "35635324",
+  "result_sha256": "e87e83e731be709295b225b80b4d9bf10ba93ae5b1a739096367bc77b2b1264d",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T14:21:25+00:00"
+}

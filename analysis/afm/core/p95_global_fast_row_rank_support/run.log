@@ -1,0 +1,4 @@
+{"layout": "original_axes", "calibration": "mean", "bound_nm": 0.015091506502643869, "certified_positive": true, "known_fast_second_violations": 1882}
+{"layout": "original_axes", "calibration": "relative", "bound_nm": 0.015316324824035124, "certified_positive": true, "known_fast_second_violations": 1601}
+{"layout": "rotated_axes", "calibration": "mean", "bound_nm": 0.014979185905481291, "certified_positive": true, "known_fast_second_violations": 1982}
+{"layout": "rotated_axes", "calibration": "relative", "bound_nm": 0.015322517261345866, "certified_positive": true, "known_fast_second_violations": 1850}

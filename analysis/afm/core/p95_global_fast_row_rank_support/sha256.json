@@ -1,0 +1,17 @@
+{
+  "checkpoint.json": "ac60ea1c85c1f86aee6870076df9e53b235151550341754e8b54cc8c00e05bb9",
+  "exposure.json": "5896ac869bc17a211c526834030a6afcd839a1dafa1b076ebd7ed662319ff9ac",
+  "original_axes-mean-fast-row-duals.npz": "a8a03599467f36a18bac63ec910d14eb28eb75182de22d107081cb66a487f9dc",
+  "original_axes-relative-fast-row-duals.npz": "287150a6626e04ea6eb7d2323d0e10db89d90101969ea778c3c597d7d7ad9661",
+  "p95_global_fast_row_rank_support.py": "ccc39e152c024cb6d3c5468a0e5829e7f71dc33af84ac842b918ad750374e244",
+  "protocol.md": "e42b11df83d775e51308b802a426e354944c7a7ae8e240c729d0d26338306a26",
+  "results.json": "e87e83e731be709295b225b80b4d9bf10ba93ae5b1a739096367bc77b2b1264d",
+  "review.md": "695e9502577f121d1a7165fc12dffc5fc96e92c947ba3160010df781bddcad23",
+  "rotated_axes-mean-fast-row-duals.npz": "285cb0f67e6a3803fd5f9f30068821ba708c90baab1030094537062293e0fdbd",
+  "rotated_axes-relative-fast-row-duals.npz": "3eac77f0c59ad0e985734b2bcee91073c074b1cccf3321f266bab01ad1798a60",
+  "run.log": "cf7bd6f91aa85902c5f56c16e50c2bc2f95ca4bdd72bd058ac56ea4249528a3d",
+  "status.json": "54064f9bf5b3a2cdf8f9f62889848642c9a074964ed1fc4b524762265e03b173",
+  "theory.md": "afce94939d9cf4506bfe724e3ec1565dbdcf06b1ef54c638d375e68685660ca4",
+  "verification.json": "a746af20ca734dc69f4a39a37b3e3df0bd02256f2c35a793634f4a6bb920f9b4",
+  "verify_global_fast_row_rank_support.py": "2b6f649d046984868dfafd4ec64d98c77df0caa93187628d8f1758e6ff90adbb"
+}
