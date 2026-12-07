@@ -1,0 +1,57 @@
+{
+  "result_sha256": "8ac9bacd4de8960a3c189df555ada2f2e92833f9ffa7621951b2f4d21a0df77f",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "program_sha256": "566421a0b5c101f50f211e7f1451c25d1b3d3563e94ce809754b3984192c958a",
+  "verifier_sha256": "e0d66bd10cd784fba05bb3501644793e689405e43da50c272155f144ac09622d",
+  "protocol_sha256": "6c8862cf437d2f717316cb9766d73cb5fc8a4c90947492d7339c607e896ee766",
+  "theory_sha256": "270ce435cd6301f0b539f9c06ce9ad54e4760701fecefc44831bf9abcbb32ac1",
+  "checkpoint_sha256": "954bda734be1143051b809dafb58883ccf4e6eb096d3e0a964fc3c7c0ca67668",
+  "certificate_sha256": "686af703ddc03cee7e9544ab0da48a8e230a39400d18b03c5348b067088a2e40",
+  "parent_result_sha256": "9f2f6fc7a7faeee539c1faa560ab391ff57d4e2d5df744e5a32910330360c509",
+  "R65_result_sha256": "37564373b9c930f4bb9a986316eb58338841adb4713d36d57f33b9e0d3068a31",
+  "R67_witness_sha256": "9bcf4f6e4cbb5dc0adb8305424da78017573c899494aee996c01bfbda5cad9bc",
+  "original_R39_acquisitions": 18,
+  "original_R55_replays": 4,
+  "new_real_measurements": 0,
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "all_slow_rectangles_disjoint_within_each_sense": true,
+  "maximum_support_replay_difference_nm": 2.220446049250313e-16,
+  "slow_nonzero_multipliers_replayed": 6214,
+  "oriented_supports_replayed": 240,
+  "replayed_second_fold_nm": [
+    -0.0828645885971726,
+    1.4503972461314334
+  ],
+  "replayed_rank_statuses": [
+    0,
+    0
+  ],
+  "analytic_p95_nm": [
+    3.75402570565515,
+    0.6400594736018811
+  ],
+  "R67_replay": {
+    "verified_p95_nm": [
+      3.795869558219926,
+      0.11202462226623315
+    ],
+    "verified_native_error_shift_nm": 0.20000000000000007,
+    "native_row_cancellation_residual_nm": 5.399986013898683e-13,
+    "readout_max_nm": [
+      0.20000000000050022,
+      0.09999800149469174,
+      0.09999800000023243
+    ],
+    "curvature_bound_nm_inverse": [
+      0.003062982977588129,
+      0.005295839903136342
+    ],
+    "native_lower_bound_active_pixels": 1806,
+    "native_upper_bound_active_pixels": 27639
+  }
+}

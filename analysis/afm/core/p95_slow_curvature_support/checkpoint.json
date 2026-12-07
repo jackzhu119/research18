@@ -1,0 +1,3014 @@
+{
+  "certificate": {
+    "file": "slow-curvature-duals.npz",
+    "sha256": "686af703ddc03cee7e9544ab0da48a8e230a39400d18b03c5348b067088a2e40",
+    "directions": 120,
+    "nonzero_slow_multipliers": 6214,
+    "stencil_grid_shape": [
+      254,
+      250
+    ]
+  },
+  "support": [
+    {
+      "direction_index": 0,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8185634756778427,
+          "R65_certified_support_nm": 0.7739653967106868,
+          "certified_support_nm": 0.7739175905896523,
+          "new_slow_shrink_nm": 4.780612103449933e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.684655369849689e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8185634756778427,
+          "R65_certified_support_nm": 0.7713648253764277,
+          "certified_support_nm": 0.771317743786793,
+          "new_slow_shrink_nm": 4.70815896347343e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.708074732190232e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 1,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8130912615499981,
+          "R65_certified_support_nm": 0.7691630217399075,
+          "certified_support_nm": 0.7691199185439174,
+          "new_slow_shrink_nm": 4.310319599010182e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.668787997146198e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8130912615499981,
+          "R65_certified_support_nm": 0.7665581397917205,
+          "certified_support_nm": 0.7665157621799923,
+          "new_slow_shrink_nm": 4.237761172820598e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.692241202929617e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 2,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8388525730288716,
+          "R65_certified_support_nm": 0.7950194729430461,
+          "certified_support_nm": 0.7949861026188605,
+          "new_slow_shrink_nm": 3.337032418559982e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.738953857671435e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8388525730288716,
+          "R65_certified_support_nm": 0.7924105715346715,
+          "certified_support_nm": 0.7923779278098066,
+          "new_slow_shrink_nm": 3.26437248648892e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.762440906717441e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 3,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8660348176205568,
+          "R65_certified_support_nm": 0.8238169238483394,
+          "certified_support_nm": 0.8237542637582911,
+          "new_slow_shrink_nm": 6.266009004829431e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.804175273828821e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8660348176205568,
+          "R65_certified_support_nm": 0.8212042948617843,
+          "certified_support_nm": 0.8211423624519497,
+          "new_slow_shrink_nm": 6.193240983454196e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.827696166571337e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 4,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.88668485188376,
+          "R65_certified_support_nm": 0.8465037576004443,
+          "certified_support_nm": 0.8464261055335423,
+          "new_slow_shrink_nm": 7.765206690202309e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.845280736971841e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.88668485188376,
+          "R65_certified_support_nm": 0.843887502709749,
+          "certified_support_nm": 0.8438105793158664,
+          "new_slow_shrink_nm": 7.692339388254421e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.868835473153348e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 5,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8950386855013972,
+          "R65_certified_support_nm": 0.8549510811838432,
+          "certified_support_nm": 0.8548656894873143,
+          "new_slow_shrink_nm": 8.539169652888035e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.853385992125162e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8950386855013972,
+          "R65_certified_support_nm": 0.8523310638346359,
+          "certified_support_nm": 0.852246401957671,
+          "new_slow_shrink_nm": 8.466187696487548e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.876974572203354e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 6,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8996570949106156,
+          "R65_certified_support_nm": 0.8596597496043482,
+          "certified_support_nm": 0.8595564328703157,
+          "new_slow_shrink_nm": 0.0001033167340325214,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.849610125563587e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8996570949106156,
+          "R65_certified_support_nm": 0.8570359440118667,
+          "certified_support_nm": 0.8569333580990862,
+          "new_slow_shrink_nm": 0.0001025859127804507,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.873232549306428e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 7,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8995852334909737,
+          "R65_certified_support_nm": 0.8593238931445684,
+          "certified_support_nm": 0.8591733629924743,
+          "new_slow_shrink_nm": 0.00015053015209409715,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.844149010727886e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8995852334909737,
+          "R65_certified_support_nm": 0.8566962471650734,
+          "certified_support_nm": 0.856546451336025,
+          "new_slow_shrink_nm": 0.00014979582904839361,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.867805277807609e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 8,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8947207026681767,
+          "R65_certified_support_nm": 0.853316418855475,
+          "certified_support_nm": 0.8532112569757478,
+          "new_slow_shrink_nm": 0.00010516187972720026,
+          "new_disjoint_rectangles": 33,
+          "joint_outward_roundoff_nm": 4.834981888356545e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8947207026681767,
+          "R65_certified_support_nm": 0.8506847806831216,
+          "certified_support_nm": 0.850580356830504,
+          "new_slow_shrink_nm": 0.00010442385261755227,
+          "new_disjoint_rectangles": 33,
+          "joint_outward_roundoff_nm": 4.858672030730799e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 9,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.887325790577246,
+          "R65_certified_support_nm": 0.8465541561077832,
+          "certified_support_nm": 0.8464585324506901,
+          "new_slow_shrink_nm": 9.562365709303577e-05,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.829372455883851e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.887325790577246,
+          "R65_certified_support_nm": 0.843918145179497,
+          "certified_support_nm": 0.8438161219506901,
+          "new_slow_shrink_nm": 0.00010202322880692449,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.853222412488348e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 10,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8704529223015622,
+          "R65_certified_support_nm": 0.8303050412453495,
+          "certified_support_nm": 0.8302193055873024,
+          "new_slow_shrink_nm": 8.5735658047148e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.799143381667148e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8704529223015622,
+          "R65_certified_support_nm": 0.827664309724641,
+          "certified_support_nm": 0.8275793090349971,
+          "new_slow_shrink_nm": 8.500068964389929e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.822901178942423e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 11,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8438995158993128,
+          "R65_certified_support_nm": 0.8020077015937106,
+          "certified_support_nm": 0.8019396232933309,
+          "new_slow_shrink_nm": 6.807830037969254e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.740664458871197e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8438995158993128,
+          "R65_certified_support_nm": 0.7993617912192272,
+          "certified_support_nm": 0.7992944505702813,
+          "new_slow_shrink_nm": 6.734064894597935e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.764456099125588e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 12,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8167650033202943,
+          "R65_certified_support_nm": 0.7735801687824573,
+          "certified_support_nm": 0.7735548500735852,
+          "new_slow_shrink_nm": 2.5318708872124063e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.674337496011556e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8167650033202943,
+          "R65_certified_support_nm": 0.7709292074266988,
+          "certified_support_nm": 0.7709046259707166,
+          "new_slow_shrink_nm": 2.4581455982164435e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.698162975408608e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 13,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.807267643349222,
+          "R65_certified_support_nm": 0.7631756396042494,
+          "certified_support_nm": 0.7631033913522666,
+          "new_slow_shrink_nm": 7.224825198282048e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.656843838536961e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.807267643349222,
+          "R65_certified_support_nm": 0.7605203554310399,
+          "certified_support_nm": 0.7604478603056284,
+          "new_slow_shrink_nm": 7.249512541152026e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.680859706599325e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 14,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8083931230803669,
+          "R65_certified_support_nm": 0.7643002606475731,
+          "certified_support_nm": 0.7642347225655108,
+          "new_slow_shrink_nm": 6.5538082062222e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.659833314000989e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8083931230803669,
+          "R65_certified_support_nm": 0.76164125138237,
+          "certified_support_nm": 0.7615746566088293,
+          "new_slow_shrink_nm": 6.659477354076238e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.68400968884695e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 15,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8312499255111354,
+          "R65_certified_support_nm": 0.7872047108411383,
+          "certified_support_nm": 0.7871310694321791,
+          "new_slow_shrink_nm": 7.36414089591575e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.722167077752862e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8312499255111354,
+          "R65_certified_support_nm": 0.7845425553892259,
+          "certified_support_nm": 0.7844696541409744,
+          "new_slow_shrink_nm": 7.290124825154454e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.746094088981606e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 16,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8586549908490857,
+          "R65_certified_support_nm": 0.8161328685485139,
+          "certified_support_nm": 0.8160616021189437,
+          "new_slow_shrink_nm": 7.126642957011597e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.787695795548795e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8586549908490857,
+          "R65_certified_support_nm": 0.8134683217929144,
+          "certified_support_nm": 0.8133977969171515,
+          "new_slow_shrink_nm": 7.052487576286737e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.811656652996308e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 17,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8807522244589199,
+          "R65_certified_support_nm": 0.8405118098521897,
+          "certified_support_nm": 0.8404344271899129,
+          "new_slow_shrink_nm": 7.738266227674817e-05,
+          "new_disjoint_rectangles": 18,
+          "joint_outward_roundoff_nm": 4.832024467010278e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8807522244589199,
+          "R65_certified_support_nm": 0.8378450655216301,
+          "certified_support_nm": 0.8377684234666116,
+          "new_slow_shrink_nm": 7.66420550184499e-05,
+          "new_disjoint_rectangles": 18,
+          "joint_outward_roundoff_nm": 4.856019167898498e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 18,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8902416513801785,
+          "R65_certified_support_nm": 0.850499718358984,
+          "certified_support_nm": 0.8503986141655784,
+          "new_slow_shrink_nm": 0.00010110419340558785,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.838819023594283e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8902416513801785,
+          "R65_certified_support_nm": 0.8478302956935471,
+          "certified_support_nm": 0.8477299401789653,
+          "new_slow_shrink_nm": 0.0001003555145817625,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.862847603824951e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 19,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8943058066217329,
+          "R65_certified_support_nm": 0.8535734657849154,
+          "certified_support_nm": 0.8534860607808824,
+          "new_slow_shrink_nm": 8.740500403303653e-05,
+          "new_disjoint_rectangles": 32,
+          "joint_outward_roundoff_nm": 4.83301358694388e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8943058066217329,
+          "R65_certified_support_nm": 0.8509009249996683,
+          "certified_support_nm": 0.8508017142215125,
+          "new_slow_shrink_nm": 9.921077815577828e-05,
+          "new_disjoint_rectangles": 32,
+          "joint_outward_roundoff_nm": 4.857626037273941e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 20,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8945990811081683,
+          "R65_certified_support_nm": 0.8538290010996744,
+          "certified_support_nm": 0.8537253317346101,
+          "new_slow_shrink_nm": 0.00010366936506434055,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.827814685890461e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8945990811081683,
+          "R65_certified_support_nm": 0.8511527233673816,
+          "certified_support_nm": 0.8510433758822857,
+          "new_slow_shrink_nm": 0.00010934748509583425,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.85193051664351e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 21,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8904668067965813,
+          "R65_certified_support_nm": 0.8496785957785724,
+          "certified_support_nm": 0.8495914576486567,
+          "new_slow_shrink_nm": 8.713812991567593e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.825378370057474e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8904668067965813,
+          "R65_certified_support_nm": 0.8469984542489706,
+          "certified_support_nm": 0.8469105610544425,
+          "new_slow_shrink_nm": 8.789319452806588e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.849574266736555e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 22,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8838214245355778,
+          "R65_certified_support_nm": 0.843339914071229,
+          "certified_support_nm": 0.8432260459512386,
+          "new_slow_shrink_nm": 0.00011386811999036794,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.822132947560624e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8838214245355778,
+          "R65_certified_support_nm": 0.840656267617859,
+          "certified_support_nm": 0.8405431471441573,
+          "new_slow_shrink_nm": 0.00011312047370171108,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.846296864528113e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 23,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8677870809785149,
+          "R65_certified_support_nm": 0.8277540303667585,
+          "certified_support_nm": 0.8277006915501498,
+          "new_slow_shrink_nm": 5.333881660873896e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.791778605898587e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8677870809785149,
+          "R65_certified_support_nm": 0.8250672265575937,
+          "certified_support_nm": 0.8250146365749179,
+          "new_slow_shrink_nm": 5.258998267576587e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.815976367414218e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 24,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8424361488954653,
+          "R65_certified_support_nm": 0.8007249581123519,
+          "certified_support_nm": 0.8006726937822567,
+          "new_slow_shrink_nm": 5.2264330095197487e-05,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.736630291880147e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8424361488954653,
+          "R65_certified_support_nm": 0.7980351074377576,
+          "certified_support_nm": 0.7979835930099025,
+          "new_slow_shrink_nm": 5.151442785511495e-05,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.760861896844381e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 25,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8163743309110034,
+          "R65_certified_support_nm": 0.7733672033770169,
+          "certified_support_nm": 0.773328828151215,
+          "new_slow_shrink_nm": 3.8375225801967616e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.674057808984419e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8163743309110034,
+          "R65_certified_support_nm": 0.7706742849111556,
+          "certified_support_nm": 0.7706404008135144,
+          "new_slow_shrink_nm": 3.3884097641267985e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.697963606867604e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 26,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8113255876560516,
+          "R65_certified_support_nm": 0.7673092765612923,
+          "certified_support_nm": 0.767257466298066,
+          "new_slow_shrink_nm": 5.18102632263151e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.665033875459541e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8113255876560516,
+          "R65_certified_support_nm": 0.7646133034855225,
+          "certified_support_nm": 0.7645622451900285,
+          "new_slow_shrink_nm": 5.1058295494010864e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.689333167798365e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 27,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8200577398874576,
+          "R65_certified_support_nm": 0.7749828732165399,
+          "certified_support_nm": 0.7749328477356797,
+          "new_slow_shrink_nm": 5.0025480860194094e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.689182072695621e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8200577398874576,
+          "R65_certified_support_nm": 0.7725973108087713,
+          "certified_support_nm": 0.7725479494576353,
+          "new_slow_shrink_nm": 4.936135113597917e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.71066195500494e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 28,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.814097424082521,
+          "R65_certified_support_nm": 0.7697150192568722,
+          "certified_support_nm": 0.7696699996662724,
+          "new_slow_shrink_nm": 4.501959059988181e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.671975647014443e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.814097424082521,
+          "R65_certified_support_nm": 0.7673246794552151,
+          "certified_support_nm": 0.7672803250560055,
+          "new_slow_shrink_nm": 4.435439920957851e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.693489372768912e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 29,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8398752154975815,
+          "R65_certified_support_nm": 0.7955757834489999,
+          "certified_support_nm": 0.7955416538457873,
+          "new_slow_shrink_nm": 3.412960321258485e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.742426988080193e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8398752154975815,
+          "R65_certified_support_nm": 0.7931809783808301,
+          "certified_support_nm": 0.7931537676072286,
+          "new_slow_shrink_nm": 2.7210773601571425e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.76358729829446e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 30,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8671208784806022,
+          "R65_certified_support_nm": 0.8244345908499073,
+          "certified_support_nm": 0.8243633548949396,
+          "new_slow_shrink_nm": 7.123595496771884e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.807871420661723e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8671208784806022,
+          "R65_certified_support_nm": 0.8220356953961352,
+          "certified_support_nm": 0.8219651267175039,
+          "new_slow_shrink_nm": 7.056867863131089e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.829452833389267e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 31,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.88783083738238,
+          "R65_certified_support_nm": 0.8471629431229379,
+          "certified_support_nm": 0.8470732091924669,
+          "new_slow_shrink_nm": 8.973393047106981e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.849602694247205e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.88783083738238,
+          "R65_certified_support_nm": 0.8447600869764249,
+          "certified_support_nm": 0.8446710213607904,
+          "new_slow_shrink_nm": 8.906561563448712e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.871217950413729e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 32,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8962385584058998,
+          "R65_certified_support_nm": 0.8556379347701806,
+          "certified_support_nm": 0.8555139548508659,
+          "new_slow_shrink_nm": 0.00012397991931467622,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.856889322237268e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8962385584058998,
+          "R65_certified_support_nm": 0.8532310482745189,
+          "certified_support_nm": 0.8531077377747622,
+          "new_slow_shrink_nm": 0.00012331049975666808,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.878538421976619e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 33,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.9008979656061555,
+          "R65_certified_support_nm": 0.8603319557398579,
+          "certified_support_nm": 0.8602437398193734,
+          "new_slow_shrink_nm": 8.821592048446902e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.853924382439712e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.9008979656061555,
+          "R65_certified_support_nm": 0.8579210825503205,
+          "certified_support_nm": 0.8578335370987729,
+          "new_slow_shrink_nm": 8.75454515476548e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.875607326071951e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 34,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.9008690231755726,
+          "R65_certified_support_nm": 0.8600515430413372,
+          "certified_support_nm": 0.8598857756234338,
+          "new_slow_shrink_nm": 0.00016576741790341742,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.84914841085003e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.9008690231755726,
+          "R65_certified_support_nm": 0.8576366526276941,
+          "certified_support_nm": 0.8574715564201167,
+          "new_slow_shrink_nm": 0.0001650962075773199,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.870865197630822e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 35,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8960328248879077,
+          "R65_certified_support_nm": 0.8541017552603398,
+          "certified_support_nm": 0.8539830470016738,
+          "new_slow_shrink_nm": 0.00011870825866600043,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.83995736553257e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8960328248879077,
+          "R65_certified_support_nm": 0.8516826485139835,
+          "certified_support_nm": 0.8515646147338181,
+          "new_slow_shrink_nm": 0.00011803378016539412,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.861708021708834e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 36,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8886561063161397,
+          "R65_certified_support_nm": 0.8473780632793586,
+          "certified_support_nm": 0.8472640685013199,
+          "new_slow_shrink_nm": 0.00011399477803875069,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.834519016425131e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8886561063161397,
+          "R65_certified_support_nm": 0.8449542463420986,
+          "certified_support_nm": 0.8448327446207802,
+          "new_slow_shrink_nm": 0.00012150172131841774,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.856474401111146e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 37,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8717897898601804,
+          "R65_certified_support_nm": 0.8311572120743137,
+          "certified_support_nm": 0.8310706082629895,
+          "new_slow_shrink_nm": 8.660381132419293e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.803403068070697e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8717897898601804,
+          "R65_certified_support_nm": 0.828728276696337,
+          "certified_support_nm": 0.8286423474926697,
+          "new_slow_shrink_nm": 8.592920366723433e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.825221385014542e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 38,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8452291230469046,
+          "R65_certified_support_nm": 0.802881231055663,
+          "certified_support_nm": 0.8028123054831221,
+          "new_slow_shrink_nm": 6.892557254090104e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.744403138665629e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8452291230469046,
+          "R65_certified_support_nm": 0.8004466625494948,
+          "certified_support_nm": 0.8003784133105138,
+          "new_slow_shrink_nm": 6.824923898096635e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.766255298905015e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 39,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8180626534886876,
+          "R65_certified_support_nm": 0.7744229602405194,
+          "certified_support_nm": 0.7743967565051045,
+          "new_slow_shrink_nm": 2.6203735414842555e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.678237601807435e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8180626534886876,
+          "R65_certified_support_nm": 0.7719829908433865,
+          "certified_support_nm": 0.7719574638425439,
+          "new_slow_shrink_nm": 2.5527000842573422e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.700123603928329e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 40,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8083929341835611,
+          "R65_certified_support_nm": 0.7638539782612854,
+          "certified_support_nm": 0.7637890455582931,
+          "new_slow_shrink_nm": 6.493270299234855e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.659708980396121e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8083929341835611,
+          "R65_certified_support_nm": 0.7614095236483365,
+          "certified_support_nm": 0.7613438356863144,
+          "new_slow_shrink_nm": 6.568796202210958e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.681855094600627e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 41,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.809511681213571,
+          "R65_certified_support_nm": 0.764971391752256,
+          "certified_support_nm": 0.7649156867199961,
+          "new_slow_shrink_nm": 5.570503225993395e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.662581290769208e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.809511681213571,
+          "R65_certified_support_nm": 0.762523218928642,
+          "certified_support_nm": 0.7624659613228261,
+          "new_slow_shrink_nm": 5.725760581598571e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.684887522408663e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 42,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8322618693178381,
+          "R65_certified_support_nm": 0.7877488817346777,
+          "certified_support_nm": 0.7876876536663764,
+          "new_slow_shrink_nm": 6.122806830133332e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.725052143431358e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8322618693178381,
+          "R65_certified_support_nm": 0.7852977510252792,
+          "certified_support_nm": 0.785237202642072,
+          "new_slow_shrink_nm": 6.054838320723732e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.747039677021349e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 43,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8597277577791939,
+          "R65_certified_support_nm": 0.8167457141513388,
+          "certified_support_nm": 0.8166732718175846,
+          "new_slow_shrink_nm": 7.244233375414133e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.791112021570402e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8597277577791939,
+          "R65_certified_support_nm": 0.8142926106264607,
+          "certified_support_nm": 0.8142208489284891,
+          "new_slow_shrink_nm": 7.176169797162846e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.813133399004903e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 44,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8818842239703759,
+          "R65_certified_support_nm": 0.8411657978105949,
+          "certified_support_nm": 0.8410855343547384,
+          "new_slow_shrink_nm": 8.026345585643302e-05,
+          "new_disjoint_rectangles": 19,
+          "joint_outward_roundoff_nm": 4.835856664672314e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8818842239703759,
+          "R65_certified_support_nm": 0.8387110555283824,
+          "certified_support_nm": 0.8386314757672022,
+          "new_slow_shrink_nm": 7.957976118022625e-05,
+          "new_disjoint_rectangles": 19,
+          "joint_outward_roundoff_nm": 4.857911885545554e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 45,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.89143039447878,
+          "R65_certified_support_nm": 0.8511839292268912,
+          "certified_support_nm": 0.8510774635615217,
+          "new_slow_shrink_nm": 0.00010646566536953728,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.843143586664331e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.89143039447878,
+          "R65_certified_support_nm": 0.8487269212608957,
+          "certified_support_nm": 0.8486211401283212,
+          "new_slow_shrink_nm": 0.0001057811325744229,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.865232679803438e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 46,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8955402800501601,
+          "R65_certified_support_nm": 0.8542899417404378,
+          "certified_support_nm": 0.8541923123896832,
+          "new_slow_shrink_nm": 9.762935075463552e-05,
+          "new_disjoint_rectangles": 32,
+          "joint_outward_roundoff_nm": 4.837429412705366e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8955402800501601,
+          "R65_certified_support_nm": 0.8518301829705247,
+          "certified_support_nm": 0.8517221713144055,
+          "new_slow_shrink_nm": 0.00010801165611917796,
+          "new_disjoint_rectangles": 32,
+          "joint_outward_roundoff_nm": 4.860037368082094e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 47,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8958689106335618,
+          "R65_certified_support_nm": 0.8545481449724703,
+          "certified_support_nm": 0.8544304523788989,
+          "new_slow_shrink_nm": 0.00011769259357141681,
+          "new_disjoint_rectangles": 31,
+          "joint_outward_roundoff_nm": 4.832475650877137e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8958689106335618,
+          "R65_certified_support_nm": 0.8520848686741271,
+          "certified_support_nm": 0.8519674989116683,
+          "new_slow_shrink_nm": 0.0001173697624587966,
+          "new_disjoint_rectangles": 31,
+          "joint_outward_roundoff_nm": 4.854586783116056e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 48,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.891765896764037,
+          "R65_certified_support_nm": 0.8504383819295295,
+          "certified_support_nm": 0.850318944464435,
+          "new_slow_shrink_nm": 0.00011943746509446296,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.829295014391715e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.891765896764037,
+          "R65_certified_support_nm": 0.8479714424870795,
+          "certified_support_nm": 0.8478523085977656,
+          "new_slow_shrink_nm": 0.00011913388931383828,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.85150241549698e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 49,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8851377135866488,
+          "R65_certified_support_nm": 0.8441386783443485,
+          "certified_support_nm": 0.8440325022173939,
+          "new_slow_shrink_nm": 0.00010617612695462686,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.82638867109881e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8851377135866488,
+          "R65_certified_support_nm": 0.8416685180502781,
+          "certified_support_nm": 0.8415630294248974,
+          "new_slow_shrink_nm": 0.00010548862538073411,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.84861310803115e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 50,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8691149005779322,
+          "R65_certified_support_nm": 0.8285998490505732,
+          "certified_support_nm": 0.8285456903301092,
+          "new_slow_shrink_nm": 5.4158720463992616e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.795979212063402e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8691149005779322,
+          "R65_certified_support_nm": 0.826126921642196,
+          "certified_support_nm": 0.8260734512352498,
+          "new_slow_shrink_nm": 5.347040694625438e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.818237493569581e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 51,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8437700297960083,
+          "R65_certified_support_nm": 0.8015831009177764,
+          "certified_support_nm": 0.8015318184305414,
+          "new_slow_shrink_nm": 5.128248723496043e-05,
+          "new_disjoint_rectangles": 23,
+          "joint_outward_roundoff_nm": 4.740586115774286e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8437700297960083,
+          "R65_certified_support_nm": 0.7991075671134964,
+          "certified_support_nm": 0.7990569739385346,
+          "new_slow_shrink_nm": 5.059317496181048e-05,
+          "new_disjoint_rectangles": 23,
+          "joint_outward_roundoff_nm": 4.762878240720648e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 52,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.81766780503706,
+          "R65_certified_support_nm": 0.7742044194114671,
+          "certified_support_nm": 0.7741622433022404,
+          "new_slow_shrink_nm": 4.217610922674364e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.678103800203905e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.81766780503706,
+          "R65_certified_support_nm": 0.7717262742829852,
+          "certified_support_nm": 0.7716847887478434,
+          "new_slow_shrink_nm": 4.148553514182751e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.700429768583612e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 53,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8121990017007474,
+          "R65_certified_support_nm": 0.7677254954722679,
+          "certified_support_nm": 0.7676715541749604,
+          "new_slow_shrink_nm": 5.3941297307513736e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.667950105044702e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8121990017007474,
+          "R65_certified_support_nm": 0.7652447824301241,
+          "certified_support_nm": 0.7651915326591914,
+          "new_slow_shrink_nm": 5.3249770932684015e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.690309917404415e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 54,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8204579794011594,
+          "R65_certified_support_nm": 0.7754791594096482,
+          "certified_support_nm": 0.7754259279815722,
+          "new_slow_shrink_nm": 5.3231428076006004e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.68596242982651e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8204579794011594,
+          "R65_certified_support_nm": 0.7733086693424798,
+          "certified_support_nm": 0.7732560416422766,
+          "new_slow_shrink_nm": 5.262770020320051e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.70550283211804e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 55,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8140235795167461,
+          "R65_certified_support_nm": 0.7697527667717713,
+          "certified_support_nm": 0.769702987083994,
+          "new_slow_shrink_nm": 4.9779687777307124e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.667527158971781e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8140235795167461,
+          "R65_certified_support_nm": 0.7675772625828094,
+          "certified_support_nm": 0.7675280876880346,
+          "new_slow_shrink_nm": 4.9174894774850486e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.687101404709527e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 56,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8397712251703517,
+          "R65_certified_support_nm": 0.7955841022842882,
+          "certified_support_nm": 0.7955465587407469,
+          "new_slow_shrink_nm": 3.754354354135181e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.737718392651733e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8397712251703517,
+          "R65_certified_support_nm": 0.7934039084072607,
+          "certified_support_nm": 0.7933768486184912,
+          "new_slow_shrink_nm": 2.7059788769490112e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.756801896046453e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 57,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8670258826570245,
+          "R65_certified_support_nm": 0.8244734123799817,
+          "certified_support_nm": 0.8243989526844864,
+          "new_slow_shrink_nm": 7.44596954953547e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.803142399299358e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8670258826570245,
+          "R65_certified_support_nm": 0.8222889430924716,
+          "certified_support_nm": 0.8222150902723204,
+          "new_slow_shrink_nm": 7.385282015115457e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.822784332011922e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 58,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8877596674234746,
+          "R65_certified_support_nm": 0.8472248730581085,
+          "certified_support_nm": 0.847129053706166,
+          "new_slow_shrink_nm": 9.581935194247215e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.845889481064364e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8877596674234746,
+          "R65_certified_support_nm": 0.845036279894702,
+          "certified_support_nm": 0.8449410685280698,
+          "new_slow_shrink_nm": 9.521136663215302e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.865565257215908e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 59,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8962167134798686,
+          "R65_certified_support_nm": 0.8557152556311711,
+          "certified_support_nm": 0.8556008345962174,
+          "new_slow_shrink_nm": 0.00011442103495373779,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.852764974327621e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8962167134798686,
+          "R65_certified_support_nm": 0.8535224995086701,
+          "certified_support_nm": 0.8534086875179705,
+          "new_slow_shrink_nm": 0.00011381199069959713,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.872474594030186e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 60,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.9008919779734738,
+          "R65_certified_support_nm": 0.8604494985979109,
+          "certified_support_nm": 0.8603633123158794,
+          "new_slow_shrink_nm": 8.618628203149736e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.848563998578908e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.9008919779734738,
+          "R65_certified_support_nm": 0.8582526612436091,
+          "certified_support_nm": 0.8581670850507028,
+          "new_slow_shrink_nm": 8.557619290627816e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.868307462081073e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 61,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.9008983110794568,
+          "R65_certified_support_nm": 0.8602056327818437,
+          "certified_support_nm": 0.8600378796858936,
+          "new_slow_shrink_nm": 0.00016775309595007393,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.844731237641001e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.9008983110794568,
+          "R65_certified_support_nm": 0.8580046993771586,
+          "certified_support_nm": 0.8578375554634285,
+          "new_slow_shrink_nm": 0.0001671439137300723,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.864508544379254e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 62,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8960981794842471,
+          "R65_certified_support_nm": 0.8542926590897972,
+          "certified_support_nm": 0.85415813057259,
+          "new_slow_shrink_nm": 0.00013452851720718861,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.836246620121004e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8960981794842471,
+          "R65_certified_support_nm": 0.8520873946716125,
+          "certified_support_nm": 0.8519534764651285,
+          "new_slow_shrink_nm": 0.0001339182064840072,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.856057789525851e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 63,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8887604505691855,
+          "R65_certified_support_nm": 0.8476065075932193,
+          "certified_support_nm": 0.8474810617393889,
+          "new_slow_shrink_nm": 0.0001254458538304526,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.830725238634275e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8887604505691855,
+          "R65_certified_support_nm": 0.8453963603603736,
+          "certified_support_nm": 0.8452552288934045,
+          "new_slow_shrink_nm": 0.00014113146696903556,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.851095717624139e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 64,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8719331243028492,
+          "R65_certified_support_nm": 0.8314218160591327,
+          "certified_support_nm": 0.8313328092317019,
+          "new_slow_shrink_nm": 8.900682743073762e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.799305864468816e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8719331243028492,
+          "R65_certified_support_nm": 0.8292063411669457,
+          "certified_support_nm": 0.8291179485580058,
+          "new_slow_shrink_nm": 8.83926089398912e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.819184701185355e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 65,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8454129314744101,
+          "R65_certified_support_nm": 0.8031882325624138,
+          "certified_support_nm": 0.8031161921293086,
+          "new_slow_shrink_nm": 7.204043310515829e-05,
+          "new_disjoint_rectangles": 23,
+          "joint_outward_roundoff_nm": 4.740369534009554e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8454129314744101,
+          "R65_certified_support_nm": 0.8009668993794448,
+          "certified_support_nm": 0.8008954739220682,
+          "new_slow_shrink_nm": 7.142545737659489e-05,
+          "new_disjoint_rectangles": 23,
+          "joint_outward_roundoff_nm": 4.760282214233938e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 66,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8182743650076449,
+          "R65_certified_support_nm": 0.774727712289651,
+          "certified_support_nm": 0.7746973654216234,
+          "new_slow_shrink_nm": 3.0346868027608664e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.674604348691629e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8182743650076449,
+          "R65_certified_support_nm": 0.7725007849730865,
+          "certified_support_nm": 0.7724710544811653,
+          "new_slow_shrink_nm": 2.973049192123156e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.69455087239613e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 67,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8084461799474623,
+          "R65_certified_support_nm": 0.7640193129221141,
+          "certified_support_nm": 0.7639568292480867,
+          "new_slow_shrink_nm": 6.248367402739152e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.6551574668855597e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8084461799474623,
+          "R65_certified_support_nm": 0.7617878133617484,
+          "certified_support_nm": 0.7617241256759435,
+          "new_slow_shrink_nm": 6.368768580489181e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.675425875380163e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 68,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8095546009893444,
+          "R65_certified_support_nm": 0.7651266774153932,
+          "certified_support_nm": 0.7650731162703358,
+          "new_slow_shrink_nm": 5.356114505739029e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.658048593640054e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8095546009893444,
+          "R65_certified_support_nm": 0.7628914649741568,
+          "certified_support_nm": 0.7628359012652626,
+          "new_slow_shrink_nm": 5.5563708894257324e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.678477233685394e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 69,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8321526857454129,
+          "R65_certified_support_nm": 0.7877568033671585,
+          "certified_support_nm": 0.7876949740393193,
+          "new_slow_shrink_nm": 6.182932783915795e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.72022947345645e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8321526857454129,
+          "R65_certified_support_nm": 0.7855187385608695,
+          "certified_support_nm": 0.7854575286507575,
+          "new_slow_shrink_nm": 6.12099101120478e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.740277527383281e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 70,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8596267761214079,
+          "R65_certified_support_nm": 0.8167791341174389,
+          "certified_support_nm": 0.8167044743395351,
+          "new_slow_shrink_nm": 7.465977790377387e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.786346317277933e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8596267761214079,
+          "R65_certified_support_nm": 0.8145393142572858,
+          "certified_support_nm": 0.8144652744174526,
+          "new_slow_shrink_nm": 7.403983983311768e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.806428214698804e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 71,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8818089526066155,
+          "R65_certified_support_nm": 0.8412238756068042,
+          "certified_support_nm": 0.8411418043549412,
+          "new_slow_shrink_nm": 8.20712518629918e-05,
+          "new_disjoint_rectangles": 18,
+          "joint_outward_roundoff_nm": 4.831147841796157e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8818089526066155,
+          "R65_certified_support_nm": 0.8389827190548997,
+          "certified_support_nm": 0.8389012731903769,
+          "new_slow_shrink_nm": 8.144586452285552e-05,
+          "new_disjoint_rectangles": 18,
+          "joint_outward_roundoff_nm": 4.851263582654417e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 72,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8913881385549399,
+          "R65_certified_support_nm": 0.8512735196453566,
+          "certified_support_nm": 0.8511506624910823,
+          "new_slow_shrink_nm": 0.00012285715427429178,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.839180022389301e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8913881385549399,
+          "R65_certified_support_nm": 0.8490303141442067,
+          "certified_support_nm": 0.8489080776769116,
+          "new_slow_shrink_nm": 0.0001222364672951448,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.859329629607151e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 73,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8955319544051112,
+          "R65_certified_support_nm": 0.854411607033263,
+          "certified_support_nm": 0.8542978054296247,
+          "new_slow_shrink_nm": 0.00011380160363827496,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.833554313387354e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8955319544051112,
+          "R65_certified_support_nm": 0.852165832503384,
+          "certified_support_nm": 0.8520438471188254,
+          "new_slow_shrink_nm": 0.0001219853845585428,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.854123794258785e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 74,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8958962258800207,
+          "R65_certified_support_nm": 0.8547109497742097,
+          "certified_support_nm": 0.8546003415491856,
+          "new_slow_shrink_nm": 0.00011060822502406698,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.827689763575732e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8958962258800207,
+          "R65_certified_support_nm": 0.8524617576436586,
+          "certified_support_nm": 0.852324035470174,
+          "new_slow_shrink_nm": 0.00013772217348462235,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.84905596279438e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 75,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8918491329968649,
+          "R65_certified_support_nm": 0.850619924494326,
+          "certified_support_nm": 0.8505222489421346,
+          "new_slow_shrink_nm": 9.767555219142299e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.825127333518177e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8918491329968649,
+          "R65_certified_support_nm": 0.8483671660444573,
+          "certified_support_nm": 0.8482695761656545,
+          "new_slow_shrink_nm": 9.758987880281733e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.845402174314868e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 76,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8852425948755568,
+          "R65_certified_support_nm": 0.8443625783176875,
+          "certified_support_nm": 0.8442584182534606,
+          "new_slow_shrink_nm": 0.00010416006422686586,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.821717827027685e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8852425948755568,
+          "R65_certified_support_nm": 0.8421067459969028,
+          "certified_support_nm": 0.8420032131945003,
+          "new_slow_shrink_nm": 0.00010353280240249507,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.842002783975009e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 77,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8692607550437907,
+          "R65_certified_support_nm": 0.8288662092376504,
+          "certified_support_nm": 0.8288104884907399,
+          "new_slow_shrink_nm": 5.572074691051476e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.791895135829369e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8692607550437907,
+          "R65_certified_support_nm": 0.8266078242314625,
+          "certified_support_nm": 0.8265527313260583,
+          "new_slow_shrink_nm": 5.5092905404174886e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.812213937324399e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 78,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8439624714761743,
+          "R65_certified_support_nm": 0.8018803826300348,
+          "certified_support_nm": 0.8018202654663722,
+          "new_slow_shrink_nm": 6.011716366260966e-05,
+          "new_disjoint_rectangles": 23,
+          "joint_outward_roundoff_nm": 4.7369399968963e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8439624714761743,
+          "R65_certified_support_nm": 0.7996196312980616,
+          "certified_support_nm": 0.7995601429398699,
+          "new_slow_shrink_nm": 5.948835819169496e-05,
+          "new_disjoint_rectangles": 23,
+          "joint_outward_roundoff_nm": 4.757292641825591e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 79,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8178754003255255,
+          "R65_certified_support_nm": 0.774522110299052,
+          "certified_support_nm": 0.7744766014625601,
+          "new_slow_shrink_nm": 4.550883649190318e-05,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.67388782245299e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8178754003255255,
+          "R65_certified_support_nm": 0.7722590040317638,
+          "certified_support_nm": 0.7722141253865169,
+          "new_slow_shrink_nm": 4.487864524693741e-05,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.69427431083755e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 80,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8120040659979568,
+          "R65_certified_support_nm": 0.7676325669369577,
+          "certified_support_nm": 0.7675731549727891,
+          "new_slow_shrink_nm": 5.9411964168587517e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.663365337227028e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8120040659979568,
+          "R65_certified_support_nm": 0.765367149945108,
+          "certified_support_nm": 0.7653083690721096,
+          "new_slow_shrink_nm": 5.878087299837631e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.683785669551253e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 81,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8192043499079815,
+          "R65_certified_support_nm": 0.7748943137497911,
+          "certified_support_nm": 0.7748171148369762,
+          "new_slow_shrink_nm": 7.719891281487978e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.672834573468549e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8192043499079815,
+          "R65_certified_support_nm": 0.7729376631319489,
+          "certified_support_nm": 0.7728610075359201,
+          "new_slow_shrink_nm": 7.665559602876293e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.690478571418361e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 82,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.812322204957278,
+          "R65_certified_support_nm": 0.768727433153119,
+          "certified_support_nm": 0.7686594158920879,
+          "new_slow_shrink_nm": 6.801726103111694e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.654237784154027e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.812322204957278,
+          "R65_certified_support_nm": 0.766766368881045,
+          "certified_support_nm": 0.7666988882621963,
+          "new_slow_shrink_nm": 6.748061884864764e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.671902085259164e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 83,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.837949764587277,
+          "R65_certified_support_nm": 0.7944776139388733,
+          "certified_support_nm": 0.794424064206965,
+          "new_slow_shrink_nm": 5.3549731908297815e-05,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.723471656113333e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.837949764587277,
+          "R65_certified_support_nm": 0.7925124753086935,
+          "certified_support_nm": 0.7924594680628242,
+          "new_slow_shrink_nm": 5.300724586931871e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.74115903113706e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 84,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.865155423126863,
+          "R65_certified_support_nm": 0.8233482818707879,
+          "certified_support_nm": 0.8232773448303268,
+          "new_slow_shrink_nm": 7.093704046112759e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.788430550645856e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.865155423126863,
+          "R65_certified_support_nm": 0.8213793766628676,
+          "certified_support_nm": 0.8213089874356198,
+          "new_slow_shrink_nm": 7.03892272478912e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.806141038059751e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 85,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.885886350408242,
+          "R65_certified_support_nm": 0.8461024386464275,
+          "certified_support_nm": 0.8460006524164433,
+          "new_slow_shrink_nm": 0.00010178622998424647,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.831791268693065e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.885886350408242,
+          "R65_certified_support_nm": 0.8441297782315131,
+          "certified_support_nm": 0.8440285433882325,
+          "new_slow_shrink_nm": 0.0001012348432806176,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.849525557169583e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 86,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8943809101112903,
+          "R65_certified_support_nm": 0.8546344028464639,
+          "certified_support_nm": 0.8545270963928604,
+          "new_slow_shrink_nm": 0.0001073064536034618,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.838414017862657e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8943809101112903,
+          "R65_certified_support_nm": 0.8526578988554971,
+          "certified_support_nm": 0.8525511452077787,
+          "new_slow_shrink_nm": 0.00010675364771839391,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.856172743709196e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 87,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8991218836864503,
+          "R65_certified_support_nm": 0.8594917025977298,
+          "certified_support_nm": 0.8593947947946021,
+          "new_slow_shrink_nm": 9.69078031276549e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.835197350432764e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8991218836864503,
+          "R65_certified_support_nm": 0.8575113778901926,
+          "certified_support_nm": 0.857415023342818,
+          "new_slow_shrink_nm": 9.635454737455529e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.852981535216922e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 88,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8992076982171466,
+          "R65_certified_support_nm": 0.8593266075348773,
+          "certified_support_nm": 0.8591613513509437,
+          "new_slow_shrink_nm": 0.0001652561839335931,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.830362393660964e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8992076982171466,
+          "R65_certified_support_nm": 0.8573424425798446,
+          "certified_support_nm": 0.8571777400956706,
+          "new_slow_shrink_nm": 0.00016470248417399524,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.848173125602793e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 89,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8945141821999525,
+          "R65_certified_support_nm": 0.8534821216772605,
+          "certified_support_nm": 0.8533320191515179,
+          "new_slow_shrink_nm": 0.0001501025257425459,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.822994898299848e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8945141821999525,
+          "R65_certified_support_nm": 0.8514938374812058,
+          "certified_support_nm": 0.8513442890916709,
+          "new_slow_shrink_nm": 0.00014954838953484817,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.840833289480712e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 90,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8872753034862325,
+          "R65_certified_support_nm": 0.846880051909591,
+          "certified_support_nm": 0.8467553913597027,
+          "new_slow_shrink_nm": 0.00012466054988835573,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.816913664833066e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8872753034862325,
+          "R65_certified_support_nm": 0.844887072105028,
+          "certified_support_nm": 0.8447440275275394,
+          "new_slow_shrink_nm": 0.00014304457748859356,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.835611242221957e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 91,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8705675221527494,
+          "R65_certified_support_nm": 0.8307869577958775,
+          "certified_support_nm": 0.8306998529270553,
+          "new_slow_shrink_nm": 8.710486882224089e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.786106733891555e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8705675221527494,
+          "R65_certified_support_nm": 0.828788787690603,
+          "certified_support_nm": 0.828702145816234,
+          "new_slow_shrink_nm": 8.664187436902004e-05,
+          "new_disjoint_rectangles": 19,
+          "joint_outward_roundoff_nm": 4.804007186879217e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 92,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8441868305955058,
+          "R65_certified_support_nm": 0.8026616480292335,
+          "certified_support_nm": 0.8025892723790364,
+          "new_slow_shrink_nm": 7.237565019702075e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.728318838097286e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8441868305955058,
+          "R65_certified_support_nm": 0.8006577019868351,
+          "certified_support_nm": 0.8005854315292653,
+          "new_slow_shrink_nm": 7.227045756974526e-05,
+          "new_disjoint_rectangles": 23,
+          "joint_outward_roundoff_nm": 4.746260473505828e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 93,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8171768271668437,
+          "R65_certified_support_nm": 0.7742779908894415,
+          "certified_support_nm": 0.774245728269558,
+          "new_slow_shrink_nm": 3.226261988353851e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.663067870617943e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8171768271668437,
+          "R65_certified_support_nm": 0.7722686844191564,
+          "certified_support_nm": 0.7722357606983214,
+          "new_slow_shrink_nm": 3.292372083496531e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.681058714295035e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 94,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8072595120341655,
+          "R65_certified_support_nm": 0.7634904196738064,
+          "certified_support_nm": 0.7634328351656285,
+          "new_slow_shrink_nm": 5.758450817783256e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.6428075215408513e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8072595120341655,
+          "R65_certified_support_nm": 0.7614766987229717,
+          "certified_support_nm": 0.761416387385105,
+          "new_slow_shrink_nm": 6.0311337866769676e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.66116613563126e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 95,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8083327005992635,
+          "R65_certified_support_nm": 0.7645622067235444,
+          "certified_support_nm": 0.7645118835023155,
+          "new_slow_shrink_nm": 5.032322122888733e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.646167764705738e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8083327005992635,
+          "R65_certified_support_nm": 0.7625447711552452,
+          "certified_support_nm": 0.7624908995495002,
+          "new_slow_shrink_nm": 5.3871605744992834e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.664706515760049e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 96,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8306843109534314,
+          "R65_certified_support_nm": 0.7869753140165995,
+          "certified_support_nm": 0.7869196926134447,
+          "new_slow_shrink_nm": 5.5621403154737514e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.706813494988814e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8306843109534314,
+          "R65_certified_support_nm": 0.784954859600364,
+          "certified_support_nm": 0.7848990535151149,
+          "new_slow_shrink_nm": 5.5806085249132664e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.724901072430069e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 97,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8580655905652003,
+          "R65_certified_support_nm": 0.8159495882173764,
+          "certified_support_nm": 0.815877541589644,
+          "new_slow_shrink_nm": 7.204662773241388e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.77269762678996e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8580655905652003,
+          "R65_certified_support_nm": 0.8139271532800311,
+          "certified_support_nm": 0.8138555771901036,
+          "new_slow_shrink_nm": 7.1576089927472e-05,
+          "new_disjoint_rectangles": 26,
+          "joint_outward_roundoff_nm": 4.790801527192837e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 98,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8801918690275568,
+          "R65_certified_support_nm": 0.8403545316858041,
+          "certified_support_nm": 0.8402736831494895,
+          "new_slow_shrink_nm": 8.084853631462607e-05,
+          "new_disjoint_rectangles": 19,
+          "joint_outward_roundoff_nm": 4.817243868020812e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8801918690275568,
+          "R65_certified_support_nm": 0.8383306319020581,
+          "certified_support_nm": 0.8382503455017034,
+          "new_slow_shrink_nm": 8.028640035473433e-05,
+          "new_disjoint_rectangles": 18,
+          "joint_outward_roundoff_nm": 4.835380073658071e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 99,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.889739358361266,
+          "R65_certified_support_nm": 0.8503851621402015,
+          "certified_support_nm": 0.8502462781525417,
+          "new_slow_shrink_nm": 0.00013888398765982135,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.825853308050418e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.889739358361266,
+          "R65_certified_support_nm": 0.8483590668588147,
+          "certified_support_nm": 0.8482207402581176,
+          "new_slow_shrink_nm": 0.0001383266006971251,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.844027941764634e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 100,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8938449977347578,
+          "R65_certified_support_nm": 0.8535044015238837,
+          "certified_support_nm": 0.8533762376214531,
+          "new_slow_shrink_nm": 0.00012816390243064468,
+          "new_disjoint_rectangles": 31,
+          "joint_outward_roundoff_nm": 4.820011660121177e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8938449977347578,
+          "R65_certified_support_nm": 0.8514755355913914,
+          "certified_support_nm": 0.851342161603333,
+          "new_slow_shrink_nm": 0.00013337398805846057,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.838478943002474e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 101,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8941945497660455,
+          "R65_certified_support_nm": 0.8538328219334914,
+          "certified_support_nm": 0.8537247017752345,
+          "new_slow_shrink_nm": 0.00010812015825689691,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.813578754549028e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8941945497660455,
+          "R65_certified_support_nm": 0.8518002814854204,
+          "certified_support_nm": 0.8516597223227804,
+          "new_slow_shrink_nm": 0.00014055916263999713,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.833015367283016e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 102,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8901520911363063,
+          "R65_certified_support_nm": 0.8497079584851214,
+          "certified_support_nm": 0.8496121796633818,
+          "new_slow_shrink_nm": 9.577882173961161e-05,
+          "new_disjoint_rectangles": 31,
+          "joint_outward_roundoff_nm": 4.810867194299566e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8901520911363063,
+          "R65_certified_support_nm": 0.8476715746814344,
+          "certified_support_nm": 0.847574760836998,
+          "new_slow_shrink_nm": 9.681384443638308e-05,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.829234023057378e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 103,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8835569753195078,
+          "R65_certified_support_nm": 0.8434262199120565,
+          "certified_support_nm": 0.8433105415789344,
+          "new_slow_shrink_nm": 0.00011567833312209341,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.808346033499687e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8835569753195078,
+          "R65_certified_support_nm": 0.8413864724542621,
+          "certified_support_nm": 0.8412713579200566,
+          "new_slow_shrink_nm": 0.00011511453420554041,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.826685674669227e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 104,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8676339950330194,
+          "R65_certified_support_nm": 0.8279714648919643,
+          "certified_support_nm": 0.8279126019739869,
+          "new_slow_shrink_nm": 5.886291797740917e-05,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.778144874182135e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8676339950330194,
+          "R65_certified_support_nm": 0.8259288555574291,
+          "certified_support_nm": 0.8258705572233835,
+          "new_slow_shrink_nm": 5.829833404558116e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.796528110206923e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 105,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.842430059469979,
+          "R65_certified_support_nm": 0.8010540149695897,
+          "certified_support_nm": 0.8009785499968125,
+          "new_slow_shrink_nm": 7.54649727772172e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.723926236068168e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.842430059469979,
+          "R65_certified_support_nm": 0.7990086433521826,
+          "certified_support_nm": 0.7989337398980323,
+          "new_slow_shrink_nm": 7.490345415028798e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.742353114300871e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 106,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8164490482476132,
+          "R65_certified_support_nm": 0.7737448962513627,
+          "certified_support_nm": 0.7736869766803877,
+          "new_slow_shrink_nm": 5.7919570975006884e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.660744964760216e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8164490482476132,
+          "R65_certified_support_nm": 0.7716966363274048,
+          "certified_support_nm": 0.7716392750131333,
+          "new_slow_shrink_nm": 5.736131427147573e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.679216097509059e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 107,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8102120265514487,
+          "R65_certified_support_nm": 0.7664915568605685,
+          "certified_support_nm": 0.766413039426129,
+          "new_slow_shrink_nm": 7.851743443942905e-05,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.649162830387044e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8102120265514487,
+          "R65_certified_support_nm": 0.7644404244803917,
+          "certified_support_nm": 0.7643624612228885,
+          "new_slow_shrink_nm": 7.796325750319966e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.667680873483349e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 108,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.6688648784509313,
+          "R65_certified_support_nm": 0.6368548444860308,
+          "certified_support_nm": 0.6367917520855849,
+          "new_slow_shrink_nm": 6.309240044588549e-05,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.129082468059239e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.6688648784509313,
+          "R65_certified_support_nm": 0.6345229052329343,
+          "certified_support_nm": 0.6344604568828949,
+          "new_slow_shrink_nm": 6.244835003943461e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.1500311229127273e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 109,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.6441552529162206,
+          "R65_certified_support_nm": 0.6140587232596938,
+          "certified_support_nm": 0.6140210761569659,
+          "new_slow_shrink_nm": 3.7647102727911275e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.0456284433067844e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.6441552529162206,
+          "R65_certified_support_nm": 0.6117576961172669,
+          "certified_support_nm": 0.6117203274615155,
+          "new_slow_shrink_nm": 3.736865575143522e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.066299246038792e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 110,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.6449369582499234,
+          "R65_certified_support_nm": 0.6152367416795474,
+          "certified_support_nm": 0.6151781274446864,
+          "new_slow_shrink_nm": 5.861423486108741e-05,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.049920734473659e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.6449369582499234,
+          "R65_certified_support_nm": 0.6129752517215381,
+          "certified_support_nm": 0.6129171736841647,
+          "new_slow_shrink_nm": 5.807803737345463e-05,
+          "new_disjoint_rectangles": 29,
+          "joint_outward_roundoff_nm": 4.070225946131526e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 111,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.6779146246140038,
+          "R65_certified_support_nm": 0.6455960681542718,
+          "certified_support_nm": 0.6455483420714354,
+          "new_slow_shrink_nm": 4.7726082836430095e-05,
+          "new_disjoint_rectangles": 31,
+          "joint_outward_roundoff_nm": 4.160692860006674e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.6779146246140038,
+          "R65_certified_support_nm": 0.6431878900389623,
+          "certified_support_nm": 0.643140828654712,
+          "new_slow_shrink_nm": 4.706138425025763e-05,
+          "new_disjoint_rectangles": 30,
+          "joint_outward_roundoff_nm": 4.182337315484856e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 112,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.7182925551307277,
+          "R65_certified_support_nm": 0.6837103404481434,
+          "certified_support_nm": 0.6836717398088011,
+          "new_slow_shrink_nm": 3.860063934224556e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.3030446478702755e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.7182925551307277,
+          "R65_certified_support_nm": 0.6815580910224164,
+          "certified_support_nm": 0.681517145477075,
+          "new_slow_shrink_nm": 4.0945545341397604e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.3224665988546117e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 113,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.6919041800175662,
+          "R65_certified_support_nm": 0.6610063714733544,
+          "certified_support_nm": 0.6609268580514109,
+          "new_slow_shrink_nm": 7.951342194345568e-05,
+          "new_disjoint_rectangles": 28,
+          "joint_outward_roundoff_nm": 4.2108292405028955e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.6919041800175662,
+          "R65_certified_support_nm": 0.6586046048650772,
+          "certified_support_nm": 0.6585257587072764,
+          "new_slow_shrink_nm": 7.884615780084925e-05,
+          "new_disjoint_rectangles": 27,
+          "joint_outward_roundoff_nm": 4.232416205185479e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 114,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.7856084205428848,
+          "R65_certified_support_nm": 0.7466146915629576,
+          "certified_support_nm": 0.7465797569941752,
+          "new_slow_shrink_nm": 3.4934568782341024e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.543809217229652e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.7856084205428848,
+          "R65_certified_support_nm": 0.7487309285140141,
+          "certified_support_nm": 0.7486956629702824,
+          "new_slow_shrink_nm": 3.526554373167734e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.5248384202129225e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 115,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.7833437239644532,
+          "R65_certified_support_nm": 0.7455445705729189,
+          "certified_support_nm": 0.7454891542032889,
+          "new_slow_shrink_nm": 5.541636963002361e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.526722473973148e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.7833437239644532,
+          "R65_certified_support_nm": 0.7476985816504637,
+          "certified_support_nm": 0.747642689955585,
+          "new_slow_shrink_nm": 5.589169487862922e-05,
+          "new_disjoint_rectangles": 22,
+          "joint_outward_roundoff_nm": 4.5074044799900416e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 116,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.7835926904641617,
+          "R65_certified_support_nm": 0.7454817116762107,
+          "certified_support_nm": 0.7454380697703216,
+          "new_slow_shrink_nm": 4.3641905889124644e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.531656394895849e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.7835926904641617,
+          "R65_certified_support_nm": 0.7477598930264997,
+          "certified_support_nm": 0.7477156549787185,
+          "new_slow_shrink_nm": 4.4238047781197665e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.511210864722981e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 117,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8011090537073005,
+          "R65_certified_support_nm": 0.76248768702522,
+          "certified_support_nm": 0.7623971236441721,
+          "new_slow_shrink_nm": 9.056338104784789e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.5779110954290466e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8011090537073005,
+          "R65_certified_support_nm": 0.7647206495334836,
+          "certified_support_nm": 0.7646294694379956,
+          "new_slow_shrink_nm": 9.118009548803041e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.557870587813529e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 118,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8101323453135512,
+          "R65_certified_support_nm": 0.7712865422359709,
+          "certified_support_nm": 0.7712046253216965,
+          "new_slow_shrink_nm": 8.191691427439363e-05,
+          "new_disjoint_rectangles": 24,
+          "joint_outward_roundoff_nm": 4.5999079965459226e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8101323453135512,
+          "R65_certified_support_nm": 0.7735452418391358,
+          "certified_support_nm": 0.7734626987856138,
+          "new_slow_shrink_nm": 8.254305352195512e-05,
+          "new_disjoint_rectangles": 25,
+          "joint_outward_roundoff_nm": 4.579626502074704e-10,
+          "joint_dual_used": true
+        }
+      ]
+    },
+    {
+      "direction_index": 119,
+      "support": [
+        {
+          "sense": 1,
+          "readout_box_support_nm": 0.8083476879959604,
+          "R65_certified_support_nm": 0.7694564128967707,
+          "certified_support_nm": 0.7693576179215361,
+          "new_slow_shrink_nm": 9.879497523457292e-05,
+          "new_disjoint_rectangles": 20,
+          "joint_outward_roundoff_nm": 4.5943368410477645e-10,
+          "joint_dual_used": true
+        },
+        {
+          "sense": -1,
+          "readout_box_support_nm": 0.8083476879959604,
+          "R65_certified_support_nm": 0.7716831908922976,
+          "certified_support_nm": 0.7715894934240646,
+          "new_slow_shrink_nm": 9.369746823306713e-05,
+          "new_disjoint_rectangles": 21,
+          "joint_outward_roundoff_nm": 4.5740965029719045e-10,
+          "joint_dual_used": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "round": "round-70",
+  "started_at_utc": "2026-12-07T02:17:22+00:00",
+  "program": "/workspace/afm-research/core/p95_slow_curvature_support/p95_slow_curvature_support.py",
+  "state": "completed",
+  "pid": 55193,
+  "identity": "31292980",
+  "result_sha256": "8ac9bacd4de8960a3c189df555ada2f2e92833f9ffa7621951b2f4d21a0df77f",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T02:17:50+00:00"
+}
