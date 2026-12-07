@@ -1,0 +1,4 @@
+{"layout": "original_axes", "calibration": "mean", "status": 0, "rational_group_lower_nm": -0.006006814458734085, "replayed_group_score_nm": 0.11868117280727676}
+{"layout": "original_axes", "calibration": "relative", "status": 0, "rational_group_lower_nm": -0.005838471854792631, "replayed_group_score_nm": 0.17529079973899991}
+{"layout": "rotated_axes", "calibration": "mean", "status": 0, "rational_group_lower_nm": -0.0061019467037032125, "replayed_group_score_nm": 0.16395765046145563}
+{"layout": "rotated_axes", "calibration": "relative", "status": 0, "rational_group_lower_nm": -0.005867055171710008, "replayed_group_score_nm": 0.1814082597967319}

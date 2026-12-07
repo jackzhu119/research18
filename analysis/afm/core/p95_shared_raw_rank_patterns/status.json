@@ -1,0 +1,11 @@
+{
+  "round": "round-79",
+  "started_at_utc": "2026-12-07T12:19:49+00:00",
+  "program": "/workspace/afm-research/core/p95_shared_raw_rank_patterns/p95_shared_raw_rank_patterns.py",
+  "state": "completed",
+  "pid": 65498,
+  "identity": "34907657",
+  "result_sha256": "5bf4fbed6df53e3108469a502a860a7d1e14a62326e40f9795a08140154ba861",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T12:20:49+00:00"
+}

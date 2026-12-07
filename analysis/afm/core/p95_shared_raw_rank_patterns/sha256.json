@@ -1,0 +1,17 @@
+{
+  "checkpoint.json": "19dbd64a9f228fb64e668e85e37fec5ebb63999e9bde474c1ecdc9c7148b7988",
+  "exposure.json": "d344db8f79dc6344dacb7568177e205b2736906901668af91beaebf080bc8a86",
+  "original_axes-mean-shared-raster.npz": "5787d9592fe926f93898128b327bc85139d280f64906572a9d0dc60f0e97bd24",
+  "original_axes-relative-shared-raster.npz": "8578333d825a300ccd4e575d33be1671be0a76f6d7ad7966a198dccd773e11b9",
+  "p95_shared_raw_rank_patterns.py": "bda1d3e47a2a47883de253191b4fa0e7effd46bc67670c397e41274b07c00ee3",
+  "protocol.md": "51276eaecddfed5ba5aa789e291796a12af06ecb265fc15ccb0eb750277323b6",
+  "results.json": "5bf4fbed6df53e3108469a502a860a7d1e14a62326e40f9795a08140154ba861",
+  "review.md": "6189a8261a5aa283157983a85383da16e6658a57e7c0150601651015c3d412c7",
+  "rotated_axes-mean-shared-raster.npz": "d69f94634bcfebe6cfe508751795b59d2660b716b04a94eab07ba3bef05361e4",
+  "rotated_axes-relative-shared-raster.npz": "67856708dec168d35ac2b43fb17363f9723f60b4219eb237332ecabc1f43b346",
+  "run.log": "8638eff568edb7718e77f62ac43280ae257b8059c4e1a163a299b6eb8e9b65e6",
+  "status.json": "f0243c342647356858995c243d65c3021761ebb18b721aed680d10a0798646c3",
+  "theory.md": "ab8b5fcf8ba8da176156ccbae8e9db6cc59ee98fe7a69072cda526e687208b9e",
+  "verification.json": "65753339bcf557c0a903ecd33239dbf93243138958d441131caa16325e7e7f9f",
+  "verify_shared_raw_rank_patterns.py": "a22f992b58451c2652d3854c47795dc83770ea07235e902421cffb70510ecfa4"
+}

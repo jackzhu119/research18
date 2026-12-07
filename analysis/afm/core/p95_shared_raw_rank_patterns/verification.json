@@ -1,0 +1,101 @@
+{
+  "results_sha256": "5bf4fbed6df53e3108469a502a860a7d1e14a62326e40f9795a08140154ba861",
+  "program_sha256": "bda1d3e47a2a47883de253191b4fa0e7effd46bc67670c397e41274b07c00ee3",
+  "verifier_sha256": "a22f992b58451c2652d3854c47795dc83770ea07235e902421cffb70510ecfa4",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "checkpoint_sha256": "19dbd64a9f228fb64e668e85e37fec5ebb63999e9bde474c1ecdc9c7148b7988",
+  "protocol_sha256": "51276eaecddfed5ba5aa789e291796a12af06ecb265fc15ccb0eb750277323b6",
+  "theory_sha256": "ab8b5fcf8ba8da176156ccbae8e9db6cc59ee98fe7a69072cda526e687208b9e",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "exact_linked_duals": 4,
+  "exact_replayed_candidates": 4,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "methods": {
+    "original_axes": {
+      "mean": {
+        "group_lower_nm": -0.006006814458734084,
+        "lower_gain_over_R78_witness_nm": 0.07685677413843489,
+        "certificate_sha256": "5787d9592fe926f93898128b327bc85139d280f64906572a9d0dc60f0e97bd24",
+        "replayed_group_upper_nm": 0.11868117280727676,
+        "replayed_full_fold_P95_nm": 0.11213328637361367,
+        "exact_segment_parameter": 0.8070758214393865,
+        "first_limit_row_index": 1394,
+        "first_limit_row_family": "old_reference",
+        "analytic_seed_slack_at_limit_nm": 1.0000000000000002e-10,
+        "archived_candidate_excess_at_limit_nm": 2.390409592701478e-11,
+        "unrepaired_raw_group_score_nm": -0.006005804160175269,
+        "unrepaired_raw_full_fold_P95_nm": -0.0060058041641385795,
+        "violated_native_rows": 891,
+        "violated_R78_depth_rows": 0
+      },
+      "relative": {
+        "group_lower_nm": -0.00583847185479263,
+        "lower_gain_over_R78_witness_nm": 0.07702511674237005,
+        "certificate_sha256": "8578333d825a300ccd4e575d33be1671be0a76f6d7ad7966a198dccd773e11b9",
+        "replayed_group_upper_nm": 0.17529079973899991,
+        "replayed_full_fold_P95_nm": 0.16651497634104606,
+        "exact_segment_parameter": 0.7196729963949896,
+        "first_limit_row_index": 1400,
+        "first_limit_row_family": "old_reference",
+        "analytic_seed_slack_at_limit_nm": 1.0000000000000002e-10,
+        "archived_candidate_excess_at_limit_nm": 3.8951996949897245e-11,
+        "unrepaired_raw_group_score_nm": -0.005837471202451448,
+        "unrepaired_raw_full_fold_P95_nm": -0.005837471214960869,
+        "violated_native_rows": 874,
+        "violated_R78_depth_rows": 0
+      }
+    },
+    "rotated_axes": {
+      "mean": {
+        "group_lower_nm": -0.006101946703703212,
+        "lower_gain_over_R78_witness_nm": 0.07676164189346672,
+        "certificate_sha256": "d69f94634bcfebe6cfe508751795b59d2660b716b04a94eab07ba3bef05361e4",
+        "replayed_group_upper_nm": 0.16395765046145563,
+        "replayed_full_fold_P95_nm": 0.1558214996372974,
+        "exact_segment_parameter": 0.7369124923424811,
+        "first_limit_row_index": 1400,
+        "first_limit_row_family": "old_reference",
+        "analytic_seed_slack_at_limit_nm": 1.0000000000000002e-10,
+        "archived_candidate_excess_at_limit_nm": 3.570132280173759e-11,
+        "unrepaired_raw_group_score_nm": -0.006100945932906959,
+        "unrepaired_raw_full_fold_P95_nm": -0.006100945932906959,
+        "violated_native_rows": 868,
+        "violated_R78_depth_rows": 0
+      },
+      "relative": {
+        "group_lower_nm": -0.005867055171710007,
+        "lower_gain_over_R78_witness_nm": 0.07699653342542773,
+        "certificate_sha256": "67856708dec168d35ac2b43fb17363f9723f60b4219eb237332ecabc1f43b346",
+        "replayed_group_upper_nm": 0.1814082597967319,
+        "replayed_full_fold_P95_nm": 0.17253563044991346,
+        "exact_segment_parameter": 0.7101737648214406,
+        "first_limit_row_index": 1400,
+        "first_limit_row_family": "old_reference",
+        "analytic_seed_slack_at_limit_nm": 1.0000000000000002e-10,
+        "archived_candidate_excess_at_limit_nm": 4.081060854894164e-11,
+        "unrepaired_raw_group_score_nm": -0.005866052821144855,
+        "unrepaired_raw_full_fold_P95_nm": -0.005866052821144855,
+        "violated_native_rows": 860,
+        "violated_R78_depth_rows": 0
+      }
+    }
+  }
+}
