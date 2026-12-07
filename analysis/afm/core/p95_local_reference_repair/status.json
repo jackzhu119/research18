@@ -1,0 +1,11 @@
+{
+  "round": "round-80",
+  "started_at_utc": "2026-12-07T13:16:52+00:00",
+  "program": "/workspace/afm-research/core/p95_local_reference_repair/p95_local_reference_repair.py",
+  "state": "completed",
+  "pid": 66232,
+  "identity": "35249965",
+  "result_sha256": "7b5d2e390cdf49e7daa5b39f1fdf3d9cd02174eb620874b4c0043d5c69c86c62",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T13:17:06+00:00"
+}

@@ -1,0 +1,4 @@
+{"layout": "original_axes", "calibration": "mean", "solver_status": 0, "exact_finite_witness": true, "actual_P95_nm": -0.0052132244520847965}
+{"layout": "original_axes", "calibration": "relative", "solver_status": 0, "exact_finite_witness": true, "actual_P95_nm": -0.004883580067189604}
+{"layout": "rotated_axes", "calibration": "mean", "solver_status": 0, "exact_finite_witness": true, "actual_P95_nm": -0.0049440954822524774}
+{"layout": "rotated_axes", "calibration": "relative", "solver_status": 0, "exact_finite_witness": true, "actual_P95_nm": -0.004768532795650645}

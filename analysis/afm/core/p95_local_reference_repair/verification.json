@@ -1,0 +1,84 @@
+{
+  "results_sha256": "7b5d2e390cdf49e7daa5b39f1fdf3d9cd02174eb620874b4c0043d5c69c86c62",
+  "verifier_sha256": "c71ccc12c62ece6fd9a911d95c930e32676a31c5f5db5795c6366343d33686d7",
+  "program_sha256": "709674356015c27715f660d21d603f02b55f068cddfb78540aecbd08b49e6cb3",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "protocol_sha256": "903574b33f68df3f6eea5bab30266c6e7afb09fd5fb652bc94403a82158135e8",
+  "theory_sha256": "78b758b74c66d9ef5fe40005fed0425b631ea4f2466d1a838df900501271c525",
+  "checkpoint_sha256": "920528b8c3725d29a4db1349fcdddf3dacd7beff0bf2cf8322cf2fde283bb49a",
+  "exact_finite_negative_witnesses": 4,
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "methods": {
+    "original_axes": {
+      "mean": {
+        "initial_provisional_group_nm": -0.006005804160175269,
+        "initial_provisional_P95_nm": -0.0060058041641385795,
+        "exact_finite_group_nm": -0.0051501210033017405,
+        "exact_finite_P95_nm": -0.0052132244520847965,
+        "local_radius_nm": 0.0014587632398925187,
+        "maximum_correction_nm": 0.0014587632398925187,
+        "minimum_original_row_slack_nm": 6.66941160195365e-05,
+        "minimum_depth_row_slack_nm": 0.034449847685748256,
+        "all_retained_native_pixels_exact": 26595,
+        "certificate_sha256": "43c93ba7221c131af95c6669f76737178befada3f2d3283f405ad712adbd32c5"
+      },
+      "relative": {
+        "initial_provisional_group_nm": -0.005837471202451448,
+        "initial_provisional_P95_nm": -0.005837471214960869,
+        "exact_finite_group_nm": -0.0048270011989121194,
+        "exact_finite_P95_nm": -0.004883580067189604,
+        "local_radius_nm": 0.0014178764703208107,
+        "maximum_correction_nm": 0.0014178764703208107,
+        "minimum_original_row_slack_nm": 6.420526629298603e-05,
+        "minimum_depth_row_slack_nm": 0.03476712675810245,
+        "all_retained_native_pixels_exact": 26595,
+        "certificate_sha256": "4a633726ddb631caadc94fc902e3f10b6a8b08f69c2df8fd768df54ddc8b718f"
+      }
+    },
+    "rotated_axes": {
+      "mean": {
+        "initial_provisional_group_nm": -0.006100945932906959,
+        "initial_provisional_P95_nm": -0.006100945932906959,
+        "exact_finite_group_nm": -0.00488567067820485,
+        "exact_finite_P95_nm": -0.0049440954822524774,
+        "local_radius_nm": 0.001481872438417425,
+        "maximum_correction_nm": 0.001481872438417425,
+        "minimum_original_row_slack_nm": 6.744241321668058e-05,
+        "minimum_depth_row_slack_nm": 0.034768411132870485,
+        "all_retained_native_pixels_exact": 26595,
+        "certificate_sha256": "7934bca004c8e61dd085ae50a8e22300d509e11e481c40498c81e9bc330154bd"
+      },
+      "relative": {
+        "initial_provisional_group_nm": -0.005866052821144855,
+        "initial_provisional_P95_nm": -0.005866052821144855,
+        "exact_finite_group_nm": -0.004709800020545893,
+        "exact_finite_P95_nm": -0.004768532795650645,
+        "local_radius_nm": 0.0014248187237767328,
+        "maximum_correction_nm": 0.0014248187237767328,
+        "minimum_original_row_slack_nm": 6.451961838193802e-05,
+        "minimum_depth_row_slack_nm": 0.03502985396609068,
+        "all_retained_native_pixels_exact": 26595,
+        "certificate_sha256": "baf873d8dcbcbacd8448e9a1ad6ee4438dc11adde7fcdba4d79876ae035d8f2c"
+      }
+    }
+  }
+}

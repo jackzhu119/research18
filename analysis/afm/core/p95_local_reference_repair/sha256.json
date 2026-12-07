@@ -1,0 +1,17 @@
+{
+  "checkpoint.json": "920528b8c3725d29a4db1349fcdddf3dacd7beff0bf2cf8322cf2fde283bb49a",
+  "exposure.json": "cbe219af3a3fc087ee32c6aaa884b705709b5e321943c3ed2ffe75cb60d0098e",
+  "original_axes-mean-local-repair.npz": "43c93ba7221c131af95c6669f76737178befada3f2d3283f405ad712adbd32c5",
+  "original_axes-relative-local-repair.npz": "4a633726ddb631caadc94fc902e3f10b6a8b08f69c2df8fd768df54ddc8b718f",
+  "p95_local_reference_repair.py": "709674356015c27715f660d21d603f02b55f068cddfb78540aecbd08b49e6cb3",
+  "protocol.md": "903574b33f68df3f6eea5bab30266c6e7afb09fd5fb652bc94403a82158135e8",
+  "results.json": "7b5d2e390cdf49e7daa5b39f1fdf3d9cd02174eb620874b4c0043d5c69c86c62",
+  "review.md": "f628908e0824e17a20590a8c4f0fd04b01b1e8149290b8a17c306cf5efa9b050",
+  "rotated_axes-mean-local-repair.npz": "7934bca004c8e61dd085ae50a8e22300d509e11e481c40498c81e9bc330154bd",
+  "rotated_axes-relative-local-repair.npz": "baf873d8dcbcbacd8448e9a1ad6ee4438dc11adde7fcdba4d79876ae035d8f2c",
+  "run.log": "e85cf4fd862ba1588f6422c31a0cfadc128956d3b7418d01af8c5c65799dce70",
+  "status.json": "4a93074526824b6d49b72a1989734c1a61f94704f2fb56e2ee199d2f9a7fcf73",
+  "theory.md": "78b758b74c66d9ef5fe40005fed0425b631ea4f2466d1a838df900501271c525",
+  "verification.json": "97be2b7cb812c8a92fe7fa5350d3a850240f7c6c3e3e2c72aa890c652a6e407b",
+  "verify_local_reference_repair.py": "c71ccc12c62ece6fd9a911d95c930e32676a31c5f5db5795c6366343d33686d7"
+}
