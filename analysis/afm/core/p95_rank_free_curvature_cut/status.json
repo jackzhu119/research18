@@ -1,0 +1,11 @@
+{
+  "round": "round-82",
+  "started_at_utc": "2026-12-07T15:22:31+00:00",
+  "program": "/workspace/afm-research/core/p95_rank_free_curvature_cut/p95_rank_free_curvature_cut.py",
+  "state": "completed",
+  "pid": 67489,
+  "identity": "36003811",
+  "result_sha256": "472a0d7404d6e7f47198d0f4a9b5eb4eaf9f7669d7253218c05cb5182062245b",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T15:24:02+00:00"
+}

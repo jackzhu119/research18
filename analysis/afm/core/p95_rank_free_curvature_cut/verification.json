@@ -1,0 +1,390 @@
+{
+  "results_sha256": "472a0d7404d6e7f47198d0f4a9b5eb4eaf9f7669d7253218c05cb5182062245b",
+  "program_sha256": "d7c5dcba0ecd0971cf3422b401b26e7e72e0e4d51a06344dde96d7ed09ce080c",
+  "verifier_sha256": "5cfd72372ce5882c48e9fdd732d75f03a1ed9485eb9b6af30e0f3e07992ea6a4",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "protocol_sha256": "3a3d372db4da0e5b8c38821738b1e94c8439244b6d31c1b139a4bb5f66a11008",
+  "theory_sha256": "e2ec8cecdf068af4396aeacbafd9a75644bbd9e7c8c89c74e100f66d53cb4e71",
+  "checkpoint_sha256": "6740c3161c5b1e8114a5425f3aade05f924dd2874109a23fa775ff3c394cec41",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "exact_rank_duals": 8,
+  "exact_negative_outer_witnesses": 8,
+  "original_rank_solver_time_limits": 2,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "methods": {
+    "original_axes": {
+      "mean": {
+        "box": {
+          "cut_support": 4,
+          "valid_affine_depth_lower_nm": -0.006006814458734069,
+          "prior_R78_vector_slack_nm": -0.07685677413843563,
+          "true_physical_bracket_nm": [
+            -0.08286458859717227,
+            0.2808160744574227
+          ],
+          "solver_status": 1,
+          "numeric_mip_lower_nm": -0.12800407446799245,
+          "exact_continuous_lower_nm": -0.13943595853107021,
+          "exact_negative_outer_witness": {
+            "P95_nm": -0.07879113162265283,
+            "original_rank_group_value_nm": 0.20392537465526714,
+            "excluded_largest_indices": [
+              [
+                90,
+                91,
+                10,
+                11,
+                92,
+                93
+              ],
+              [
+                91,
+                10,
+                11,
+                92,
+                93
+              ]
+            ],
+            "changed_low_side_indices": [
+              1,
+              2
+            ],
+            "cut_mass_above_current_ranks": [
+              0.18022990059085553,
+              0.5734202219783956
+            ]
+          },
+          "repair_fraction": 0.9999999999999681,
+          "certificate_sha256": "4066def026a38468a50b50d0b082a2cf2f432cf1dabb209c3b81ee7fba5776d7"
+        },
+        "fast_curvature": {
+          "cut_support": 4,
+          "valid_affine_depth_lower_nm": 0.015091506502643884,
+          "prior_R78_vector_slack_nm": -0.09795509509981358,
+          "true_physical_bracket_nm": [
+            -0.08286458859717227,
+            0.2808160744574227
+          ],
+          "solver_status": 0,
+          "numeric_mip_lower_nm": -0.07879113162266554,
+          "exact_continuous_lower_nm": -0.13943595853107021,
+          "exact_negative_outer_witness": {
+            "P95_nm": -0.07879113162265731,
+            "original_rank_group_value_nm": 0.15171284149565264,
+            "excluded_largest_indices": [
+              [
+                90,
+                10,
+                91,
+                11,
+                92,
+                93
+              ],
+              [
+                10,
+                91,
+                11,
+                92,
+                93
+              ]
+            ],
+            "changed_low_side_indices": [
+              1,
+              2
+            ],
+            "cut_mass_above_current_ranks": [
+              0.18022990059085553,
+              0.5734202219783956
+            ]
+          },
+          "repair_fraction": 0.9999999999999774,
+          "certificate_sha256": "db6c05be6f13b6375509b1be82abbffe87f4203f401d71180fda6399a8976488"
+        }
+      },
+      "relative": {
+        "box": {
+          "cut_support": 4,
+          "valid_affine_depth_lower_nm": -0.005838471854792625,
+          "prior_R78_vector_slack_nm": -0.08133502663216029,
+          "true_physical_bracket_nm": [
+            -0.08286458859717227,
+            0.4009506211029042
+          ],
+          "solver_status": 0,
+          "numeric_mip_lower_nm": -0.07879113162266581,
+          "exact_continuous_lower_nm": -0.13928660345676586,
+          "exact_negative_outer_witness": {
+            "P95_nm": -0.07879113162263636,
+            "original_rank_group_value_nm": 0.2047301538895449,
+            "excluded_largest_indices": [
+              [
+                90,
+                91,
+                10,
+                11,
+                92,
+                93
+              ],
+              [
+                91,
+                10,
+                11,
+                92,
+                93
+              ]
+            ],
+            "changed_low_side_indices": [
+              1,
+              2
+            ],
+            "cut_mass_above_current_ranks": [
+              0.10380061191834125,
+              0.65
+            ]
+          },
+          "repair_fraction": 0.9999999999999222,
+          "certificate_sha256": "8799c4347c66fdb3f979a1e3683f82964b70f7155dbcd52e043a8899f31cf4a6"
+        },
+        "fast_curvature": {
+          "cut_support": 4,
+          "valid_affine_depth_lower_nm": 0.015316324824035131,
+          "prior_R78_vector_slack_nm": -0.10248982331098803,
+          "true_physical_bracket_nm": [
+            -0.08286458859717227,
+            0.4009506211029042
+          ],
+          "solver_status": 0,
+          "numeric_mip_lower_nm": -0.07879113162266561,
+          "exact_continuous_lower_nm": -0.13928660345676586,
+          "exact_negative_outer_witness": {
+            "P95_nm": -0.07879113162266242,
+            "original_rank_group_value_nm": 0.20236146667647606,
+            "excluded_largest_indices": [
+              [
+                8,
+                11,
+                91,
+                10,
+                92,
+                93
+              ],
+              [
+                11,
+                91,
+                10,
+                92,
+                93
+              ]
+            ],
+            "changed_low_side_indices": [
+              2,
+              2
+            ],
+            "cut_mass_above_current_ranks": [
+              0.10380061191834125,
+              0.65
+            ]
+          },
+          "repair_fraction": 0.9999999999999957,
+          "certificate_sha256": "f9c0cf8e912c483260fe13b00e30cd0c149943d9ff271c870df8e4786ba2b740"
+        }
+      }
+    },
+    "rotated_axes": {
+      "mean": {
+        "box": {
+          "cut_support": 4,
+          "valid_affine_depth_lower_nm": -0.006101946703703217,
+          "prior_R78_vector_slack_nm": -0.0930400174244373,
+          "true_physical_bracket_nm": [
+            -0.08286458859717258,
+            0.3101199788477318
+          ],
+          "solver_status": 0,
+          "numeric_mip_lower_nm": -0.07890322976932142,
+          "exact_continuous_lower_nm": -0.13927724244885806,
+          "exact_negative_outer_witness": {
+            "P95_nm": -0.07890322976922226,
+            "original_rank_group_value_nm": 0.20088113711730088,
+            "excluded_largest_indices": [
+              [
+                65,
+                11,
+                91,
+                10,
+                92,
+                93
+              ],
+              [
+                11,
+                91,
+                10,
+                92,
+                93
+              ]
+            ],
+            "changed_low_side_indices": [
+              2,
+              2
+            ],
+            "cut_mass_above_current_ranks": [
+              0.18053554735589883,
+              0.5731011324932106
+            ]
+          },
+          "repair_fraction": 0.9999999999998519,
+          "certificate_sha256": "9d2e0d6dd68a4a012f7568f8acbc2ef379771a6511c6ddae7facd1b2ec60664b"
+        },
+        "fast_curvature": {
+          "cut_support": 4,
+          "valid_affine_depth_lower_nm": 0.014979185905481288,
+          "prior_R78_vector_slack_nm": -0.11412115003362179,
+          "true_physical_bracket_nm": [
+            -0.08286458859717258,
+            0.3101199788477318
+          ],
+          "solver_status": 0,
+          "numeric_mip_lower_nm": -0.07890322976931549,
+          "exact_continuous_lower_nm": -0.13927724244885806,
+          "exact_negative_outer_witness": {
+            "P95_nm": -0.07890322976926599,
+            "original_rank_group_value_nm": 0.20482515661971817,
+            "excluded_largest_indices": [
+              [
+                8,
+                91,
+                10,
+                11,
+                92,
+                93
+              ],
+              [
+                91,
+                10,
+                11,
+                92,
+                93
+              ]
+            ],
+            "changed_low_side_indices": [
+              2,
+              2
+            ],
+            "cut_mass_above_current_ranks": [
+              0.18053554735589883,
+              0.5731011324932106
+            ]
+          },
+          "repair_fraction": 0.9999999999999352,
+          "certificate_sha256": "da8a7c12deac108d6ac84d2a045d1458e836ea6194d7fb8ddd4ff2b182793870"
+        }
+      },
+      "relative": {
+        "box": {
+          "cut_support": 4,
+          "valid_affine_depth_lower_nm": -0.005867055171709999,
+          "prior_R78_vector_slack_nm": -0.07699653342545047,
+          "true_physical_bracket_nm": [
+            -0.08286458859717258,
+            0.3593433955900263
+          ],
+          "solver_status": 1,
+          "numeric_mip_lower_nm": -0.10108681077837775,
+          "exact_continuous_lower_nm": -0.13925467109697195,
+          "exact_negative_outer_witness": {
+            "P95_nm": -0.07890322976925772,
+            "original_rank_group_value_nm": 0.2575394005316643,
+            "excluded_largest_indices": [
+              [
+                12,
+                91,
+                10,
+                11,
+                92,
+                93
+              ],
+              [
+                91,
+                10,
+                11,
+                92,
+                93
+              ]
+            ],
+            "changed_low_side_indices": [
+              3,
+              2
+            ],
+            "cut_mass_above_current_ranks": [
+              0.35,
+              0.4039562798237516
+            ]
+          },
+          "repair_fraction": 0.9999999999999576,
+          "certificate_sha256": "16907e5c8cd1c8a085c8417d84c68b8ba7747cb12ea6af2f9bfd0ffe5778fa11"
+        },
+        "fast_curvature": {
+          "cut_support": 4,
+          "valid_affine_depth_lower_nm": 0.015322517261345875,
+          "prior_R78_vector_slack_nm": -0.09818610585850635,
+          "true_physical_bracket_nm": [
+            -0.08286458859717258,
+            0.3593433955900263
+          ],
+          "solver_status": 0,
+          "numeric_mip_lower_nm": -0.07890322976967135,
+          "exact_continuous_lower_nm": -0.13925467109697195,
+          "exact_negative_outer_witness": {
+            "P95_nm": -0.07890322957226165,
+            "original_rank_group_value_nm": 0.2575394005933091,
+            "excluded_largest_indices": [
+              [
+                8,
+                91,
+                11,
+                10,
+                92,
+                93
+              ],
+              [
+                91,
+                11,
+                10,
+                92,
+                93
+              ]
+            ],
+            "changed_low_side_indices": [
+              3,
+              2
+            ],
+            "cut_mass_above_current_ranks": [
+              0.35,
+              0.4039562798237516
+            ]
+          },
+          "repair_fraction": 0.9999999999080893,
+          "certificate_sha256": "1579878cb152915cf96827cbe68c16c968dbd0b3fbd8a92ef6c66bd9b84ed7a7"
+        }
+      }
+    }
+  }
+}
