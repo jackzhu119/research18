@@ -1,0 +1,2 @@
+Exact native replay: 301 R69 violations, 12 shared blockers, maximum midpoint step 0
+{"certification_status": "completed", "improved_feasible_upper_adopted": false, "full_model_second_fold_minimum_bracket_nm": [-0.08286458859717258, 0.11202462226624649]}

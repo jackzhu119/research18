@@ -1,0 +1,11 @@
+{
+  "round": "round-71",
+  "started_at_utc": "2026-12-07T03:26:06+00:00",
+  "program": "/workspace/afm-research/core/p95_exact_segment_repair/p95_exact_segment_repair.py",
+  "state": "completed",
+  "pid": 55661,
+  "identity": "31705291",
+  "result_sha256": "aba6ca4ba38277eba7e013972296da6e8e57a8ad9f2362750596d329d67a6bbc",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T03:26:08+00:00"
+}

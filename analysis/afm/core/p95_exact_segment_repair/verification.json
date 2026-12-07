@@ -1,0 +1,86 @@
+{
+  "exact_candidate_violations": 301,
+  "exact_maximum_excess_nm": 5.922423208468689e-12,
+  "max_native_error_nm": 0.2,
+  "native_readouts_replayed": 65536,
+  "blocked_by_anchor_counts": {
+    "R67": 138,
+    "analytic": 15,
+    "midpoint": 12
+  },
+  "common_blocking_original_indices": [
+    24656,
+    24912,
+    24913,
+    25697,
+    26752,
+    27709,
+    27965,
+    28221,
+    28477,
+    28733,
+    29004,
+    62335
+  ],
+  "wrong_side_at_saturated_analytic_indices": [
+    5656,
+    5657,
+    8731,
+    24656,
+    24912,
+    24913,
+    25697,
+    26752,
+    27709,
+    27965,
+    28221,
+    28477,
+    28733,
+    29004,
+    62335
+  ],
+  "maximum_coeff_at_analytic_blocked_support_nm": 0.7813198198342092,
+  "minimal_step_origin": [
+    "0",
+    "1"
+  ],
+  "result_sha256": "aba6ca4ba38277eba7e013972296da6e8e57a8ad9f2362750596d329d67a6bbc",
+  "verifier_sha256": "eaf50632c89a01601009f0c92a757c790001d0962b102cf753efe7117979b8a5",
+  "program_sha256": "efe10811037b5b54f4cd3986809b95e7d81c63f7ea1df98a9d88b47cab2dbfbd",
+  "protocol_sha256": "0874d213086398439f506a67ab71a7678c9228ed5bc9a38c3296086dd747dea9",
+  "theory_sha256": "7306acdbf613fd73558cffcceefc6b7792baa6713ba47ea933ba5aead840740b",
+  "original_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "checkpoint_sha256": "0263040b12e442f9f9ce767d86a39cac5aa0db05bfabc130cc5fcae59452f3ec",
+  "NPZ_sha256": "b5734f9d69d49597f94581f4cc33af63b9e7251958c520499e31411e2834f1e8",
+  "prior_registered_R39_acquisitions": 18,
+  "prior_exposed_R55_replays": 4,
+  "new_real_measurements": 0,
+  "checked_native_pixels": 65536,
+  "reference_points_replayed": 702,
+  "reference_max_error_nm": [
+    0.09999900000347968,
+    0.09999900000021666
+  ],
+  "whole_field_curvature_limits_verified_nm_inverse": [
+    0.0020230359794100447,
+    0.004857295895481123
+  ],
+  "R67_R69_midpoint_p95_nm": [
+    [
+      3.7958695582199407,
+      0.11202462226624166
+    ],
+    [
+      3.776681052133529,
+      0.07861523204813403
+    ],
+    [
+      3.769922683427963,
+      0.37751703860477437
+    ]
+  ],
+  "full_model_second_fold_minimum_bracket_nm": [
+    -0.08286458859717258,
+    0.11202462226624649
+  ]
+}

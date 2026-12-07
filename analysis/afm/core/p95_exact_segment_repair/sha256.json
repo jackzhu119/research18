@@ -1,0 +1,14 @@
+{
+  "checkpoint.json": "0263040b12e442f9f9ce767d86a39cac5aa0db05bfabc130cc5fcae59452f3ec",
+  "exact-segment-witness.npz": "b5734f9d69d49597f94581f4cc33af63b9e7251958c520499e31411e2834f1e8",
+  "exposure.json": "69e555ed80b3ab4cc3ec56d65f999ff8936f82dac5e2edfb679d25455c96241d",
+  "p95_exact_segment_repair.py": "efe10811037b5b54f4cd3986809b95e7d81c63f7ea1df98a9d88b47cab2dbfbd",
+  "protocol.md": "0874d213086398439f506a67ab71a7678c9228ed5bc9a38c3296086dd747dea9",
+  "results.json": "aba6ca4ba38277eba7e013972296da6e8e57a8ad9f2362750596d329d67a6bbc",
+  "review.md": "b727219b8b91f1810ecdc79b83f00c2297b8750fb9fcdc999dfe84b3399a06ee",
+  "run.log": "76afa314da3cfe83e044c37a00f00ba4b1c91d142b7d83f1fe3c0d7cd3d5a30e",
+  "status.json": "5fa9b01ebf2cef01f74a6c78da63156511312e742ddee08ed1d7bd2294a455f1",
+  "theory.md": "7306acdbf613fd73558cffcceefc6b7792baa6713ba47ea933ba5aead840740b",
+  "verification.json": "b5244a0b7c40503afd2d281ace6e84968edf80271838f2f7d2139536dd7c3205",
+  "verify_exact_segment.py": "eaf50632c89a01601009f0c92a757c790001d0962b102cf753efe7117979b8a5"
+}
