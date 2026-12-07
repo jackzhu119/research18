@@ -1,0 +1,2 @@
+{"design": "dual_support", "reference_readouts": 224, "solver_status": 0, "certified_distance_lower_nm": 0.10518748920594732, "open_sign_margin_excluded": true}
+{"design": "equal_count_coverage", "reference_readouts": 224, "solver_status": 1, "certified_distance_lower_nm": 0.0, "open_sign_margin_excluded": false}

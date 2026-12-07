@@ -1,0 +1,98 @@
+{
+  "result_sha256": "de8a1edfa3abb3db16707bbe1f763ee884405788b25eb7f571805851bd9d2298",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verifier_sha256": "3be4ceea5578559e1fc1c7103646a752c04d690a5e4b7afce93d2b7120932958",
+  "program_sha256": "844d7cb2707635e5567f4f02e2cd26c8c94418d1085cb15feb587d86f4d3f134",
+  "protocol_sha256": "72a79795262d2f5857fdca92139a5a2d21eecd59a9c2bae036d5045967268947",
+  "theory_sha256": "e0f2f10ab7779cfaacc2ebafdd7f4b6f1e195074a55ee5c9445d3c3f482affa5",
+  "checkpoint_sha256": "927ec37c6a4cec07d3efbe746e817f43c4f075869053787a2c8c1d3b9cfb595e",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "verified_layouts": 2,
+  "exact_transported_fast_row_replays": 512,
+  "exact_reoptimized_fast_row_replays": 256,
+  "certified_layouts": [
+    "dual_support"
+  ],
+  "reference_readouts": 224,
+  "target_P95_nm": -0.07879113162266242,
+  "physical_distance_upper_nm": 0.7787802058907211,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "methods": {
+    "dual_support": {
+      "reference_readouts": 224,
+      "nonzero_rows_omitted": 0,
+      "solver_status": 0,
+      "certified_distance_lower_nm": 0.10518748920594732,
+      "reoptimized_rounded_lower_nm": 0.10518748920594732,
+      "transported_support": {
+        "box_directional_nm": -0.04792715569213366,
+        "four_point_directional_nm": -0.047386786214834976,
+        "fast_directional_nm": -0.0459546743167662,
+        "moment_adjusted_distance_lower_nm": 0.105187489129818
+      },
+      "excludes": true,
+      "old_box_distance_lower_nm": 0.10321500798750335,
+      "disjoint_four_point_distance_lower_nm": 0.10375537746480068,
+      "full_fast_distance_lower_nm": 0.10518748936419443,
+      "physical_distance_upper_nm": 0.7787802057324729,
+      "covers_sign_margin": true,
+      "lp_shape": [
+        6192,
+        26147
+      ],
+      "lp_wall_seconds": 14.0906720640005,
+      "raw_candidate": {
+        "distance_nm": 0.10323481274248245,
+        "P95_nm": -0.012040853388138149,
+        "retraction_fraction": 0.9999704736373224,
+        "raw_fast_stencils": 25655,
+        "fast_three_point_excesses": 2701,
+        "largest_fast_three_point_excess_nm": 0.7712414448119597
+      },
+      "exact_certificate_sha256": "10a0be869762e86adfbf9d84474aece36a8e85a6cb8ec2bb6ef89dec6899af6d",
+      "original_row_status_counts": {
+        "-1": 139,
+        "0": 117
+      }
+    },
+    "equal_count_coverage": {
+      "reference_readouts": 224,
+      "nonzero_rows_omitted": 119,
+      "solver_status": 1,
+      "certified_distance_lower_nm": 0.0,
+      "reoptimized_rounded_lower_nm": 0.0,
+      "transported_support": {
+        "box_directional_nm": -7840.545891288687,
+        "four_point_directional_nm": -7840.545409994184,
+        "fast_directional_nm": -7840.544570422564,
+        "moment_adjusted_distance_lower_nm": 0.0
+      },
+      "excludes": false,
+      "lp_shape": [
+        6192,
+        26147
+      ],
+      "lp_wall_seconds": 16.26261309900019,
+      "raw_candidate": null,
+      "exact_certificate_sha256": "c81ec52b83bd95818a0dff51fc5a99525b0304695c149422ea4219e1d0fe5385"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "round": "round-88",
+  "started_at_utc": "2026-12-07T22:14:40+00:00",
+  "program": "/workspace/afm-research/core/p95_sparse_reference_support/p95_sparse_reference_support.py",
+  "state": "completed",
+  "pid": 1145,
+  "identity": "677983",
+  "result_sha256": "de8a1edfa3abb3db16707bbe1f763ee884405788b25eb7f571805851bd9d2298",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T22:15:25+00:00"
+}
