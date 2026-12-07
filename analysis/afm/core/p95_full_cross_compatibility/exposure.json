@@ -1,0 +1,14 @@
+{
+  "new_real_measurements": 0,
+  "raw_rasters_scored": 0,
+  "new_independent_calibrations": 0,
+  "prior_R39_denominator": 18,
+  "prior_R55_replayed_acquisitions": 4,
+  "prior_R55_replayed_acquisition_ids": ["map_0261", "map_0285", "map_0363", "map_0387"],
+  "prior_R61_simulated_observations_reused": 1,
+  "original_native_readouts": 65536,
+  "original_reference_readouts": 702,
+  "fixed_apertures": 216,
+  "already_exposed_simulated_new_points_per_layout": 5,
+  "scope": "R73 fixed coordinates and simulated reference values, using the complete five-point readout and the closed R67/R72 witness family. No new acquisition."
+}

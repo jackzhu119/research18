@@ -1,0 +1,5 @@
+{"layout": "original_axes", "error_case": "nominal", "full_five_replayed_p95_nm": 0.4578467705138861, "full_minus_trace_minimum_nm": 0.0}
+{"layout": "original_axes", "error_case": "any_allowed_new_error", "full_five_replayed_p95_nm": 0.28081607445742013, "full_minus_trace_minimum_nm": 0.0}
+{"layout": "rotated_axes", "error_case": "nominal", "full_five_replayed_p95_nm": 0.4725473254923237, "full_minus_trace_minimum_nm": 0.0}
+{"layout": "rotated_axes", "error_case": "any_allowed_new_error", "full_five_replayed_p95_nm": 0.31011997884772946, "full_minus_trace_minimum_nm": 0.0}
+{"certification_status": "completed"}

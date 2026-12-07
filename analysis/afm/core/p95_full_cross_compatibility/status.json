@@ -1,0 +1,11 @@
+{
+  "round": "round-74",
+  "started_at_utc": "2026-12-07T06:25:07+00:00",
+  "program": "/workspace/afm-research/core/p95_full_cross_compatibility/p95_full_cross_compatibility.py",
+  "state": "completed",
+  "pid": 57156,
+  "identity": "32779438",
+  "result_sha256": "3b748c2fe63f7fb65d8a28d0b3ea6d8a581665b13d2f588695448308201acc18",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T06:25:17+00:00"
+}
