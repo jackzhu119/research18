@@ -1,0 +1,8 @@
+{"tracks": [], "reference_readouts": 6, "status": 0, "distance_lower_nm": 0.0, "qualifies": false}
+{"tracks": [0], "reference_readouts": 238, "status": 0, "distance_lower_nm": 0.0, "qualifies": false}
+{"tracks": [1], "reference_readouts": 238, "status": 4, "distance_lower_nm": 0.0, "qualifies": false}
+{"tracks": [2], "reference_readouts": 238, "status": 1, "distance_lower_nm": 0.0, "qualifies": false}
+{"tracks": [0, 1], "reference_readouts": 470, "status": 4, "distance_lower_nm": 0.0, "qualifies": false}
+{"tracks": [0, 2], "reference_readouts": 470, "status": 0, "distance_lower_nm": 0.0, "qualifies": false}
+{"tracks": [1, 2], "reference_readouts": 470, "status": 0, "distance_lower_nm": 0.0, "qualifies": false}
+{"tracks": [0, 1, 2], "reference_readouts": 702, "status": 0, "distance_lower_nm": 0.22955739348522897, "qualifies": true}

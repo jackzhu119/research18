@@ -1,0 +1,11 @@
+{
+  "round": "round-86",
+  "started_at_utc": "2026-12-07T19:19:57+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_track_ablation/p95_reference_track_ablation.py",
+  "state": "completed",
+  "pid": 68659,
+  "identity": "37428441",
+  "result_sha256": "462f485ad509a9100c30bf1492016802609a026aeb8bf5b2751c14cece0e1894",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T19:20:45+00:00"
+}
