@@ -1,0 +1,13 @@
+{
+  "best-global-spline.npz": "4aa4acae3eb169003b0ac76a971bae20628567c22068680b6aad9478e634be10",
+  "checkpoint.json": "658c943e77853a56b6bc1018fcf20ac250343ac73555e3f1799b702aa9174e95",
+  "exposure.json": "0adcf1667e44a61f84682b21bed01fcd871a7067130a52a9d32bfaa101e7bc28",
+  "p95_local_raster_exchange.py": "28ee19ddc543361fc510cb5f39cdc8499c9bbb96f166f5b04a7267542c2a2f75",
+  "protocol.md": "9d43932f981b367d88c419cad6629691f9d2aeedbfb88054a8b363b38b31b139",
+  "results.json": "9f2f6fc7a7faeee539c1faa560ab391ff57d4e2d5df744e5a32910330360c509",
+  "review.md": "5dc980130190dc465d3a78cae49019cfb41979a14830e14fd186e184e1c77098",
+  "run.log": "479318ff175da84837d67fdba79cffc4c0aa33c9b9eff6a27ee1fb4681d91fd0",
+  "theory.md": "89ef666b79cbca9ae0b1604dea12a1941f72f32fe596d42c95de4ddbede5d297",
+  "verification.json": "ac0bfde7a892a05ac03e1f38636e181a9b641130819a9b70fc78c8f2c939f959",
+  "verify_local_raster.py": "24aae51e95f2588b947db5c02ce623f6298870ac51d427d80cefbbd3ae27a5b8"
+}
