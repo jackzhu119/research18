@@ -1,0 +1,11 @@
+{
+  "round": "round-85",
+  "started_at_utc": "2026-12-07T18:24:42+00:00",
+  "program": "/workspace/afm-research/core/p95_old_reference_joint_projection/p95_old_reference_joint_projection.py",
+  "state": "completed",
+  "pid": 68368,
+  "identity": "37096951",
+  "result_sha256": "4da8923c2ab22fa45e8657981dfd5bee1b4d3b4956f2ab6428c077e4585b6eaa",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T18:25:24+00:00"
+}

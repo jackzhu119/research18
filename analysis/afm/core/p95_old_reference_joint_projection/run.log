@@ -1,0 +1,2 @@
+{"method": "direct", "shape": [7148, 27375], "status": 0, "certified_distance_nm": 0.2295573875333525, "excludes_sign_margin": true}
+{"method": "grouped", "shape": [7148, 26147], "status": 0, "certified_distance_nm": 0.2295573932054584, "excludes_sign_margin": true}
