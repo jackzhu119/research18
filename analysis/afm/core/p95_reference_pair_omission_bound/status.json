@@ -1,0 +1,11 @@
+{
+  "round": "round-100",
+  "started_at_utc": "2026-12-08T10:18:47+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_pair_omission_bound/p95_reference_pair_omission_bound.py",
+  "state": "completed",
+  "pid": 7864,
+  "identity": "5022665",
+  "result_sha256": "da0d5d378a8547826353e7e578d032204e16ec5c13884bef66bcafad03f4d0db",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T10:18:58+00:00"
+}

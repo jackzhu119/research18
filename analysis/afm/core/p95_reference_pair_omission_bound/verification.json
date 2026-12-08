@@ -1,0 +1,49 @@
+{
+  "result_sha256": "da0d5d378a8547826353e7e578d032204e16ec5c13884bef66bcafad03f4d0db",
+  "program_sha256": "9ee4c670ba659cea511777693c3c6aff1361aa8afea9e3c24d74be7514c3e6d9",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "protocol_sha256": "99e9f713e214403b7d6606db024b9f4e7254034ba13871330f2907b250225025",
+  "theory_sha256": "49a29d1c7e082f9e0229775b081be28dd0940fd3fb4b6ed5ba425b6af8294114",
+  "checkpoint_sha256": "d0a7270588fa8fcd810d2ed57d4e9370f6ca91044df3a8d0f3b0b6d892582348",
+  "verification_implementation_sha256": "654c82163dbc225104101e7bd904336c9ff63dfbf446945e55f681ffe8b240e9",
+  "verification_status": "completed",
+  "pair_scores_replayed": 5108,
+  "strict_pair_gains": 2427,
+  "packing_groups_replayed": 106,
+  "paired_groups_replayed": 18,
+  "packed_signed_rows_replayed": 32896,
+  "toy_subsets_checked": 4,
+  "certificate_caps": {
+    "R89_transported": {
+      "old_upper_nm": 82.21537330655973,
+      "new_upper_nm": 75.89612286736931
+    },
+    "R90_reoptimized": {
+      "old_upper_nm": 67.13684962855046,
+      "new_upper_nm": 52.443644956711076
+    }
+  },
+  "global_interval_nm": [
+    33.00212410235124,
+    75.89612286736931
+  ],
+  "upper_bound_reduction_nm": 6.319250439190408,
+  "source_R99_result_sha256": "8b730fdf50f40d2507b7952dde409a9da3cb1ec55871b65fbfb5e463e4b95dcd",
+  "target_P95_nm": -0.07879113162266242,
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}
