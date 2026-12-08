@@ -1,0 +1,8 @@
+{
+  "round": "round-105",
+  "program": "/workspace/afm-research/core/p95_reference_pooled_budget/p95_reference_pooled_budget.py",
+  "args": [
+    "/workspace/afm-research/runs/round-104"
+  ],
+  "launch_mark_utc": "2026-12-08T15:24:49+00:00"
+}

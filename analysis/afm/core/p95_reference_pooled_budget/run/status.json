@@ -1,0 +1,11 @@
+{
+  "round": "round-105",
+  "started_at_utc": "2026-12-08T15:24:49+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_pooled_budget/p95_reference_pooled_budget.py",
+  "state": "completed",
+  "pid": 10179,
+  "identity": "6858808",
+  "result_sha256": "5c79db5b8e17fcbf2e85874d79111c204b7260bceb99b157db5bedc4299f2046",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T15:24:56+00:00"
+}
