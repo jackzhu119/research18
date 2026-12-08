@@ -1,0 +1,18 @@
+{
+  "new_real_measurements": 0,
+  "new_independent_calibrations": 0,
+  "new_simulated_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "original_registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": ["map_0261", "map_0285", "map_0363", "map_0387"],
+  "raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_native_readouts": 65536,
+  "original_reference_readouts": 702,
+  "reference_readouts_per_layout": 112,
+  "fixed_ring_apertures": 216,
+  "second_fold_ranked_apertures": 108,
+  "fixed_certificates_per_layout": 2,
+  "audited_reference_witness_positions": 448,
+  "scope": "R94 varies the mathematical class of reference errors under R61 synthetic readings, R90 fixed reference indices, the R82 original-axis target and archived R90/R92 certificates. The extremizing reference errors are constructed witnesses for the conditional error model."
+}

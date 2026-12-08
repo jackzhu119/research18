@@ -1,0 +1,11 @@
+{
+  "round": "round-94",
+  "started_at_utc": "2026-12-08T04:23:41+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_curvature_robustness/p95_reference_curvature_robustness.py",
+  "state": "completed",
+  "pid": 5691,
+  "identity": "2892051",
+  "result_sha256": "c5ab3dd87e9b823863bfb0bc60f03b1cf4d6e40cb7d990880ef350dc0a1daf95",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T04:23:46+00:00"
+}

@@ -1,0 +1,2 @@
+{"design": "restricted_dual_support", "radii_nm": {"pointwise_envelope": 1.8808570609265993, "curvature_bounded": 113.21956687667456, "shared_track_bow": 225.9500778884929}}
+{"design": "nested_equal_coverage", "radii_nm": {"pointwise_envelope": 3.4499228319526023, "curvature_bounded": 226.5856267216043, "shared_track_bow": 539.3069943872476}}
