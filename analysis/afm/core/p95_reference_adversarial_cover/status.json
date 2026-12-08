@@ -1,0 +1,11 @@
+{
+  "round": "round-102",
+  "started_at_utc": "2026-12-08T12:25:07+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_adversarial_cover/p95_reference_adversarial_cover.py",
+  "state": "completed",
+  "pid": 8399,
+  "identity": "5780606",
+  "result_sha256": "376530cd0e740cb15c2fe0cec45ca2978f3c9f197db5caf0a323c6353742c61f",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T12:25:12+00:00"
+}
