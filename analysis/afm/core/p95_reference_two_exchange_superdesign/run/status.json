@@ -1,0 +1,11 @@
+{
+  "round": "round-111",
+  "started_at_utc": "2026-12-08T21:17:59+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_two_exchange_superdesign/p95_reference_two_exchange_superdesign.py",
+  "state": "completed",
+  "pid": 12660,
+  "identity": "8977819",
+  "result_sha256": "32116cd58b42f6c2e06ecb2fab2a9282718df09ea54427bc45bf0c2a32f68bc5",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T21:18:04+00:00"
+}

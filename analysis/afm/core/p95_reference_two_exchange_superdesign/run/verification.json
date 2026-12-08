@@ -1,0 +1,116 @@
+{
+  "result_sha256": "32116cd58b42f6c2e06ecb2fab2a9282718df09ea54427bc45bf0c2a32f68bc5",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_status": "completed",
+  "program_sha256": "3ec52f86386c485d7dc79c2e0af539764ce2fcece893a744aeb0b8c575c213b0",
+  "protocol_sha256": "f556ec69197bdf780cf463b24f277ea3e67310e7097454565f860f7e3f974af4",
+  "theory_sha256": "d110949c6edcb5c3554f944713d3410a40a7b805b11f98a9fc9c4937558af768",
+  "checkpoint_sha256": "fc2e886745ee7bfd9732e3e4c81ea48ed0d47354941caedd6d8ce5259aa0111b",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 4.037625354001648,
+  "verification_implementation_sha256": "bdd05660dcafd26fefa17c73b3cca088bcbc05101232d0b58e95c693c05036a8",
+  "proof_files_sha256": {
+    "R89_transported-archive-only.json": "7463996b0a3c20b9b999fd8c0d90f0ad232776d433c69dac46a5275ae84d2f6f",
+    "R90_reoptimized-archive-only.json": "f4b20842b00366328e57dd6150aefc13a175d631fac224b48df12b39a490ec74",
+    "query-plan.json": "6927f29d1b413efdc8f90cc9de6886230b68eeb48ba7c017f70108c3efb82bce",
+    "R89_transported-support-01.json": "b7410f6ff656516d169af044200f5caa89862e397d04473625a926b5acb64f9b",
+    "R90_reoptimized-support-01.json": "98ff76488d56300a8d729fdb2b3379af7cf7bd20da123f196a3a58b8201c401d",
+    "R89_transported-support-02.json": "fe1ef1baee14065fa7685a8412a1af3408a8e88a89da07e3b1b7eeb77092a7c6",
+    "R90_reoptimized-support-02.json": "0915b333680c41a9f097e7eb9ed96187ed94b9a3f12f4d86bf276fec9ffaf216",
+    "R89_transported-support-03.json": "3fb53bb26ca7fca56c98a1e819e154b160f7f6d155857fbfd2518e6626a6b7e4",
+    "R90_reoptimized-support-03.json": "c9e955ab3e555f75dedf1fe7be44c63a1a1eaaf23a95afcba187b57b41240311",
+    "R89_transported-support-04.json": "6b38675d4da33cdbd7bc16cd081e803ea9e4b75f4cee86aeb4ab6e63648c295b",
+    "R90_reoptimized-support-04.json": "e64dc0ee79cdaefcbb1c5149594d5eb8f07213e44adf265f10ac9241c71bc08a",
+    "R89_transported-support-05.json": "9db16efeba49413a0765b9e224e15cc1430c69ef5575b468acbef22b240a5fae",
+    "R90_reoptimized-support-05.json": "a2e0eb2a067eedeac90cd65abbfeb54404e067e2f27903d28ab1797902763fe6",
+    "R89_transported-support-06.json": "3c03416d072988824186015bbeb2807053bf9fa79aab602ef147432d185404a5",
+    "R90_reoptimized-support-06.json": "0ed1bacc254ddb5395d962ef249218fc7650dc8ec1ceaaab78b9436abf72e751",
+    "R89_transported-support-07.json": "c3be775a4449afffbcfe904fec83225f8cd495f489b017f5bfb836583c20c6df",
+    "R90_reoptimized-support-07.json": "61c88fe253f490bcc13d69f133726df02c2ad2594312e5e902f81c83ab82db83",
+    "R89_transported-support-08.json": "a618482a436c219638249b9b5b6c4f1d54b4e5cc421c1230202fbfdbfc0e9384",
+    "R90_reoptimized-support-08.json": "a930707dcb58df2c496c4936bf43c8e9056d62172b05e8dcd8b4d106f4e2945e",
+    "R89_transported-support-09.json": "feed522f9b80c934f5efab82ec7dc86bd37bcb29628d58e62c447b5f07cf3fa5",
+    "R90_reoptimized-support-09.json": "c6c658dd2f7b2e165b6c3238798926e99981b4116e7c5e922bab39baf016bb65",
+    "R89_transported-support-10.json": "3c83c661f958554feab4d2c093d571cf1d0d0100e046da8f822e70e5a5012600",
+    "R90_reoptimized-support-10.json": "5702fc22059779b3906642643fa4c6b4dcefc939dc00393b27f40b4e5ff2e359",
+    "R89_transported-support-11.json": "1a707a5a5036667bbba219d7a51aecd59a3d98d13e60439c9931056386315488",
+    "R90_reoptimized-support-11.json": "f1742c8bcf5903edfb324584bf3e88ad40614b15f00c67a93db801ed326951f2",
+    "R89_transported-support-12.json": "afd0fe4e54ad167e3a1062f7ee2683f58c48358b345c32bbc97984f6db59d5ae",
+    "R90_reoptimized-support-12.json": "9986ce5e431a76a27acc6f5f2c31ad7320409bc53fa36fc0b1650fc4add4d3dd",
+    "R89_transported-nested_support_propagation.json": "46363f9962e3d1d7c7c8f7db21f87665fba0123512289396cd511faa64009fc7",
+    "R89_transported-feasible_witness_propagation.json": "c076b15ca181dc24090a46676063317197a561e78f353add9bf205e51e5a496e",
+    "R90_reoptimized-nested_support_propagation.json": "440a9f21c3065bc158386df639db334d1038b689568db5b244579092938ae15c",
+    "R90_reoptimized-feasible_witness_propagation.json": "6f4d65323e0896e22dde09e77464f1ad35602be3b0ffaae0735a416bdf4d23f9",
+    "verified-pending-additions.json": "47e94fd23ffbe1a7e8fa1ead6f13b906210d2cf17d5a1fc40e18a717291ece35"
+  },
+  "proof_artifacts": 32,
+  "archive_LPs_replayed": 70,
+  "archive_original_rows": 10666,
+  "archive_original_positions": 3798,
+  "actual_support_LPs_replayed": 24,
+  "support_rows_replayed": 3696,
+  "support_positions_replayed": 1320,
+  "matched_slots_replayed": 48,
+  "exact_original_add_pairs_replayed": 2550,
+  "comparison": {
+    "R89_transported": {
+      "initial": {
+        "excluded": 1257,
+        "attained": 0,
+        "unresolved": 18
+      },
+      "final": {
+        "excluded": 1269,
+        "attained": 0,
+        "unresolved": 6
+      },
+      "best_augmented_radius_interval_nm": [
+        46.70013807706842,
+        54.5414321865883
+      ],
+      "excluded_two_exchange_designs": 1617975
+    },
+    "R90_reoptimized": {
+      "initial": {
+        "excluded": 1234,
+        "attained": 0,
+        "unresolved": 41
+      },
+      "final": {
+        "excluded": 1246,
+        "attained": 0,
+        "unresolved": 29
+      },
+      "best_augmented_radius_interval_nm": [
+        48.08357899573145,
+        55.064191886280916
+      ],
+      "excluded_two_exchange_designs": 1588650
+    }
+  },
+  "raw_directions_strengthened": {
+    "R89_transported": 26,
+    "R90_reoptimized": 19
+  },
+  "unresolved_total": 35,
+  "two_exchange_designs_excluded_total": 3206625,
+  "inherited_pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

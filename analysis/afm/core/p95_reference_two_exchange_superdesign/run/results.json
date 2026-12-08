@@ -1,0 +1,1895 @@
+{
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "target_P95_exact_nm": [
+    "-11838326436567840711838225636645",
+    "150249478497943342797915984756736"
+  ],
+  "midpoint_radius_exact_nm": [
+    "209392704498576081661649737591349418905919421337891909516118258942804146695970428206181217100462466164560084530245595016728459259285608684923303657746603501590279569538940880249341138301885109983",
+    "3869063164557997489372317296513978432917509113076570583338995936710886874082969662735155580838367469140725548790474677663956510141050859339371827290107416579759591013442576882807603200000000000"
+  ],
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "original_reference_indices": [
+    0,
+    1,
+    9,
+    135,
+    174,
+    306,
+    339,
+    345,
+    346,
+    351,
+    355,
+    360,
+    361,
+    366,
+    367,
+    372,
+    376,
+    381,
+    382,
+    387,
+    388,
+    393,
+    397,
+    402,
+    403,
+    408,
+    409,
+    414,
+    415,
+    423,
+    427,
+    429,
+    433,
+    435,
+    442,
+    444,
+    448,
+    450,
+    454,
+    456,
+    463,
+    465,
+    469,
+    471,
+    475,
+    477,
+    484,
+    486,
+    490,
+    496,
+    498,
+    502,
+    504,
+    508,
+    510,
+    514,
+    516,
+    520,
+    522,
+    529,
+    531,
+    535,
+    537,
+    541,
+    543,
+    550,
+    552,
+    556,
+    558,
+    564,
+    571,
+    573,
+    577,
+    583,
+    585,
+    589,
+    594,
+    595,
+    600,
+    601,
+    606,
+    607,
+    615,
+    616,
+    621,
+    627,
+    628,
+    636,
+    637,
+    642,
+    643,
+    648,
+    649,
+    657,
+    658,
+    663,
+    664,
+    669,
+    670,
+    676,
+    681,
+    682,
+    687,
+    688,
+    693,
+    694,
+    696,
+    697,
+    698,
+    699,
+    700,
+    701
+  ],
+  "R110_result_sha256": "0817e94e542024d4c8f1fc4b291cb944c8cd32a9e20ccbcb0e385b396b80f9b8",
+  "R110_verification_sha256": "ffc8a5732c5ce3634646bc34ab3ebb365caff37b67e79d8b2dd59e8617a5062a",
+  "program_sha256": "3ec52f86386c485d7dc79c2e0af539764ce2fcece893a744aeb0b8c575c213b0",
+  "protocol_sha256": "f556ec69197bdf780cf463b24f277ea3e67310e7097454565f860f7e3f974af4",
+  "theory_sha256": "d110949c6edcb5c3554f944713d3410a40a7b805b11f98a9fc9c4937558af768",
+  "selected_total_chords": 51,
+  "total_seconds": 120.0,
+  "per_LP_seconds": 4.0,
+  "reserve_seconds": 16.0,
+  "queries": [
+    {
+      "certificate": "R89_transported",
+      "slot": 1,
+      "track": 0,
+      "file": "R89_transported-support-01.json",
+      "sha256": "b7410f6ff656516d169af044200f5caa89862e397d04473625a926b5acb64f9b",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 1,
+      "track": 0,
+      "file": "R90_reoptimized-support-01.json",
+      "sha256": "98ff76488d56300a8d729fdb2b3379af7cf7bd20da123f196a3a58b8201c401d",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 2,
+      "track": 0,
+      "file": "R89_transported-support-02.json",
+      "sha256": "fe1ef1baee14065fa7685a8412a1af3408a8e88a89da07e3b1b7eeb77092a7c6",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 2,
+      "track": 0,
+      "file": "R90_reoptimized-support-02.json",
+      "sha256": "0915b333680c41a9f097e7eb9ed96187ed94b9a3f12f4d86bf276fec9ffaf216",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 3,
+      "track": 0,
+      "file": "R89_transported-support-03.json",
+      "sha256": "3fb53bb26ca7fca56c98a1e819e154b160f7f6d155857fbfd2518e6626a6b7e4",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 3,
+      "track": 0,
+      "file": "R90_reoptimized-support-03.json",
+      "sha256": "c9e955ab3e555f75dedf1fe7be44c63a1a1eaaf23a95afcba187b57b41240311",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 4,
+      "track": 0,
+      "file": "R89_transported-support-04.json",
+      "sha256": "6b38675d4da33cdbd7bc16cd081e803ea9e4b75f4cee86aeb4ab6e63648c295b",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 4,
+      "track": 0,
+      "file": "R90_reoptimized-support-04.json",
+      "sha256": "e64dc0ee79cdaefcbb1c5149594d5eb8f07213e44adf265f10ac9241c71bc08a",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 5,
+      "track": 0,
+      "file": "R89_transported-support-05.json",
+      "sha256": "9db16efeba49413a0765b9e224e15cc1430c69ef5575b468acbef22b240a5fae",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 5,
+      "track": 0,
+      "file": "R90_reoptimized-support-05.json",
+      "sha256": "a2e0eb2a067eedeac90cd65abbfeb54404e067e2f27903d28ab1797902763fe6",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 6,
+      "track": 0,
+      "file": "R89_transported-support-06.json",
+      "sha256": "3c03416d072988824186015bbeb2807053bf9fa79aab602ef147432d185404a5",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 6,
+      "track": 0,
+      "file": "R90_reoptimized-support-06.json",
+      "sha256": "0ed1bacc254ddb5395d962ef249218fc7650dc8ec1ceaaab78b9436abf72e751",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 7,
+      "track": 0,
+      "file": "R89_transported-support-07.json",
+      "sha256": "c3be775a4449afffbcfe904fec83225f8cd495f489b017f5bfb836583c20c6df",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 7,
+      "track": 0,
+      "file": "R90_reoptimized-support-07.json",
+      "sha256": "61c88fe253f490bcc13d69f133726df02c2ad2594312e5e902f81c83ab82db83",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 8,
+      "track": 0,
+      "file": "R89_transported-support-08.json",
+      "sha256": "a618482a436c219638249b9b5b6c4f1d54b4e5cc421c1230202fbfdbfc0e9384",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 8,
+      "track": 0,
+      "file": "R90_reoptimized-support-08.json",
+      "sha256": "a930707dcb58df2c496c4936bf43c8e9056d62172b05e8dcd8b4d106f4e2945e",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 9,
+      "track": 0,
+      "file": "R89_transported-support-09.json",
+      "sha256": "feed522f9b80c934f5efab82ec7dc86bd37bcb29628d58e62c447b5f07cf3fa5",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 9,
+      "track": 0,
+      "file": "R90_reoptimized-support-09.json",
+      "sha256": "c6c658dd2f7b2e165b6c3238798926e99981b4116e7c5e922bab39baf016bb65",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 10,
+      "track": 0,
+      "file": "R89_transported-support-10.json",
+      "sha256": "3c83c661f958554feab4d2c093d571cf1d0d0100e046da8f822e70e5a5012600",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 10,
+      "track": 0,
+      "file": "R90_reoptimized-support-10.json",
+      "sha256": "5702fc22059779b3906642643fa4c6b4dcefc939dc00393b27f40b4e5ff2e359",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 11,
+      "track": 0,
+      "file": "R89_transported-support-11.json",
+      "sha256": "1a707a5a5036667bbba219d7a51aecd59a3d98d13e60439c9931056386315488",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 11,
+      "track": 0,
+      "file": "R90_reoptimized-support-11.json",
+      "sha256": "f1742c8bcf5903edfb324584bf3e88ad40614b15f00c67a93db801ed326951f2",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "slot": 12,
+      "track": 0,
+      "file": "R89_transported-support-12.json",
+      "sha256": "afd0fe4e54ad167e3a1062f7ee2683f58c48358b345c32bbc97984f6db59d5ae",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "slot": 12,
+      "track": 0,
+      "file": "R90_reoptimized-support-12.json",
+      "sha256": "9986ce5e431a76a27acc6f5f2c31ad7320409bc53fa36fc0b1650fc4add4d3dd",
+      "solver_status": 0,
+      "charged_methods": [
+        "nested_support_propagation",
+        "feasible_witness_propagation"
+      ]
+    }
+  ],
+  "new_independent_calibrations": 0,
+  "raw_rasters_rescored": 0,
+  "controls": {
+    "nested_base_exact": [
+      [
+        "1",
+        "4"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    "nonnested_witness_exact": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    "subset_lower_exact": [
+      "1",
+      "1"
+    ],
+    "superset_upper_exact": [
+      "1",
+      "1"
+    ],
+    "at_exact_limit": "attained",
+    "add_pairs": 1275,
+    "two_exchange_designs_per_seed": 1625625
+  },
+  "source_proof_sha256_93_95_96_97": [
+    "9faf176b910fdf5fec26897568a5b0f650c7bc613fee0d7a54226067f9dedc3f",
+    "f567551efbe8d04791ea298825cf4483e19400246d9f1d998c3be44c69cab94a",
+    "16082a0a5fb9014e80a955cb48f4c3210049a21429e7db20e85e954665f0789e",
+    "39097ee176946877b4cb68652aab30ab8ed4da89419f49a96a74e532ad590623"
+  ],
+  "archived_support_artifacts_sha256": {
+    "round-108/design-1-proof.json": "79e82099aab0fa8cd1444d8006f92c58e34a01f12817f8135eac0ab499646af6",
+    "round-108/design-2-proof.json": "032d9f248bf1dabda5135b5a7a695219acbf211ca8990ac854329f874f2b088a",
+    "round-108/design-3-proof.json": "56e639b9f687793e95722ec2154271be8eab297e55ee4c6372e667e963f2785a",
+    "round-108/design-4-proof.json": "132c768ec11716073195660ccc378bba6cf39d2d43b68bf9cb335b47d6edc18a",
+    "round-109/support-01.json": "84585c36ba98deb80b87f4bb3531183f29ddb1b92b5e21f3fb9d4a820178625a",
+    "round-109/support-02.json": "99e31470a3c40cfd77746182756f6341682966cb386426cd41b9777579c60885",
+    "round-109/support-03.json": "03a6c0ba163d38e757b83bb5ef600105dbdc8dfc992aa5a4f977449ae447654a",
+    "round-109/support-04.json": "2731808fcb967900574ddd0f88014e215e3704f1f3efd41eec39694c5997f7c7",
+    "round-109/support-05.json": "23a8218d2785ec75c2d474033907f07828c1916e6ff477ff078c3cb407f53827",
+    "round-109/support-06.json": "c335a75c7a5dacfc58157d6c3b8bfde5cd4d9aad713e5e142041e0530f44bb9a",
+    "round-109/support-07.json": "7aebeb4139326dfd0aa92206e20a31a9a9496f8e4e4031bff9d86094f6b90902",
+    "round-109/support-08.json": "6f344c304f07a85e1c5f22dad85c461a28dd0b943882260818831dec224eb65d",
+    "round-109/support-09.json": "113f5c5bda2927aad839fe5d131bd1bcb0f3e58d344ac2c7836e65db28749e51",
+    "round-109/support-10.json": "c9e95371f90f3884417d84329c6f8ccd5b46b2a602cc305ea9b3c42be01f38df",
+    "round-109/support-11.json": "62557bd4dbe040ef0e4efc335235c68a7f5f8de78d02cf6931e3bd16f3be9aaf",
+    "round-109/support-12.json": "7cfe27df159e2f2cc92f23cb1e4848d5bdf3bc0f10c63468d4374968902af309",
+    "round-109/support-13.json": "5566a1fe980e906d17eaa286278286bb775a62ad973138f701c2dd9f8ac9ce55",
+    "round-109/support-14.json": "52a145adc8d2ba458d46b8e08f6175336fabe6cc541377f0ac54334ff2f7f7c8",
+    "round-109/support-15.json": "c3999033699d200dee5bdde0d9accdf0f64827927750e7d21446ba6cd5728d44",
+    "round-109/support-16.json": "27691328e90dae6ad21fd3ee83cf75c0744c62a0831118111b1b7eecff4a8d84",
+    "round-109/support-17.json": "aef897752385c4845549569e71732ef48ec66b37187918da920dda6d8c787635",
+    "round-109/support-18.json": "7ee065af6bceafc32dbc9ef5636fe67bd9f2e0cf5888e1bf239e4dd15b27a123",
+    "round-109/support-19.json": "ffe94e3118a8066ceb38e57607a8e8d95e41e13abad8c11022fb95dc659aa6be",
+    "round-109/support-20.json": "98350158573545581934e8df04a17f45c21bc654d539122db3e418e6e98bfbc8",
+    "round-109/support-21.json": "45af0c3830a01f750fa7b3f021788292ea49ad129e7226c3b2282d380dd1fff7",
+    "round-109/support-22.json": "53b939e06d189bdc3018609b5048e65eab8b14c62db1949db1da1be7a32f7f5c",
+    "round-109/support-23.json": "d4558421cf054d7334248ab2210a29479c6a8396f28d86d231d17c6f3ed1397c",
+    "round-109/support-24.json": "bad5407a2b4036c4d42442b83107558c54960b09bf0500ea5428e2d321271561",
+    "round-109/support-25.json": "69256ccf4ee678d340664dd7b82d40b533ee24d3ad2ef118344c9307e2219e7d",
+    "round-109/support-26.json": "941db7e999b4375a37d6051bea295c737dce2dff7e97c3e0afaea083b188ea4a",
+    "round-109/support-27.json": "9f89b74fd0d4674b2cf3fed72d406b5d43b7f0e814bd5747c58a2936761a7c22",
+    "round-109/support-28.json": "3ed26da53fe0aad338a114a6f7a5a4c48f1b89787f0378fca99bce4f8ec589ef",
+    "round-109/support-29.json": "f38e8de2d30df0b1c57ac821842435bad1f71e64c33ad05e394e7bb77dd0dc69",
+    "round-109/support-30.json": "1d4d290a24b9bf60aa838e76ec7333fb19cc35050f8b6b73302e36315eb8249f",
+    "round-109/support-31.json": "5763314267123c0411535b3f60bb023f5faf940449e5668455a9a5ed35a98f18",
+    "round-109/support-32.json": "f3c9aca19019c49e9ae323374af9cb7be73936a1b05d179028a7b94177f9551d",
+    "round-109/support-33.json": "0f479365ecba2f19914a3edc0626f2126246bc4985938c933d3f84019041b339",
+    "round-109/support-34.json": "b5d43458b00844ebba5e61fac6e2e96fe23547f379fd8c00d93121a16826393a",
+    "round-109/support-35.json": "6cc7c8b1c369d1141ed65ad5779e2b9e01a166f73df311d8a6b4987087aca4de",
+    "round-109/support-36.json": "818d6748d78e88dcf0a484148e2e08ef0824eb3f28a3765993a96748e03ffd78",
+    "round-109/support-37.json": "4713cc84bbc20baee8739a13d4afbeb9eaa21c1e05efd4e7b83f18c15c8073db",
+    "round-109/support-38.json": "4b5898adb37145bd8bf48251baef215780e0447c96fe94c7f80e40f644fb4d36",
+    "round-109/support-39.json": "644a818d023232a858dceea397af93b534c90a990adf20745329703b3c316454",
+    "round-109/support-40.json": "dc155f45f3af8c02cbe747f899602f10f55a76b9fc7980cff60a00ed4ae85493",
+    "round-109/support-41.json": "d80efe64e3b5874aa3546041500cb8e2c3ffc4e2b70294a665347a13cd29cbc8",
+    "round-109/support-42.json": "3ea498e81d4bb0c92ec3d9bf51805337ee7d48e2cbf93188d4beba764a67c46e",
+    "round-109/support-43.json": "23ec7e0b3218f02ffb4775e16c4ab097c01460b02066ac4d067d4ca2d5e770b2",
+    "round-109/support-44.json": "7df7002afad714011f72bb33e8c41cc015e019651877831dc0cb99d21b177f88",
+    "round-109/support-45.json": "0ef7631d122cde96f47b38f6535a98c3b8237df22e5bcc12abccd6963400230b",
+    "round-109/support-46.json": "a10da5e6b3e3bebff22166b90084919c013cc476af9dbbcae41a45976e6bbe11",
+    "round-109/support-47.json": "6d5bceefefc08d90fd31ac587efd4136df32b720a2a9b6bbe6bef7350187688d",
+    "round-109/support-48.json": "d309bd7ed322d9357b462f023c264f9ad436d37b781eeada4de994a6a2487637",
+    "round-109/support-49.json": "1b2e4b048ea077fd65f03393143ae65f7986d491209f2b2f570758203ab940cb",
+    "round-109/support-50.json": "c652e8e6a692bb131690f2f46dcbae35412a5d1a086ae4850bdf9aef9792408e",
+    "round-109/support-51.json": "91606c21dcaba62a18412dff746508b6ce73de09aad93011ada0f7eb3fbbce38",
+    "round-109/support-52.json": "43986908124612b46a48446fb1664c21e84dfa96a833bc3aeee45da5f9e45217",
+    "round-109/support-53.json": "7f36890b5e34ef5f5caec0d9076ec8d90c89932b0fc6596b656ba5564100e02e",
+    "round-109/support-54.json": "3870d46258437517449ea36a542546ae55eac101c6bdba19a65bb65cf299cf7d",
+    "round-109/support-55.json": "6bc08c26d4d60196069468b28b7c91b94c33a543ab735e34043b26609850c0ec",
+    "round-109/support-56.json": "73a83e5d50200d13a0427d8863dab25bfb5236a1e82fc974eb800e8513198a06",
+    "round-109/support-57.json": "64c1562f5efe7ee8ed130c448618cb541c6f046b86632437ceab679e36858b33",
+    "round-109/support-58.json": "ed87db738d078248159adc4f620ef95abb4c314b6175d49f68a25cbab4f0bcc1",
+    "round-109/support-59.json": "739d8b73e32fc30279fbc377bd508ab67ed0865b25cc0860476b72ffe42e7870",
+    "round-110/track-0-center-648.json": "0c8142c1cf477abc734c79f9f443e3f3d0cb37ccdf956c846334b70e53a55e1d",
+    "round-110/track-0-center-657.json": "4838fb49b3d7810e4b55ffa1854096bb92c62686672b0a26280e26018848b417",
+    "round-110/track-0-center-687.json": "a440d9aa165a15952ba19d6097d55d0f0221c9f59fe8c897c3434499751a3c70"
+  },
+  "archived_support_count": 70,
+  "archived_basis_by_certificate": {
+    "R89_transported": [
+      [
+        174,
+        402,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        594,
+        600,
+        681
+      ],
+      [
+        409,
+        415,
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        469,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616,
+        628,
+        670
+      ]
+    ],
+    "R90_reoptimized": [
+      [
+        414,
+        423,
+        429,
+        435,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        585,
+        594,
+        681
+      ],
+      [
+        415,
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        469,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616,
+        628
+      ]
+    ]
+  },
+  "query_plan": {
+    "file": "query-plan.json",
+    "sha256": "6927f29d1b413efdc8f90cc9de6886230b68eeb48ba7c017f70108c3efb82bce",
+    "distinct_planned": 24
+  },
+  "archive_only": {
+    "R89_transported": {
+      "start_file": "R89_transported-archive-only.json",
+      "start_sha256": "7463996b0a3c20b9b999fd8c0d90f0ad232776d433c69dac46a5275ae84d2f6f",
+      "initial_counts": {
+        "excluded": 1257,
+        "attained": 0,
+        "unresolved": 18
+      },
+      "planned_queries": [
+        {
+          "track": 0,
+          "added_original_centers": [
+            9,
+            135
+          ],
+          "retained_original_centers": [
+            9,
+            135,
+            174,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "270889339709949651851327110561180201975050516667",
+              "723513959239585889524936377350047844738937554731008"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            135,
+            306
+          ],
+          "retained_original_centers": [
+            135,
+            174,
+            306,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "2531486801746848733015714427700193652988923",
+              "6761307184879503303724360583788575104094437376"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            9,
+            687
+          ],
+          "retained_original_centers": [
+            9,
+            174,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681,
+            687
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27843335049049804391820009812942269980115789",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            135,
+            687
+          ],
+          "retained_original_centers": [
+            135,
+            174,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681,
+            687
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27843335049049804391820009812942269980115789",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            306,
+            687
+          ],
+          "retained_original_centers": [
+            174,
+            306,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681,
+            687
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27843335049049804391820009812942269980115789",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            669,
+            687
+          ],
+          "retained_original_centers": [
+            174,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            669,
+            681,
+            687
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27843335049049804391820009812942269980115789",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            9,
+            657
+          ],
+          "retained_original_centers": [
+            9,
+            174,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            657,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27828843165881977027830630266208174917059405",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            135,
+            657
+          ],
+          "retained_original_centers": [
+            135,
+            174,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            657,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27828843165881977027830630266208174917059405",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            306,
+            657
+          ],
+          "retained_original_centers": [
+            174,
+            306,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            657,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27828843165881977027830630266208174917059405",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            648,
+            657
+          ],
+          "retained_original_centers": [
+            174,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            648,
+            657,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27828843165881977027830630266208174917059405",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            657,
+            687
+          ],
+          "retained_original_centers": [
+            174,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            657,
+            681,
+            687
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "27828843165881977027830630266208174917059405",
+              "74374379033674536340967966421674326145038811136"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            135,
+            435
+          ],
+          "retained_original_centers": [
+            135,
+            174,
+            402,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "4611819646700071126324495620233772710745263",
+              "32239870695163294942878782551284958183594917888"
+            ],
+            [
+              "8942199109621311794974581251223093904856687",
+              "24791459677891512113655988807224775381679603712"
+            ]
+          ]
+        }
+      ]
+    },
+    "R90_reoptimized": {
+      "start_file": "R90_reoptimized-archive-only.json",
+      "start_sha256": "f4b20842b00366328e57dd6150aefc13a175d631fac224b48df12b39a490ec74",
+      "initial_counts": {
+        "excluded": 1234,
+        "attained": 0,
+        "unresolved": 41
+      },
+      "planned_queries": [
+        {
+          "track": 0,
+          "added_original_centers": [
+            9,
+            345
+          ],
+          "retained_original_centers": [
+            9,
+            345,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "17841730759480070555545772238716624371",
+              "77578522747117542384084428094583791943680"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            135,
+            174
+          ],
+          "retained_original_centers": [
+            135,
+            174,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "17841730759480070555545772238716624371",
+              "77578522747117542384084428094583791943680"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            135,
+            345
+          ],
+          "retained_original_centers": [
+            135,
+            345,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "17841730759480070555545772238716624371",
+              "77578522747117542384084428094583791943680"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            339,
+            345
+          ],
+          "retained_original_centers": [
+            339,
+            345,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "17841730759480070555545772238716624371",
+              "77578522747117542384084428094583791943680"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            9,
+            657
+          ],
+          "retained_original_centers": [
+            9,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            657,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "5946910402132228827755604329556038237",
+              "25859507582372514128028142698194597314560"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            135,
+            657
+          ],
+          "retained_original_centers": [
+            135,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            657,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "5946910402132228827755604329556038237",
+              "25859507582372514128028142698194597314560"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            345,
+            657
+          ],
+          "retained_original_centers": [
+            345,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            657,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "5946910402132228827755604329556038237",
+              "25859507582372514128028142698194597314560"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            345,
+            366
+          ],
+          "retained_original_centers": [
+            345,
+            366,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "3567903306163514707384770203500784473",
+              "15515704549423508476816885618916758388736"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            366,
+            657
+          ],
+          "retained_original_centers": [
+            366,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            657,
+            681
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "3567903306163514707384770203500784473",
+              "15515704549423508476816885618916758388736"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            9,
+            687
+          ],
+          "retained_original_centers": [
+            9,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681,
+            687
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "428125941375683217345607612618490176759",
+              "1861884545930821017218026274270011006648320"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            135,
+            687
+          ],
+          "retained_original_centers": [
+            135,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681,
+            687
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "428125941375683217345607612618490176759",
+              "1861884545930821017218026274270011006648320"
+            ]
+          ]
+        },
+        {
+          "track": 0,
+          "added_original_centers": [
+            345,
+            687
+          ],
+          "retained_original_centers": [
+            345,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681,
+            687
+          ],
+          "pending_degree": 1,
+          "initial_support_exact": [
+            [
+              "487580725945582090004699",
+              "4535823562063328488464580608"
+            ],
+            [
+              "428125941375683217345607612618490176759",
+              "1861884545930821017218026274270011006648320"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "R89_transported": {
+      "nested_support_propagation": {
+        "counts": {
+          "excluded": 1269,
+          "attained": 0,
+          "unresolved": 6
+        },
+        "minimum_augmented_support_interval_exact": [
+          [
+            "213901041907925975095027550476417627575533162101243328483",
+            "457128593937018503553202554115521531115358393756043505041408"
+          ],
+          [
+            "9878972815599739446110593293525946009419267",
+            "18077106015129227582874158505268065382474711040"
+          ]
+        ],
+        "best_augmented_radius_interval_exact_nm": [
+          [
+            "43361668429170163341345761365395564673361195926272499211196047688431009294146014159653618271656874710918387252564244650405379130533992774966739",
+            "928512638605289909101290118604061942125002935056113276114603502101178872468286707314208864717015238928413100511768212042465291953766400000000"
+          ],
+          [
+            "47095057149736697538955595905475937734908501055841773281381332670133125556834268710169720367185357800630994259666639856315479721670429705871044643398785200251331022313",
+            "863473056384414825189943929276816935285407061719637065136766890078399819248094495165471957944384675479242340217263442592374732966690557811442631070070079488000000000"
+          ]
+        ],
+        "best_augmented_radius_interval_nm": [
+          46.70013807706842,
+          54.5414321865883
+        ],
+        "corresponding_two_exchange_designs_excluded": 1617975,
+        "file": "R89_transported-nested_support_propagation.json",
+        "sha256": "46363f9962e3d1d7c7c8f7db21f87665fba0123512289396cd511faa64009fc7"
+      },
+      "feasible_witness_propagation": {
+        "counts": {
+          "excluded": 1269,
+          "attained": 0,
+          "unresolved": 6
+        },
+        "minimum_augmented_support_interval_exact": [
+          [
+            "213901041907925975095027550476417627575533162101243328483",
+            "457128593937018503553202554115521531115358393756043505041408"
+          ],
+          [
+            "9878972815599739446110593293525946009419267",
+            "18077106015129227582874158505268065382474711040"
+          ]
+        ],
+        "best_augmented_radius_interval_exact_nm": [
+          [
+            "43361668429170163341345761365395564673361195926272499211196047688431009294146014159653618271656874710918387252564244650405379130533992774966739",
+            "928512638605289909101290118604061942125002935056113276114603502101178872468286707314208864717015238928413100511768212042465291953766400000000"
+          ],
+          [
+            "47095057149736697538955595905475937734908501055841773281381332670133125556834268710169720367185357800630994259666639856315479721670429705871044643398785200251331022313",
+            "863473056384414825189943929276816935285407061719637065136766890078399819248094495165471957944384675479242340217263442592374732966690557811442631070070079488000000000"
+          ]
+        ],
+        "best_augmented_radius_interval_nm": [
+          46.70013807706842,
+          54.5414321865883
+        ],
+        "corresponding_two_exchange_designs_excluded": 1617975,
+        "file": "R89_transported-feasible_witness_propagation.json",
+        "sha256": "c076b15ca181dc24090a46676063317197a561e78f353add9bf205e51e5a496e"
+      }
+    },
+    "R90_reoptimized": {
+      "nested_support_propagation": {
+        "counts": {
+          "excluded": 1246,
+          "attained": 0,
+          "unresolved": 29
+        },
+        "minimum_augmented_support_interval_exact": [
+          [
+            "7119483483696590228620339776662670239",
+            "15312706511442910111602020338457817120768"
+          ],
+          [
+            "240324366632292019549647622901925424781",
+            "451365950528683882961945763459396607672320"
+          ]
+        ],
+        "best_augmented_radius_interval_exact_nm": [
+          [
+            "978708252600169976284793715389030167186674686213156433868805576398788065432202453363529426900107497050426068829386740981874447758649900465971937",
+            "20354313739562802003342042142610530496893460651564144518835082069006740691715228538295640491821475823026529735349893999726907887714304000000000"
+          ],
+          [
+            "4248088207324531045494842875829317059369126781701137074951565718385981800062635485369845091484801375916192699297419809642318133541851805533795705826156015049",
+            "77147926116807863683136043345221666202952751558685081904203135692045011615137943080267456286169540774459428489030924605734851731038455140303503360000000000"
+          ]
+        ],
+        "best_augmented_radius_interval_nm": [
+          48.08357899573145,
+          55.064191886280916
+        ],
+        "corresponding_two_exchange_designs_excluded": 1588650,
+        "file": "R90_reoptimized-nested_support_propagation.json",
+        "sha256": "440a9f21c3065bc158386df639db334d1038b689568db5b244579092938ae15c"
+      },
+      "feasible_witness_propagation": {
+        "counts": {
+          "excluded": 1246,
+          "attained": 0,
+          "unresolved": 29
+        },
+        "minimum_augmented_support_interval_exact": [
+          [
+            "7119483483696590228620339776662670239",
+            "15312706511442910111602020338457817120768"
+          ],
+          [
+            "240324366632292019549647622901925424781",
+            "451365950528683882961945763459396607672320"
+          ]
+        ],
+        "best_augmented_radius_interval_exact_nm": [
+          [
+            "978708252600169976284793715389030167186674686213156433868805576398788065432202453363529426900107497050426068829386740981874447758649900465971937",
+            "20354313739562802003342042142610530496893460651564144518835082069006740691715228538295640491821475823026529735349893999726907887714304000000000"
+          ],
+          [
+            "4248088207324531045494842875829317059369126781701137074951565718385981800062635485369845091484801375916192699297419809642318133541851805533795705826156015049",
+            "77147926116807863683136043345221666202952751558685081904203135692045011615137943080267456286169540774459428489030924605734851731038455140303503360000000000"
+          ]
+        ],
+        "best_augmented_radius_interval_nm": [
+          48.08357899573145,
+          55.064191886280916
+        ],
+        "corresponding_two_exchange_designs_excluded": 1588650,
+        "file": "R90_reoptimized-feasible_witness_propagation.json",
+        "sha256": "6f4d65323e0896e22dde09e77464f1ad35602be3b0ffaae0735a416bdf4d23f9"
+      }
+    }
+  },
+  "original_query_proved_to_require_more_than_two_exchanges": {
+    "nested_support_propagation": false,
+    "feasible_witness_propagation": false
+  },
+  "augmented_constraint_count": 53,
+  "two_exchange_designs_per_seed": 1625625,
+  "inherited_pooled_interval_exact_nm": [
+    [
+      "36248453800006295417955322792186302488395358748635423476622428755510669090081572346797386181485462853719484030718027443773127694764811128369331",
+      "785608634003252920787689027061895826147336433468637522211463038572152139140761008905886886671017154179543702351398277109053051109376000000000"
+    ],
+    [
+      "5214899112709953458587306146442945639674589948489719271994703213257447139723769204905659788491867097907742543618469680892758660761991901756317756081777",
+      "68529435121677132041804920320947071355175854466638621576442890667904000958597025969596694613317672030043870033460627536909630376937326116864000000000"
+    ]
+  ],
+  "inherited_pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "actual_distinct_support_solves": 24,
+  "analysis_status": "completed",
+  "checkpoint_sha256": "fc2e886745ee7bfd9732e3e4c81ea48ed0d47354941caedd6d8ce5259aa0111b",
+  "wall_seconds": 4.037625354001648
+}

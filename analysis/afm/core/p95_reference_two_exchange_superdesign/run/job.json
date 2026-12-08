@@ -1,0 +1,8 @@
+{
+  "round": "round-111",
+  "program": "/workspace/afm-research/core/p95_reference_two_exchange_superdesign/p95_reference_two_exchange_superdesign.py",
+  "args": [
+    "/workspace/afm-research/runs/round-110"
+  ],
+  "launch_mark_utc": "2026-12-08T21:17:59+00:00"
+}
