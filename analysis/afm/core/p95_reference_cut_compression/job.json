@@ -1,0 +1,8 @@
+{
+  "round": "round-103",
+  "program": "/workspace/afm-research/core/p95_reference_cut_compression/p95_reference_cut_compression.py",
+  "args": [
+    "/workspace/afm-research/runs/round-102"
+  ],
+  "launch_mark_utc": "2026-12-08T13:26:44+00:00"
+}

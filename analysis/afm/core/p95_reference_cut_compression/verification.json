@@ -1,0 +1,277 @@
+{
+  "result_sha256": "7f9f7b742864f1278d3016656fa4464c957f6e09a752a6f72d0bfa37efb189bf",
+  "program_sha256": "2819a99719b7c544ae7e2de7f48535ef0a3c2a3b089f1e2f8076bbd9220741c5",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "protocol_sha256": "3ec48747341b824c1d6b093e412656d9444eceee76f2cce26377c976498c6dd9",
+  "theory_sha256": "2eac42a97f1c735b2d935fbb98da647be86104f15a027047b8d90694c1966fd6",
+  "checkpoint_sha256": "37d581be70fd8c7967b8e6c285e49eda9469f9ff5b00a7956c4c3eff4ac19827",
+  "verification_implementation_sha256": "47fda584f844eeaaac57ceb6df19c11f9afe048a175035eb2045366441818552",
+  "verification_status": "completed",
+  "proof_files_sha256": {
+    "direct-query-01-support.json": "1e3251ed12f93bfbc79057e54eeb06de70c13e80de0e4e00e7d77a2eb6af162f",
+    "direct-query-01-cover.json": "7be2e33efae226e95386395515be845cbfae75c8d786e6052cf06f288c4db7e6",
+    "direct-query-02-support.json": "e51475291b7878d077e08cdf4882dff8bc2b8656ca9402226468e8b6e5f18ccf",
+    "direct-query-02-cover.json": "971f05446255fdfccac6a2052596f89e41d4c691a01da74b4c694f03e8123d98",
+    "direct-query-03-support.json": "9da132f6813d48a157d923eb646bd9a213064c2f78755b33dd067acdfdc28cae",
+    "direct-query-03-cover.json": "42c9db920dc4926122cd0dc1f402bc6eed54dbbfe33dcf0d7918f18ac74cc5f9",
+    "direct-query-04-support.json": "ca592e55b648c37c9e8e27409d19959e0766525811fa5516638eb8a944aafcea",
+    "direct-query-04-cover.json": "f79c56fa5a115c4fe8f51d763be6bb052abe1d43967afbbe8034e1a1dd0cb376",
+    "direct-query-05-support.json": "a4868a9c0a22922e3da6e972c0d84153fa4b0885990f4cd671647436deafbf3d",
+    "direct-query-05-cover.json": "586f7c978d1f8722bb93d6a652f6eac2f6d3dfe283a3bffc2e5a6a4694ecdd9a",
+    "direct-query-06-support.json": "9b0e5e3ebbda3a97809c39e6135940bc853dd0e07a87f217e6712c426378be13",
+    "direct-query-06-cover.json": "0caff8f26d259336616af635e0597cc32e1fd089be0ef11a8cea7fcd4184e07f",
+    "direct-query-07-support.json": "d4caf301c80553e4f79fb61ab2edd22fae561ab77bfb558c89c31f4ea447f0d0",
+    "direct-query-07-cover.json": "9281d05d3c42d78a1339e8b52ee3b7bfe5051f5542fc68e4b092838ddd6b016c",
+    "direct-query-08-support.json": "e476ef8f898904ca601da563d912684941d78c59fd305d1e04c2ebf3e6c8d787",
+    "direct-query-08-cover.json": "1970a871ef20d30f43c6c03ce6e7cdc5d3a8d3085e697c379f221075e488c65e",
+    "direct-query-09-support.json": "727643f2cc48dd7d28c2eba7ab3985a4b1234013aabe0079ab8298020f635e73",
+    "direct-query-09-cover.json": "64728508e33099d2f023dcdaad3694d3f1d5ab863b6108a6df3e135d89686865",
+    "direct-query-10-support.json": "34523f60db09398887123969c4dd201657caaf5658290b5e3fa6eddf8f1b563b",
+    "direct-query-10-cover.json": "78f933a1e1532b342a63b5c34832a947bc51f2172c79c915a1dad7694e9cb94d",
+    "direct-query-11-support.json": "b3efe163d779bfa49136ec2e0125a61a5ee105ca3623c601cf4d2d197205d550",
+    "direct-query-11-cover.json": "088d2c90109ebd1028e537ca27a9053e2091485717d36ebff206428e803f5712",
+    "direct-query-12-support.json": "e871663d22703e28072d213d3f4f1966db789ad30e57b0e32182df7278212425",
+    "direct-query-12-cover.json": "2ec11e3c0bfc6e5dbcef5bb90e92aadb05d4f654353f4e11d4b8541cb745bed8",
+    "compression-query-01-support.json": "2fd7ad2021bead8c8c11855989ea1e2ab2587b29edcf3d4fbefe6417a3a8a025",
+    "compression-query-02-support.json": "32a1a37aa6bc4d717f864c70cba7b602342f05afd8ffbe7665e56613c5340879",
+    "compression-query-02-cover.json": "7be2e33efae226e95386395515be845cbfae75c8d786e6052cf06f288c4db7e6",
+    "compression-query-03-support.json": "d545566649eaa5a1af2d933f8ad852e213b5fba3753a6227f4834b83659f49f5",
+    "compression-query-04-support.json": "5928081234ae0fe96870062f3d00ab8e450d9bdc9cf1b0b18eff1923492f48a8",
+    "compression-query-04-cover.json": "971f05446255fdfccac6a2052596f89e41d4c691a01da74b4c694f03e8123d98",
+    "compression-query-05-support.json": "9c53f21fc1e33559ba56a78b27af3606f6b8d94ebae7cd3a62088ccf1c965467",
+    "compression-query-06-support.json": "eebb05a91deccb635fed1d36c64599869865bc41cb90e05c82780ee813ea506c",
+    "compression-query-06-cover.json": "42c9db920dc4926122cd0dc1f402bc6eed54dbbfe33dcf0d7918f18ac74cc5f9",
+    "compression-query-07-support.json": "6717a114ca59d694817642b731981c12c0e838e454fc28b2f4b21690700a018b",
+    "compression-query-07-cover.json": "a3cda9a3ecb4817a0a4582fb81b2b033a4384154dfdbcb2405b561dd83cce904",
+    "compression-query-08-support.json": "bfce8b62841302b1ecdfd43ac526eb6edca1f133c258cdb14425ec983050571a",
+    "compression-query-08-cover.json": "7d96053e8abdb9ed3ddd1b4ce2b9ed1f92f72f98509ff2a89324aefc7370e02a",
+    "compression-query-09-support.json": "760f18c2ee4b131f3bf1351badc920a512adebc0c664f660c3d05e449cbfa989",
+    "compression-query-09-cover.json": "1382f029c53154d3d90c394248ba27b8f590f9d468052bb6e8a6ccf43d46bf84",
+    "compression-query-10-support.json": "438f1539aa2fdfc7c8c766946650356fbfae4f5c5270fd3672cb4d62266aa903",
+    "compression-query-10-cover.json": "12257524d16505fa71e65b4df0c0e3d1de25452b99ab377300c2744989ab7419",
+    "compression-query-11-support.json": "7e5d1e02c531816fe9ae413883104d9a47ee56ce126fa2e45ba4c60bdc7dd0fe",
+    "compression-query-11-cover.json": "d7e889faf7dfdadd1d56f7922ce000741521062a6644ee6e361d137b47dbb3da",
+    "compression-query-12-support.json": "a84d1f04fafce1f61251d0e952898e0f823e1fef87e5208393664a2abf01c3a6",
+    "compression-query-12-cover.json": "217a176448b302557fbf2df12b7b4c4226b2775a2e61d537c87dcf56bd5b9920"
+  },
+  "proof_files_replayed": 45,
+  "methods": {
+    "direct": {
+      "queries": 12,
+      "reused": 0,
+      "new_solves": 12,
+      "direct_cuts": 12,
+      "compressed_cuts": 0,
+      "compression_negative": 0,
+      "master_nodes": 0,
+      "leaf_nodes": 0,
+      "max_support_width": 1.0915396511127726e-16,
+      "signed_LP_rows": 1776,
+      "known_cut_count": 24,
+      "new_omission_sets": [
+        [
+          403,
+          595,
+          682
+        ],
+        [
+          595,
+          682,
+          688
+        ],
+        [
+          403,
+          601,
+          688
+        ],
+        [
+          475,
+          595,
+          676
+        ],
+        [
+          475,
+          601,
+          682
+        ],
+        [
+          475,
+          589,
+          682,
+          688
+        ],
+        [
+          409,
+          475,
+          595,
+          670
+        ],
+        [
+          409,
+          595,
+          676
+        ],
+        [
+          409,
+          601,
+          682
+        ],
+        [
+          409,
+          589,
+          682,
+          688
+        ],
+        [
+          409,
+          475,
+          601,
+          676
+        ],
+        [
+          409,
+          475,
+          589,
+          682
+        ]
+      ],
+      "last_omitted_centers": [
+        346,
+        355,
+        367,
+        376,
+        382,
+        388,
+        397,
+        403,
+        409,
+        475,
+        571,
+        577,
+        583,
+        607,
+        616,
+        628,
+        637,
+        643,
+        649,
+        658,
+        664,
+        670,
+        676,
+        682,
+        688
+      ]
+    },
+    "compression": {
+      "queries": 12,
+      "reused": 3,
+      "new_solves": 9,
+      "direct_cuts": 3,
+      "compressed_cuts": 6,
+      "compression_negative": 3,
+      "master_nodes": 0,
+      "leaf_nodes": 0,
+      "max_support_width": 1.874107838434967e-16,
+      "signed_LP_rows": 2180,
+      "known_cut_count": 21,
+      "new_omission_sets": [
+        [
+          403,
+          595,
+          682
+        ],
+        [
+          595,
+          682,
+          688
+        ],
+        [
+          403,
+          601,
+          688
+        ],
+        [
+          403,
+          595
+        ],
+        [
+          475,
+          607
+        ],
+        [
+          409,
+          607,
+          682
+        ],
+        [
+          415,
+          607,
+          676
+        ],
+        [
+          469,
+          607,
+          670
+        ],
+        [
+          427,
+          607,
+          664
+        ]
+      ],
+      "last_omitted_centers": [
+        346,
+        355,
+        367,
+        376,
+        382,
+        388,
+        397,
+        463,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616,
+        628,
+        637,
+        643,
+        649,
+        658,
+        664,
+        670,
+        676,
+        682
+      ]
+    }
+  },
+  "distinct_new_omission_sets": 18,
+  "query_slots_replayed": 24,
+  "unique_new_support_solves_replayed": 21,
+  "midpoint_nm": 54.11974309871396,
+  "global_interval_nm": [
+    33.00212410235124,
+    74.2982242563631
+  ],
+  "target_P95_nm": -0.07879113162266242,
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

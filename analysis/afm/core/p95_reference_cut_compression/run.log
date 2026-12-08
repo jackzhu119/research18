@@ -1,0 +1,1 @@
+{"midpoint_nm": 54.11974309871396, "global_interval_nm": [33.00212410235124, 74.2982242563631], "methods": {"direct": "query_budget_exhausted", "compression": "query_budget_exhausted"}}
