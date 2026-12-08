@@ -1,0 +1,8 @@
+{
+  "round": "round-110",
+  "program": "/workspace/afm-research/core/p95_reference_query_cartesian_closure/p95_reference_query_cartesian_closure.py",
+  "args": [
+    "/workspace/afm-research/runs/round-109"
+  ],
+  "launch_mark_utc": "2026-12-08T20:19:49+00:00"
+}

@@ -1,0 +1,1 @@
+{"analysis_status": "completed", "charged_slots": 6, "counts": {"maximum_unresolved_degree": {"attained": 0, "excluded": 84, "unresolved": 0}, "complete_smaller_side": {"attained": 0, "excluded": 84, "unresolved": 0}}, "one_exchange_excluded": true, "pooled_interval_nm": [46.14060007881253, 76.09721433498851]}

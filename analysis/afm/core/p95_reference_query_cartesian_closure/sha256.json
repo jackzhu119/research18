@@ -1,0 +1,22 @@
+{
+  "round": "R110",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/p95_reference_query_cartesian_closure.py": "e55de563db53f3644eea2077c07104b2995551775048b8c0872c989d2d0e6666",
+    "code/theory.md": "afbbc7d333021f270edacb1d774e92d48b1b56bfda025aee3bf41d8a7af214e2",
+    "code/verify_reference_query_cartesian_closure.py": "ada2c51c604c1d0b3cc099e9b7f8c78c971f97aad69c45d8ebab97ef53819a21",
+    "run/checkpoint.json": "e317fb612274dfeaa5a928a80d89a37cbd9e9ef45c750338eddb97f886da279c",
+    "run/exposure.json": "528970673a4a04fb8522f6d2e03b04f917c9a9d37c7ec553a1f45b31809afd0b",
+    "run/job.json": "5a5012faa324d1e9c733accfc0c985d5c3581bdd3541a25fae024b4405cbdcf1",
+    "run/protocol.md": "6a1b2c48ca6ad3760732523844ef58fcefe8c012008bbc9221f73581f78d1a5c",
+    "run/query-plan.json": "ab2883544c058a397585e67be40c3ee5e6b74e165b2724fd18d1766f29da75a8",
+    "run/results.json": "0817e94e542024d4c8f1fc4b291cb944c8cd32a9e20ccbcb0e385b396b80f9b8",
+    "run/review.md": "313ec0d12e90e4ebdb7e2f6fbffd5d487d708fb7629f4e9046f85a491fa6f0ad",
+    "run/run.log": "3475cf504fc2a205ed780860d7f7120fd6f19f23e163d77765b8b844510843e2",
+    "run/status.json": "bf55bb83d13a15168eeefb28398b38300bdf3cf142df8034ff0f5662a575943a",
+    "run/track-0-center-648.json": "0c8142c1cf477abc734c79f9f443e3f3d0cb37ccdf956c846334b70e53a55e1d",
+    "run/track-0-center-657.json": "4838fb49b3d7810e4b55ffa1854096bb92c62686672b0a26280e26018848b417",
+    "run/track-0-center-687.json": "a440d9aa165a15952ba19d6097d55d0f0221c9f59fe8c897c3434499751a3c70",
+    "run/verification.json": "ffc8a5732c5ce3634646bc34ab3ebb365caff37b67e79d8b2dd59e8617a5062a"
+  }
+}

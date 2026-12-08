@@ -1,0 +1,11 @@
+{
+  "round": "round-110",
+  "started_at_utc": "2026-12-08T20:19:49+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_query_cartesian_closure/p95_reference_query_cartesian_closure.py",
+  "state": "completed",
+  "pid": 12364,
+  "identity": "8628884",
+  "result_sha256": "0817e94e542024d4c8f1fc4b291cb944c8cd32a9e20ccbcb0e385b396b80f9b8",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T20:19:54+00:00"
+}

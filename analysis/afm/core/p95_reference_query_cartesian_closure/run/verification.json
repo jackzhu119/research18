@@ -1,0 +1,73 @@
+{
+  "result_sha256": "0817e94e542024d4c8f1fc4b291cb944c8cd32a9e20ccbcb0e385b396b80f9b8",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_status": "completed",
+  "program_sha256": "e55de563db53f3644eea2077c07104b2995551775048b8c0872c989d2d0e6666",
+  "protocol_sha256": "6a1b2c48ca6ad3760732523844ef58fcefe8c012008bbc9221f73581f78d1a5c",
+  "theory_sha256": "afbbc7d333021f270edacb1d774e92d48b1b56bfda025aee3bf41d8a7af214e2",
+  "checkpoint_sha256": "e317fb612274dfeaa5a928a80d89a37cbd9e9ef45c750338eddb97f886da279c",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 3.3435501259955345,
+  "verification_implementation_sha256": "ada2c51c604c1d0b3cc099e9b7f8c78c971f97aad69c45d8ebab97ef53819a21",
+  "proof_files_sha256": {
+    "query-plan.json": "ab2883544c058a397585e67be40c3ee5e6b74e165b2724fd18d1766f29da75a8",
+    "track-0-center-648.json": "0c8142c1cf477abc734c79f9f443e3f3d0cb37ccdf956c846334b70e53a55e1d",
+    "track-0-center-657.json": "4838fb49b3d7810e4b55ffa1854096bb92c62686672b0a26280e26018848b417",
+    "track-0-center-687.json": "a440d9aa165a15952ba19d6097d55d0f0221c9f59fe8c897c3434499751a3c70"
+  },
+  "proof_files_replayed": 4,
+  "charged_slots": 6,
+  "distinct_support_LPs": 3,
+  "signed_original_rows_replayed": 462,
+  "original_positions_replayed": 165,
+  "family_sizes": [
+    3,
+    28
+  ],
+  "cases_excluded": 84,
+  "one_exchange_designs_excluded": 5202,
+  "pending_evolution": {
+    "maximum_unresolved_degree": [
+      84,
+      56,
+      28,
+      0
+    ],
+    "complete_smaller_side": [
+      84,
+      56,
+      28,
+      0
+    ]
+  },
+  "strict_loss_margin": 0.00011428298125831039,
+  "family_loss_interval": [
+    0.0005873362760590554,
+    0.002228855178727529
+  ],
+  "family_radius_interval_nm": [
+    11.486400296870277,
+    43.58920746118259
+  ],
+  "local_upper_nm": 54.05818970278743,
+  "query_local_margin_nm": 0.06155339592653303,
+  "pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}
