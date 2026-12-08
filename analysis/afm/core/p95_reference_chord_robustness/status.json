@@ -1,0 +1,11 @@
+{
+  "round": "round-96",
+  "started_at_utc": "2026-12-08T06:22:02+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_chord_robustness/p95_reference_chord_robustness.py",
+  "state": "completed",
+  "pid": 6497,
+  "identity": "3602187",
+  "result_sha256": "37f13cef0835d03cd0cd0cc71a18283f1900303b4ba8a755150893962c39a909",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T06:22:07+00:00"
+}
