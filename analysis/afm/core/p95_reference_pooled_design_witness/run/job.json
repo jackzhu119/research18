@@ -1,0 +1,8 @@
+{
+  "round": "round-108",
+  "program": "/workspace/afm-research/core/p95_reference_pooled_design_witness/p95_reference_pooled_design_witness.py",
+  "args": [
+    "/workspace/afm-research/runs/round-107"
+  ],
+  "launch_mark_utc": "2026-12-08T18:22:48+00:00"
+}

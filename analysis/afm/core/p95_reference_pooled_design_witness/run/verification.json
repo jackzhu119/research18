@@ -1,0 +1,121 @@
+{
+  "result_sha256": "ebeca37b59121e2541e3fad027fbdfcf11f4cfe2a844706be7452bc304ce32c8",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_status": "completed",
+  "program_sha256": "d1cc3c42f398a5b60dd9591913e79c1d0a20664e949be0395b5e9251a7551a88",
+  "protocol_sha256": "f6d4533720ef25a64280b462093b181f7e160a73b773fb81ea423855bfd49524",
+  "theory_sha256": "b49e2854f3ae48e21f3b7789f771398c8b905cc33168aa69f67b91fbd0beed37",
+  "checkpoint_sha256": "620a408c66ae08cdd1caa3a96a45a2db98f80291dd7d257ee7d19e5f84013509",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 75.25621866498841,
+  "verification_implementation_sha256": "6012dbb5e55d9fb7f280fd02560bc918900234825cff67307d24bc0802a6af66",
+  "proof_files_sha256": {
+    "design-1-proof.json": "79e82099aab0fa8cd1444d8006f92c58e34a01f12817f8135eac0ab499646af6",
+    "design-2-proof.json": "032d9f248bf1dabda5135b5a7a695219acbf211ca8990ac854329f874f2b088a",
+    "design-3-proof.json": "56e639b9f687793e95722ec2154271be8eab297e55ee4c6372e667e963f2785a",
+    "design-4-proof.json": "132c768ec11716073195660ccc378bba6cf39d2d43b68bf9cb335b47d6edc18a",
+    "query-plan.json": "baac52355dda45d390c89bab101374c0e4b68671259cc6064d2b947c231887ae"
+  },
+  "proof_files_replayed": 5,
+  "counts": {
+    "MIP_time_limits": 4,
+    "certified_designs": 4,
+    "optimal_support_LPs": 8,
+    "signed_rows_replayed": 1240,
+    "primal_positions": 424
+  },
+  "max_design_radius_interval_width_nm": 5.382359786737968e-12,
+  "individual_designs": [
+    {
+      "certificate": "R89_transported",
+      "method": "fixed_allocation",
+      "allocation": [
+        27,
+        24
+      ],
+      "radius_interval_nm": [
+        24.89887838922717,
+        24.89887838922896
+      ],
+      "certified_support_interval": [
+        0.001024993865024953,
+        0.0010249938650250265
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "pooled_allocation",
+      "allocation": [
+        20,
+        31
+      ],
+      "radius_interval_nm": [
+        36.49618739739973,
+        36.49618739740511
+      ],
+      "certified_support_interval": [
+        0.0006992839366149659,
+        0.000699283936615069
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "fixed_allocation",
+      "allocation": [
+        27,
+        24
+      ],
+      "radius_interval_nm": [
+        20.635114520168678,
+        20.63511452017205
+      ],
+      "certified_support_interval": [
+        0.0012406775238193947,
+        0.0012406775238195976
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "pooled_allocation",
+      "allocation": [
+        22,
+        29
+      ],
+      "radius_interval_nm": [
+        43.58248063451284,
+        43.582480634517076
+      ],
+      "certified_support_interval": [
+        0.0005874269296718351,
+        0.0005874269296718923
+      ]
+    }
+  ],
+  "fixed_interval_nm": [
+    33.00212410235124,
+    51.15175754791824
+  ],
+  "pooled_interval_nm": [
+    43.58248063451284,
+    76.09721433498851
+  ],
+  "pooled_lower_improvement_nm": 10.580356532161604,
+  "remaining_to_fixed_upper_nm": 7.5692769134054005,
+  "remaining_to_query_nm": 10.537262464201122,
+  "remaining_global_width_nm": 32.51473370047566,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

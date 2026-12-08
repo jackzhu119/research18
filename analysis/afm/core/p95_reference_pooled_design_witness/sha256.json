@@ -1,0 +1,23 @@
+{
+  "round": "R108",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/p95_reference_pooled_design_witness.py": "d1cc3c42f398a5b60dd9591913e79c1d0a20664e949be0395b5e9251a7551a88",
+    "code/theory.md": "b49e2854f3ae48e21f3b7789f771398c8b905cc33168aa69f67b91fbd0beed37",
+    "code/verify_reference_pooled_design_witness.py": "6012dbb5e55d9fb7f280fd02560bc918900234825cff67307d24bc0802a6af66",
+    "run/checkpoint.json": "620a408c66ae08cdd1caa3a96a45a2db98f80291dd7d257ee7d19e5f84013509",
+    "run/design-1-proof.json": "79e82099aab0fa8cd1444d8006f92c58e34a01f12817f8135eac0ab499646af6",
+    "run/design-2-proof.json": "032d9f248bf1dabda5135b5a7a695219acbf211ca8990ac854329f874f2b088a",
+    "run/design-3-proof.json": "56e639b9f687793e95722ec2154271be8eab297e55ee4c6372e667e963f2785a",
+    "run/design-4-proof.json": "132c768ec11716073195660ccc378bba6cf39d2d43b68bf9cb335b47d6edc18a",
+    "run/exposure.json": "0ea07ea96a494a968ef95b6818e528a0b8581a6e1e95e70b638e4a9ef33a5ff8",
+    "run/job.json": "eb0d6c6a158bb5eb944e56e99d3a0ec4c691c5e164914ecace7365ab6b2e83be",
+    "run/protocol.md": "f6d4533720ef25a64280b462093b181f7e160a73b773fb81ea423855bfd49524",
+    "run/query-plan.json": "baac52355dda45d390c89bab101374c0e4b68671259cc6064d2b947c231887ae",
+    "run/results.json": "ebeca37b59121e2541e3fad027fbdfcf11f4cfe2a844706be7452bc304ce32c8",
+    "run/review.md": "bec57669a0c0cedc218386b77c6dfd7652e79197b26061206b31f5cf1297ca81",
+    "run/run.log": "08ac6176753656e640048bbd7474aa0a05f1854d8ab55bad4d30eb92ffa9f880",
+    "run/status.json": "e8487bf7cc7453b5f5322b8fa24eb11bdf1b290a949619310209e9b1e168c9a0",
+    "run/verification.json": "1e0475c1cf2534d755c18aeed30443cc0a09b59f58643d917bdee6a5e9ca457d"
+  }
+}
