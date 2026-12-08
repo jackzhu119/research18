@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/afm-research/core/p95_reference_joint_chord_selection/p95_reference_joint_chord_selection.py", line 288, in <module>
+    main()
+  File "/workspace/afm-research/core/p95_reference_joint_chord_selection/p95_reference_joint_chord_selection.py", line 276, in main
+    run(parent, p98, verified, out, state)
+  File "/workspace/afm-research/core/p95_reference_joint_chord_selection/p95_reference_joint_chord_selection.py", line 226, in run
+    assert decode(o['no_chords_radius_exact_nm']) <= b[0] <= x[0] == g[0] <= x[1] <= b[1]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

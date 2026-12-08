@@ -1,0 +1,307 @@
+{
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "target_P95_exact_nm": [
+    "-11838326436567840711838225636645",
+    "150249478497943342797915984756736"
+  ],
+  "sign_margin_nm": 0.07879113162266242,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "parent_R98_result_sha256": "3c3ebfdb52ea1784f8a7917841a3348c3f701b08f5de6067174ab911bb98a4c2",
+  "parent_R98_verification_sha256": "652683b0e3e5218afc24edef422b23b14dd1947e7e883978cbd8eb9ad19b38e1",
+  "program_sha256": "a08639dfc7289175dbc22b05e1203bf121c685cc42d14e52a74f4ba1f865c9e3",
+  "protocol_sha256": "4b7ee15376c620b3a328239bca3149fac7adbec03c8fcb8df538d012c2f48725",
+  "theory_sha256": "c4c48dae12e4edbfdbc3209b628d38aca3f6e37727fa253e1ce09746d4f6f5d9",
+  "main_LP_reoptimizations": 0,
+  "candidate_MIP_seconds": 8.0,
+  "small_support_LP_seconds": 4.0,
+  "total_budget_seconds": 120.0,
+  "cases": [],
+  "controls": [
+    {
+      "positions_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "3",
+          "8"
+        ],
+        [
+          "5",
+          "8"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "weights_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "budget": 0,
+      "exhaustive": 1,
+      "selected_centers": [],
+      "exhaustive_loss_interval_exact": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "selected_loss_interval_exact": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ]
+    },
+    {
+      "positions_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "3",
+          "8"
+        ],
+        [
+          "5",
+          "8"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "weights_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "budget": 1,
+      "exhaustive": 2,
+      "selected_centers": [
+        1
+      ],
+      "exhaustive_loss_interval_exact": [
+        [
+          "3",
+          "4"
+        ],
+        [
+          "3",
+          "4"
+        ]
+      ],
+      "selected_loss_interval_exact": [
+        [
+          "3",
+          "4"
+        ],
+        [
+          "3",
+          "4"
+        ]
+      ]
+    },
+    {
+      "positions_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "3",
+          "8"
+        ],
+        [
+          "5",
+          "8"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "weights_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "budget": 2,
+      "exhaustive": 1,
+      "selected_centers": [
+        1,
+        2
+      ],
+      "exhaustive_loss_interval_exact": [
+        [
+          "15",
+          "32"
+        ],
+        [
+          "15",
+          "32"
+        ]
+      ],
+      "selected_loss_interval_exact": [
+        [
+          "15",
+          "32"
+        ],
+        [
+          "15",
+          "32"
+        ]
+      ]
+    },
+    {
+      "positions_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "9"
+        ],
+        [
+          "2",
+          "5"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "8",
+          "9"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "weights_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "-1",
+          "2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "budget": 2,
+      "exhaustive": 6,
+      "selected_centers": [
+        2,
+        4
+      ],
+      "exhaustive_loss_interval_exact": [
+        [
+          "12747966945228485",
+          "27021597764222976"
+        ],
+        [
+          "2866",
+          "6075"
+        ]
+      ],
+      "selected_loss_interval_exact": [
+        [
+          "12747966945228485",
+          "27021597764222976"
+        ],
+        [
+          "2866",
+          "6075"
+        ]
+      ]
+    }
+  ],
+  "stage": "controls"
+}

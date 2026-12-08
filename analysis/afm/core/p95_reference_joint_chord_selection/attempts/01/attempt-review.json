@@ -1,0 +1,9 @@
+{
+  "kind": "recoverable_software_assertion",
+  "cause": "The exact aggregate assertion required the upper endpoint for the larger candidate library to be no greater than the old upper endpoint. The old library is a subset, so the order of the upper endpoints is the reverse.",
+  "program_sha256": "a08639dfc7289175dbc22b05e1203bf121c685cc42d14e52a74f4ba1f865c9e3",
+  "checkpoint_sha256": "f9f389d3471d4d10f835755d1d2df2c01e324dc0b044c262762d8da3027c4d24",
+  "run_log_sha256": "775d9cea542f26cefad9657dea4c3bf5d5452117deb6597689127af09d5e3048",
+  "scientific_result_saved": false,
+  "seconds_reserved_from_120_total": 15
+}

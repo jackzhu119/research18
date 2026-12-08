@@ -1,0 +1,11 @@
+{
+  "round": "round-99",
+  "started_at_utc": "2026-12-08T09:28:20+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_joint_chord_selection/p95_reference_joint_chord_selection.py",
+  "state": "completed",
+  "pid": 7546,
+  "identity": "4719964",
+  "result_sha256": "8b730fdf50f40d2507b7952dde409a9da3cb1ec55871b65fbfb5e463e4b95dcd",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T09:28:46+00:00"
+}

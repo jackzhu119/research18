@@ -1,0 +1,23 @@
+{
+  "attempts/01/attempt-review.json": "3650de28d478f80ecf8fa4cf9a9649fe582323db63b702400a0c3dd507cd0d61",
+  "attempts/01/checkpoint.json": "f9f389d3471d4d10f835755d1d2df2c01e324dc0b044c262762d8da3027c4d24",
+  "attempts/01/job.json": "a0b76846ced2a2916f45a4074d6220691b88e54cc68d6aaa4dd56eb63ee53f66",
+  "attempts/01/program-attempt-01.py": "a08639dfc7289175dbc22b05e1203bf121c685cc42d14e52a74f4ba1f865c9e3",
+  "attempts/01/protocol.md": "4b7ee15376c620b3a328239bca3149fac7adbec03c8fcb8df538d012c2f48725",
+  "attempts/01/run.log": "775d9cea542f26cefad9657dea4c3bf5d5452117deb6597689127af09d5e3048",
+  "attempts/01/status.json": "0efcd382f0887cfe22f51cd2bc11b4ace14266716e2e98fdda2690d36440b339",
+  "attempts/01/worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "checkpoint.json": "7ba39986773fdead3b827deffe87097fffab6514a7d3d901cfe63779cde45c1e",
+  "exposure.json": "97f7583eaa42184c622a87040f584a5b3f7c428785194f97334ddfb1a79b061a",
+  "nested_equal_coverage-joint-chord-proof.json": "dc0ba324b7863d56bb8413a98bc296646769a470ee370579463670b6d100b06e",
+  "p95_reference_joint_chord_selection.py": "8f619ffceaa20ff0c697636e330ba0d0fdabcb55db54157f8a9a142490751fca",
+  "protocol.md": "4b7ee15376c620b3a328239bca3149fac7adbec03c8fcb8df538d012c2f48725",
+  "restricted_dual_support-joint-chord-proof.json": "5ace696bdc5b8f7f0f78a06728cf11893455839da46e520758eaa87ae47e5374",
+  "results.json": "8b730fdf50f40d2507b7952dde409a9da3cb1ec55871b65fbfb5e463e4b95dcd",
+  "review.md": "5ab0adaf87d1a6fe743ba367c9a9048d282ea641b8dc35d6313f5301fa8bcecd",
+  "run.log": "0d7324926e8a71be63815453c889c4b1c01eeda8ccd424049f1c1d9535433a64",
+  "status.json": "31750aa87e0f2ad174520a91fa958e959120adb66d146d0fe791a523aba6308f",
+  "theory.md": "c4c48dae12e4edbfdbc3209b628d38aca3f6e37727fa253e1ce09746d4f6f5d9",
+  "verification.json": "e86061b782863f51e95bc9f09325cc15eed7d8df00e67c0c7717bf90cc0584f0",
+  "verify_reference_joint_chord_selection.py": "adb7940896e8f0404c070883b48ca01490e87bda7ec7713a94d307d142917e72"
+}
