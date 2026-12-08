@@ -1,0 +1,130 @@
+{
+  "result_sha256": "c6ec862615d60d856c1c19a13b2bf505bd9ce614952432b846aea8e34afda172",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_status": "completed",
+  "program_sha256": "bb07c214cc20fd8c1be7ac473edf1daf243e650acb9561f686e1fa4b0937d4c8",
+  "protocol_sha256": "6c507294bdb026d5158d0eef35a18ca9037b9300652fd32bbb3669456ee9b0a3",
+  "theory_sha256": "4aebbf1ccbb3f8c439abd92b1a8b61d5dce7b453b4ef434f2c8b8cf00d5a6d29",
+  "checkpoint_sha256": "647c32ee31ece2d9d482927be25e1507dd4b8ee2c2fc096066c361b79eaaf935",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 7.124470604991075,
+  "verification_implementation_sha256": "41e53acd86abfa9cfb48ad6d3085ff8a878454633e47815baf4291ccf90f0a0f",
+  "proof_files_sha256": {
+    "query-plan.json": "999adc027db754cdef881223f501a70f825f802a6ba76623d5d62f85c5d63ac1",
+    "support-R90_reoptimized-0015.json": "581cf891141c7e1a30a514f829afe9b1cc6eaec5112e50359e128c06c3f61646",
+    "support-R90_reoptimized-0064.json": "c982876ee747cdff6097e493fa74c139fe2f5a2f3768fc0fac3f08fb4c8818d8",
+    "support-R90_reoptimized-0115.json": "7c5c4a00b48986776d029a2f0dc4e12b95c9684a7cbe2c772ef5dcc742b9e241",
+    "support-R90_reoptimized-0250.json": "b4380ce8538c6c4f1ca9dfa01bea5f3948d83cf09a20910783cf520876ead8cf",
+    "support-R90_reoptimized-0253.json": "582409d3933c7621ce6d563c710767741ddba71017c4b1871b8bedf180c87f09",
+    "support-R90_reoptimized-0394.json": "6e43e24f9c7352306938aeab2873d21c4000058b1cf05bed2dd3d5037b15de56",
+    "support-R90_reoptimized-0610.json": "522c1a7fa0decef64b79ccbb00326ac3420a8defe620dfa8e719c367018ef45a",
+    "support-R90_reoptimized-0648.json": "477a6a4c028e5c736e356821216c083ebac79bd70db6966b2605882f645b495a",
+    "support-R90_reoptimized-0657.json": "c41de842a479f85cbc487fee91bce4f47238794d8a36f32875cbeb1f35be38fe",
+    "support-R90_reoptimized-0660.json": "44bcd7f0cb6926bc504deae8bc69a0c92867b649fad7c179f0fdc417057cf629",
+    "support-R90_reoptimized-0748.json": "2204779551f89c3708ef386f4952eac42bb04b9a1c0b6883702fd2e283a08e35",
+    "support-R90_reoptimized-0756.json": "b102a37945683f7f7fabadd392665234fd7e7a60c9040542c8f3bc51bf25edbf",
+    "support-R90_reoptimized-0759.json": "3c8943b32317db1c4117e4667a42ae32350552ee3f4905ab78955fa535758fd6",
+    "support-R90_reoptimized-0976.json": "67bf7fb5d8fc690095615f39ebff5f8ea86e8d2b6dd2cb22c06edbab8b636732",
+    "support-R90_reoptimized-1002.json": "a6ac0771a3e9a539a859465171687fa0e7d68f9ef7d154952e64028dfa79c621",
+    "support-R90_reoptimized-1045.json": "b5d1e92b4cad17e113b8048050b776117d27f34ebeae558db70bb4c26eded0c0",
+    "support-R89_transported-0070.json": "6a0a5cee608215c9325d9802a47a221aaea03e792432141dc387463ea3383df9",
+    "support-R89_transported-0811.json": "be397145974d52c25924373ed394d14086e45e90fee82043a6bac29142ee40e5",
+    "support-R90_reoptimized-1096.json": "d0cfa5604542abb6bfdcbcfc230e7eea4581fb2ccfe93194c52c24d38407d392",
+    "support-R90_reoptimized-1231.json": "759454d8b2e28634ac25fa394d6dd00d83b884b4228c263c6d0c807a2c12421e",
+    "support-R90_reoptimized-1240.json": "0093baaaa48a2b406e4d678ec586adde0c26fa381f379988d9ead5f20c909b74"
+  },
+  "proof_artifacts": 22,
+  "archive_LPs_replayed": 94,
+  "archive_original_rows": 14362,
+  "archive_original_positions": 5118,
+  "new_support_LPs_replayed": 21,
+  "new_support_rows_replayed": 3286,
+  "new_support_positions_replayed": 1143,
+  "improving_witness_updates_replayed": 41,
+  "charged_slots": {
+    "feasible_witness_replay": 21,
+    "line_segment_repair": 18
+  },
+  "initial_counts": {
+    "feasible_witness_replay": {
+      "R89_transported": {
+        "excluded": 1269,
+        "attained": 0,
+        "unresolved": 6
+      },
+      "R90_reoptimized": {
+        "excluded": 1246,
+        "attained": 0,
+        "unresolved": 29
+      }
+    },
+    "line_segment_repair": {
+      "R89_transported": {
+        "excluded": 1270,
+        "attained": 0,
+        "unresolved": 5
+      },
+      "R90_reoptimized": {
+        "excluded": 1249,
+        "attained": 0,
+        "unresolved": 26
+      }
+    }
+  },
+  "counts": {
+    "feasible_witness_replay": {
+      "R89_transported": {
+        "excluded": 1275,
+        "attained": 0,
+        "unresolved": 0
+      },
+      "R90_reoptimized": {
+        "excluded": 1275,
+        "attained": 0,
+        "unresolved": 0
+      }
+    },
+    "line_segment_repair": {
+      "R89_transported": {
+        "excluded": 1275,
+        "attained": 0,
+        "unresolved": 0
+      },
+      "R90_reoptimized": {
+        "excluded": 1275,
+        "attained": 0,
+        "unresolved": 0
+      }
+    }
+  },
+  "optimistic_upper_nm": {
+    "feasible_witness_replay": {
+      "R89_transported": 47.9539221665105,
+      "R90_reoptimized": 52.73529203334516
+    },
+    "line_segment_repair": {
+      "R89_transported": 51.708362729817516,
+      "R90_reoptimized": 52.73529203334516
+    }
+  },
+  "all_two_exchange_layouts_excluded": 3251250,
+  "inherited_pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

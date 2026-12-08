@@ -1,0 +1,11 @@
+{
+  "round": "round-112",
+  "started_at_utc": "2026-12-08T22:19:26+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_pending_additions/p95_reference_pending_additions.py",
+  "state": "completed",
+  "pid": 13014,
+  "identity": "9346493",
+  "result_sha256": "c6ec862615d60d856c1c19a13b2bf505bd9ce614952432b846aea8e34afda172",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T22:19:34+00:00"
+}

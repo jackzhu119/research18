@@ -1,0 +1,5241 @@
+{
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "target_P95_exact_nm": [
+    "-11838326436567840711838225636645",
+    "150249478497943342797915984756736"
+  ],
+  "midpoint_radius_exact_nm": [
+    "209392704498576081661649737591349418905919421337891909516118258942804146695970428206181217100462466164560084530245595016728459259285608684923303657746603501590279569538940880249341138301885109983",
+    "3869063164557997489372317296513978432917509113076570583338995936710886874082969662735155580838367469140725548790474677663956510141050859339371827290107416579759591013442576882807603200000000000"
+  ],
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "original_reference_indices": [
+    0,
+    1,
+    9,
+    135,
+    174,
+    306,
+    339,
+    345,
+    346,
+    351,
+    355,
+    360,
+    361,
+    366,
+    367,
+    372,
+    376,
+    381,
+    382,
+    387,
+    388,
+    393,
+    397,
+    402,
+    403,
+    408,
+    409,
+    414,
+    415,
+    423,
+    427,
+    429,
+    433,
+    435,
+    442,
+    444,
+    448,
+    450,
+    454,
+    456,
+    463,
+    465,
+    469,
+    471,
+    475,
+    477,
+    484,
+    486,
+    490,
+    496,
+    498,
+    502,
+    504,
+    508,
+    510,
+    514,
+    516,
+    520,
+    522,
+    529,
+    531,
+    535,
+    537,
+    541,
+    543,
+    550,
+    552,
+    556,
+    558,
+    564,
+    571,
+    573,
+    577,
+    583,
+    585,
+    589,
+    594,
+    595,
+    600,
+    601,
+    606,
+    607,
+    615,
+    616,
+    621,
+    627,
+    628,
+    636,
+    637,
+    642,
+    643,
+    648,
+    649,
+    657,
+    658,
+    663,
+    664,
+    669,
+    670,
+    676,
+    681,
+    682,
+    687,
+    688,
+    693,
+    694,
+    696,
+    697,
+    698,
+    699,
+    700,
+    701
+  ],
+  "R111_result_sha256": "32116cd58b42f6c2e06ecb2fab2a9282718df09ea54427bc45bf0c2a32f68bc5",
+  "R111_verification_sha256": "579aa6c3d752a0dfadfd1d9324ca66ead32b481d44c144dd3216d4404445c99b",
+  "program_sha256": "bb07c214cc20fd8c1be7ac473edf1daf243e650acb9561f686e1fa4b0937d4c8",
+  "protocol_sha256": "6c507294bdb026d5158d0eef35a18ca9037b9300652fd32bbb3669456ee9b0a3",
+  "theory_sha256": "4aebbf1ccbb3f8c439abd92b1a8b61d5dce7b453b4ef434f2c8b8cf00d5a6d29",
+  "selected_total_chords": 51,
+  "augmented_constraint_count": 53,
+  "total_seconds": 120.0,
+  "per_LP_seconds": 4.0,
+  "reserve_seconds": 16.0,
+  "queries": [
+    {
+      "plan_index": 1,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 15,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay"
+      ],
+      "file": "support-R90_reoptimized-0015.json",
+      "sha256": "581cf891141c7e1a30a514f829afe9b1cc6eaec5112e50359e128c06c3f61646",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 3,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 64,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0064.json",
+      "sha256": "c982876ee747cdff6097e493fa74c139fe2f5a2f3768fc0fac3f08fb4c8818d8",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 5,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 115,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0115.json",
+      "sha256": "7c5c4a00b48986776d029a2f0dc4e12b95c9684a7cbe2c772ef5dcc742b9e241",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 6,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 250,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0250.json",
+      "sha256": "b4380ce8538c6c4f1ca9dfa01bea5f3948d83cf09a20910783cf520876ead8cf",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 7,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 253,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0253.json",
+      "sha256": "582409d3933c7621ce6d563c710767741ddba71017c4b1871b8bedf180c87f09",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 10,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 394,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0394.json",
+      "sha256": "6e43e24f9c7352306938aeab2873d21c4000058b1cf05bed2dd3d5037b15de56",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 11,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 610,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0610.json",
+      "sha256": "522c1a7fa0decef64b79ccbb00326ac3420a8defe620dfa8e719c367018ef45a",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 12,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 648,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0648.json",
+      "sha256": "477a6a4c028e5c736e356821216c083ebac79bd70db6966b2605882f645b495a",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 13,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 657,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0657.json",
+      "sha256": "c41de842a479f85cbc487fee91bce4f47238794d8a36f32875cbeb1f35be38fe",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 14,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 660,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0660.json",
+      "sha256": "44bcd7f0cb6926bc504deae8bc69a0c92867b649fad7c179f0fdc417057cf629",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 15,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 748,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0748.json",
+      "sha256": "2204779551f89c3708ef386f4952eac42bb04b9a1c0b6883702fd2e283a08e35",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 16,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 756,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0756.json",
+      "sha256": "b102a37945683f7f7fabadd392665234fd7e7a60c9040542c8f3bc51bf25edbf",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 17,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 759,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0759.json",
+      "sha256": "3c8943b32317db1c4117e4667a42ae32350552ee3f4905ab78955fa535758fd6",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 20,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 976,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-0976.json",
+      "sha256": "67bf7fb5d8fc690095615f39ebff5f8ea86e8d2b6dd2cb22c06edbab8b636732",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 22,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 1002,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-1002.json",
+      "sha256": "a6ac0771a3e9a539a859465171687fa0e7d68f9ef7d154952e64028dfa79c621",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 23,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 1045,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay"
+      ],
+      "file": "support-R90_reoptimized-1045.json",
+      "sha256": "b5d1e92b4cad17e113b8048050b776117d27f34ebeae558db70bb4c26eded0c0",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 24,
+      "certificate": "R89_transported",
+      "original_design_id": 70,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay"
+      ],
+      "file": "support-R89_transported-0070.json",
+      "sha256": "6a0a5cee608215c9325d9802a47a221aaea03e792432141dc387463ea3383df9",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 27,
+      "certificate": "R89_transported",
+      "original_design_id": 811,
+      "track": 0,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R89_transported-0811.json",
+      "sha256": "be397145974d52c25924373ed394d14086e45e90fee82043a6bac29142ee40e5",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 30,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 1096,
+      "track": 1,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-1096.json",
+      "sha256": "d0cfa5604542abb6bfdcbcfc230e7eea4581fb2ccfe93194c52c24d38407d392",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 31,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 1231,
+      "track": 1,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-1231.json",
+      "sha256": "759454d8b2e28634ac25fa394d6dd00d83b884b4228c263c6d0c807a2c12421e",
+      "solver_status": 0
+    },
+    {
+      "plan_index": 33,
+      "certificate": "R90_reoptimized",
+      "original_design_id": 1240,
+      "track": 1,
+      "charged_methods": [
+        "feasible_witness_replay",
+        "line_segment_repair"
+      ],
+      "file": "support-R90_reoptimized-1240.json",
+      "sha256": "0093baaaa48a2b406e4d678ec586adde0c26fa381f379988d9ead5f20c909b74",
+      "solver_status": 0
+    }
+  ],
+  "new_independent_calibrations": 0,
+  "raw_rasters_rescored": 0,
+  "controls": {
+    "zero_anchor_step_exact": [
+      "15",
+      "32"
+    ],
+    "restored_support_exact": [
+      "15",
+      "32"
+    ],
+    "unrepaired_lower_exact": [
+      "1",
+      "4"
+    ],
+    "boundary_cases": [
+      "attained",
+      "excluded"
+    ]
+  },
+  "original_frontier": {
+    "file": "verified-pending-additions.json",
+    "sha256": "47e94fd23ffbe1a7e8fa1ead6f13b906210d2cf17d5a1fc40e18a717291ece35",
+    "unresolved": 35
+  },
+  "archived_LPs": 94,
+  "R111_support_artifacts": {
+    "R89_transported-support-01.json": "b7410f6ff656516d169af044200f5caa89862e397d04473625a926b5acb64f9b",
+    "R90_reoptimized-support-01.json": "98ff76488d56300a8d729fdb2b3379af7cf7bd20da123f196a3a58b8201c401d",
+    "R89_transported-support-02.json": "fe1ef1baee14065fa7685a8412a1af3408a8e88a89da07e3b1b7eeb77092a7c6",
+    "R90_reoptimized-support-02.json": "0915b333680c41a9f097e7eb9ed96187ed94b9a3f12f4d86bf276fec9ffaf216",
+    "R89_transported-support-03.json": "3fb53bb26ca7fca56c98a1e819e154b160f7f6d155857fbfd2518e6626a6b7e4",
+    "R90_reoptimized-support-03.json": "c9e955ab3e555f75dedf1fe7be44c63a1a1eaaf23a95afcba187b57b41240311",
+    "R89_transported-support-04.json": "6b38675d4da33cdbd7bc16cd081e803ea9e4b75f4cee86aeb4ab6e63648c295b",
+    "R90_reoptimized-support-04.json": "e64dc0ee79cdaefcbb1c5149594d5eb8f07213e44adf265f10ac9241c71bc08a",
+    "R89_transported-support-05.json": "9db16efeba49413a0765b9e224e15cc1430c69ef5575b468acbef22b240a5fae",
+    "R90_reoptimized-support-05.json": "a2e0eb2a067eedeac90cd65abbfeb54404e067e2f27903d28ab1797902763fe6",
+    "R89_transported-support-06.json": "3c03416d072988824186015bbeb2807053bf9fa79aab602ef147432d185404a5",
+    "R90_reoptimized-support-06.json": "0ed1bacc254ddb5395d962ef249218fc7650dc8ec1ceaaab78b9436abf72e751",
+    "R89_transported-support-07.json": "c3be775a4449afffbcfe904fec83225f8cd495f489b017f5bfb836583c20c6df",
+    "R90_reoptimized-support-07.json": "61c88fe253f490bcc13d69f133726df02c2ad2594312e5e902f81c83ab82db83",
+    "R89_transported-support-08.json": "a618482a436c219638249b9b5b6c4f1d54b4e5cc421c1230202fbfdbfc0e9384",
+    "R90_reoptimized-support-08.json": "a930707dcb58df2c496c4936bf43c8e9056d62172b05e8dcd8b4d106f4e2945e",
+    "R89_transported-support-09.json": "feed522f9b80c934f5efab82ec7dc86bd37bcb29628d58e62c447b5f07cf3fa5",
+    "R90_reoptimized-support-09.json": "c6c658dd2f7b2e165b6c3238798926e99981b4116e7c5e922bab39baf016bb65",
+    "R89_transported-support-10.json": "3c83c661f958554feab4d2c093d571cf1d0d0100e046da8f822e70e5a5012600",
+    "R90_reoptimized-support-10.json": "5702fc22059779b3906642643fa4c6b4dcefc939dc00393b27f40b4e5ff2e359",
+    "R89_transported-support-11.json": "1a707a5a5036667bbba219d7a51aecd59a3d98d13e60439c9931056386315488",
+    "R90_reoptimized-support-11.json": "f1742c8bcf5903edfb324584bf3e88ad40614b15f00c67a93db801ed326951f2",
+    "R89_transported-support-12.json": "afd0fe4e54ad167e3a1062f7ee2683f58c48358b345c32bbc97984f6db59d5ae",
+    "R90_reoptimized-support-12.json": "9986ce5e431a76a27acc6f5f2c31ad7320409bc53fa36fc0b1650fc4add4d3dd"
+  },
+  "original_ancestor_support_artifacts": {
+    "round-108/design-1-proof.json": "79e82099aab0fa8cd1444d8006f92c58e34a01f12817f8135eac0ab499646af6",
+    "round-108/design-2-proof.json": "032d9f248bf1dabda5135b5a7a695219acbf211ca8990ac854329f874f2b088a",
+    "round-108/design-3-proof.json": "56e639b9f687793e95722ec2154271be8eab297e55ee4c6372e667e963f2785a",
+    "round-108/design-4-proof.json": "132c768ec11716073195660ccc378bba6cf39d2d43b68bf9cb335b47d6edc18a",
+    "round-109/support-01.json": "84585c36ba98deb80b87f4bb3531183f29ddb1b92b5e21f3fb9d4a820178625a",
+    "round-109/support-02.json": "99e31470a3c40cfd77746182756f6341682966cb386426cd41b9777579c60885",
+    "round-109/support-03.json": "03a6c0ba163d38e757b83bb5ef600105dbdc8dfc992aa5a4f977449ae447654a",
+    "round-109/support-04.json": "2731808fcb967900574ddd0f88014e215e3704f1f3efd41eec39694c5997f7c7",
+    "round-109/support-05.json": "23a8218d2785ec75c2d474033907f07828c1916e6ff477ff078c3cb407f53827",
+    "round-109/support-06.json": "c335a75c7a5dacfc58157d6c3b8bfde5cd4d9aad713e5e142041e0530f44bb9a",
+    "round-109/support-07.json": "7aebeb4139326dfd0aa92206e20a31a9a9496f8e4e4031bff9d86094f6b90902",
+    "round-109/support-08.json": "6f344c304f07a85e1c5f22dad85c461a28dd0b943882260818831dec224eb65d",
+    "round-109/support-09.json": "113f5c5bda2927aad839fe5d131bd1bcb0f3e58d344ac2c7836e65db28749e51",
+    "round-109/support-10.json": "c9e95371f90f3884417d84329c6f8ccd5b46b2a602cc305ea9b3c42be01f38df",
+    "round-109/support-11.json": "62557bd4dbe040ef0e4efc335235c68a7f5f8de78d02cf6931e3bd16f3be9aaf",
+    "round-109/support-12.json": "7cfe27df159e2f2cc92f23cb1e4848d5bdf3bc0f10c63468d4374968902af309",
+    "round-109/support-13.json": "5566a1fe980e906d17eaa286278286bb775a62ad973138f701c2dd9f8ac9ce55",
+    "round-109/support-14.json": "52a145adc8d2ba458d46b8e08f6175336fabe6cc541377f0ac54334ff2f7f7c8",
+    "round-109/support-15.json": "c3999033699d200dee5bdde0d9accdf0f64827927750e7d21446ba6cd5728d44",
+    "round-109/support-16.json": "27691328e90dae6ad21fd3ee83cf75c0744c62a0831118111b1b7eecff4a8d84",
+    "round-109/support-17.json": "aef897752385c4845549569e71732ef48ec66b37187918da920dda6d8c787635",
+    "round-109/support-18.json": "7ee065af6bceafc32dbc9ef5636fe67bd9f2e0cf5888e1bf239e4dd15b27a123",
+    "round-109/support-19.json": "ffe94e3118a8066ceb38e57607a8e8d95e41e13abad8c11022fb95dc659aa6be",
+    "round-109/support-20.json": "98350158573545581934e8df04a17f45c21bc654d539122db3e418e6e98bfbc8",
+    "round-109/support-21.json": "45af0c3830a01f750fa7b3f021788292ea49ad129e7226c3b2282d380dd1fff7",
+    "round-109/support-22.json": "53b939e06d189bdc3018609b5048e65eab8b14c62db1949db1da1be7a32f7f5c",
+    "round-109/support-23.json": "d4558421cf054d7334248ab2210a29479c6a8396f28d86d231d17c6f3ed1397c",
+    "round-109/support-24.json": "bad5407a2b4036c4d42442b83107558c54960b09bf0500ea5428e2d321271561",
+    "round-109/support-25.json": "69256ccf4ee678d340664dd7b82d40b533ee24d3ad2ef118344c9307e2219e7d",
+    "round-109/support-26.json": "941db7e999b4375a37d6051bea295c737dce2dff7e97c3e0afaea083b188ea4a",
+    "round-109/support-27.json": "9f89b74fd0d4674b2cf3fed72d406b5d43b7f0e814bd5747c58a2936761a7c22",
+    "round-109/support-28.json": "3ed26da53fe0aad338a114a6f7a5a4c48f1b89787f0378fca99bce4f8ec589ef",
+    "round-109/support-29.json": "f38e8de2d30df0b1c57ac821842435bad1f71e64c33ad05e394e7bb77dd0dc69",
+    "round-109/support-30.json": "1d4d290a24b9bf60aa838e76ec7333fb19cc35050f8b6b73302e36315eb8249f",
+    "round-109/support-31.json": "5763314267123c0411535b3f60bb023f5faf940449e5668455a9a5ed35a98f18",
+    "round-109/support-32.json": "f3c9aca19019c49e9ae323374af9cb7be73936a1b05d179028a7b94177f9551d",
+    "round-109/support-33.json": "0f479365ecba2f19914a3edc0626f2126246bc4985938c933d3f84019041b339",
+    "round-109/support-34.json": "b5d43458b00844ebba5e61fac6e2e96fe23547f379fd8c00d93121a16826393a",
+    "round-109/support-35.json": "6cc7c8b1c369d1141ed65ad5779e2b9e01a166f73df311d8a6b4987087aca4de",
+    "round-109/support-36.json": "818d6748d78e88dcf0a484148e2e08ef0824eb3f28a3765993a96748e03ffd78",
+    "round-109/support-37.json": "4713cc84bbc20baee8739a13d4afbeb9eaa21c1e05efd4e7b83f18c15c8073db",
+    "round-109/support-38.json": "4b5898adb37145bd8bf48251baef215780e0447c96fe94c7f80e40f644fb4d36",
+    "round-109/support-39.json": "644a818d023232a858dceea397af93b534c90a990adf20745329703b3c316454",
+    "round-109/support-40.json": "dc155f45f3af8c02cbe747f899602f10f55a76b9fc7980cff60a00ed4ae85493",
+    "round-109/support-41.json": "d80efe64e3b5874aa3546041500cb8e2c3ffc4e2b70294a665347a13cd29cbc8",
+    "round-109/support-42.json": "3ea498e81d4bb0c92ec3d9bf51805337ee7d48e2cbf93188d4beba764a67c46e",
+    "round-109/support-43.json": "23ec7e0b3218f02ffb4775e16c4ab097c01460b02066ac4d067d4ca2d5e770b2",
+    "round-109/support-44.json": "7df7002afad714011f72bb33e8c41cc015e019651877831dc0cb99d21b177f88",
+    "round-109/support-45.json": "0ef7631d122cde96f47b38f6535a98c3b8237df22e5bcc12abccd6963400230b",
+    "round-109/support-46.json": "a10da5e6b3e3bebff22166b90084919c013cc476af9dbbcae41a45976e6bbe11",
+    "round-109/support-47.json": "6d5bceefefc08d90fd31ac587efd4136df32b720a2a9b6bbe6bef7350187688d",
+    "round-109/support-48.json": "d309bd7ed322d9357b462f023c264f9ad436d37b781eeada4de994a6a2487637",
+    "round-109/support-49.json": "1b2e4b048ea077fd65f03393143ae65f7986d491209f2b2f570758203ab940cb",
+    "round-109/support-50.json": "c652e8e6a692bb131690f2f46dcbae35412a5d1a086ae4850bdf9aef9792408e",
+    "round-109/support-51.json": "91606c21dcaba62a18412dff746508b6ce73de09aad93011ada0f7eb3fbbce38",
+    "round-109/support-52.json": "43986908124612b46a48446fb1664c21e84dfa96a833bc3aeee45da5f9e45217",
+    "round-109/support-53.json": "7f36890b5e34ef5f5caec0d9076ec8d90c89932b0fc6596b656ba5564100e02e",
+    "round-109/support-54.json": "3870d46258437517449ea36a542546ae55eac101c6bdba19a65bb65cf299cf7d",
+    "round-109/support-55.json": "6bc08c26d4d60196069468b28b7c91b94c33a543ab735e34043b26609850c0ec",
+    "round-109/support-56.json": "73a83e5d50200d13a0427d8863dab25bfb5236a1e82fc974eb800e8513198a06",
+    "round-109/support-57.json": "64c1562f5efe7ee8ed130c448618cb541c6f046b86632437ceab679e36858b33",
+    "round-109/support-58.json": "ed87db738d078248159adc4f620ef95abb4c314b6175d49f68a25cbab4f0bcc1",
+    "round-109/support-59.json": "739d8b73e32fc30279fbc377bd508ab67ed0865b25cc0860476b72ffe42e7870",
+    "round-110/track-0-center-648.json": "0c8142c1cf477abc734c79f9f443e3f3d0cb37ccdf956c846334b70e53a55e1d",
+    "round-110/track-0-center-657.json": "4838fb49b3d7810e4b55ffa1854096bb92c62686672b0a26280e26018848b417",
+    "round-110/track-0-center-687.json": "a440d9aa165a15952ba19d6097d55d0f0221c9f59fe8c897c3434499751a3c70"
+  },
+  "query_plan": {
+    "file": "query-plan.json",
+    "sha256": "999adc027db754cdef881223f501a70f825f802a6ba76623d5d62f85c5d63ac1"
+  },
+  "initial_arms": {
+    "feasible_witness_replay": {
+      "R89_transported": {
+        "counts": {
+          "excluded": 1269,
+          "attained": 0,
+          "unresolved": 6
+        },
+        "all_augmented_layouts_radius_upper_exact_nm": [
+          "47095057149736697538955595905475937734908501055841773281381332670133125556834268710169720367185357800630994259666639856315479721670429705871044643398785200251331022313",
+          "863473056384414825189943929276816935285407061719637065136766890078399819248094495165471957944384675479242340217263442592374732966690557811442631070070079488000000000"
+        ],
+        "confirmed_two_exchange_designs_excluded": 1617975,
+        "frontier": [
+          {
+            "id": 70,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 693,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "8942199109621311794974581251223093904856687",
+                "24791459677891512113655988807224775381679603712"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "356923357424625664730972098673286920918767387",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 696,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "8942199109621311794974581251223093904856687",
+                "24791459677891512113655988807224775381679603712"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "356923357424625664730972098673286920918767387",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 811,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 848,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 851,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          }
+        ]
+      },
+      "R90_reoptimized": {
+        "counts": {
+          "excluded": 1246,
+          "attained": 0,
+          "unresolved": 29
+        },
+        "all_augmented_layouts_radius_upper_exact_nm": [
+          "4248088207324531045494842875829317059369126781701137074951565718385981800062635485369845091484801375916192699297419809642318133541851805533795705826156015049",
+          "77147926116807863683136043345221666202952751558685081904203135692045011615137943080267456286169540774459428489030924605734851731038455140303503360000000000"
+        ],
+        "confirmed_two_exchange_designs_excluded": 1588650,
+        "frontier": [
+          {
+            "id": 15,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 19,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 64,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 68,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 115,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 250,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 253,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 254,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 261,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 394,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "428125941375683217345607612618490176759",
+                "1861884545930821017218026274270011006648320"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "6999331362354232791709691650405523711107",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 610,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 648,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 657,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 660,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 748,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 756,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 759,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 787,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 790,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 976,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 979,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1002,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "428125941375683217345607612618490176759",
+                "1861884545930821017218026274270011006648320"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "6999331362354232791709691650405523711107",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1045,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "428125941375683217345607612618490176759",
+                "1861884545930821017218026274270011006648320"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "6999331362354232791709691650405523711107",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1096,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1231,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "1821010273509452650789033486809507923",
+                "5541323053365538741720316292470270853120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "43335874588612407666592241054049735293",
+                "77578522747117542384084428094583791943680"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1239,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "1821010273509452650789033486809507923",
+                "5541323053365538741720316292470270853120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "43335874588612407666592241054049735293",
+                "77578522747117542384084428094583791943680"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1240,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1246,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1275,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          }
+        ]
+      }
+    },
+    "line_segment_repair": {
+      "R89_transported": {
+        "counts": {
+          "excluded": 1270,
+          "attained": 0,
+          "unresolved": 5
+        },
+        "all_augmented_layouts_radius_upper_exact_nm": [
+          "47095057149736697538955595905475937734908501055841773281381332670133125556834268710169720367185357800630994259666639856315479721670429705871044643398785200251331022313",
+          "863473056384414825189943929276816935285407061719637065136766890078399819248094495165471957944384675479242340217263442592374732966690557811442631070070079488000000000"
+        ],
+        "confirmed_two_exchange_designs_excluded": 1619250,
+        "frontier": [
+          {
+            "id": 70,
+            "modified_support_exact": [
+              [
+                "1594656376578828244892751293551198419616225525",
+                "9453495574586009178698568936988701866683690647552"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "242576773627586231877675006686389329910438756876843783582025",
+                "491483511077223433782106094706770092996051218863122287882665984"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": "zero",
+              "sign": 1,
+              "alpha_exact": [
+                "324415141988962024",
+                "516536316984986897"
+              ],
+              "source": [
+                "R108-R110:0",
+                31
+              ],
+              "support_exact": [
+                "1594656376578828244892751293551198419616225525",
+                "9453495574586009178698568936988701866683690647552"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 693,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "8942199109621311794974581251223093904856687",
+                "24791459677891512113655988807224775381679603712"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "356923357424625664730972098673286920918767387",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 696,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "8942199109621311794974581251223093904856687",
+                "24791459677891512113655988807224775381679603712"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "356923357424625664730972098673286920918767387",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 811,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 848,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 851,
+            "modified_support_exact": [
+              [
+                "4611819646700071126324495620233772710745263",
+                "32239870695163294942878782551284958183594917888"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "213901041907925975095027550476417627575533162101243328483",
+                "457128593937018503553202554115521531115358393756043505041408"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          }
+        ]
+      },
+      "R90_reoptimized": {
+        "counts": {
+          "excluded": 1249,
+          "attained": 0,
+          "unresolved": 26
+        },
+        "all_augmented_layouts_radius_upper_exact_nm": [
+          "4248088207324531045494842875829317059369126781701137074951565718385981800062635485369845091484801375916192699297419809642318133541851805533795705826156015049",
+          "77147926116807863683136043345221666202952751558685081904203135692045011615137943080267456286169540774459428489030924605734851731038455140303503360000000000"
+        ],
+        "confirmed_two_exchange_designs_excluded": 1592475,
+        "frontier": [
+          {
+            "id": 15,
+            "modified_support_exact": [
+              [
+                "529722462030808136830137846819399915",
+                "3382568766416453059651029861192320417792"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "241512873128641148043138937904702259081514655019395",
+                "469825828447721414304390229070054486749210110263820288"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": "zero",
+              "sign": 1,
+              "alpha_exact": [
+                "20417736209095512",
+                "27061602753322987"
+              ],
+              "source": [
+                "R108-R110:0",
+                40
+              ],
+              "support_exact": [
+                "529722462030808136830137846819399915",
+                "3382568766416453059651029861192320417792"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 19,
+            "modified_support_exact": [
+              [
+                "529722462030808136830137846819399915",
+                "3382568766416453059651029861192320417792"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "241512873128641148043138937904702259081514655019395",
+                "469825828447721414304390229070054486749210110263820288"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": "zero",
+              "sign": 1,
+              "alpha_exact": [
+                "20417736209095512",
+                "27061602753322987"
+              ],
+              "source": [
+                "R108-R110:0",
+                40
+              ],
+              "support_exact": [
+                "529722462030808136830137846819399915",
+                "3382568766416453059651029861192320417792"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 64,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 68,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 115,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 250,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 253,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 254,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 261,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 394,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "428125941375683217345607612618490176759",
+                "1861884545930821017218026274270011006648320"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "6999331362354232791709691650405523711107",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 610,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 648,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 657,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 660,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 748,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 756,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 759,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 787,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 790,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 976,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 979,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1002,
+            "modified_support_exact": [
+              [
+                "487580725945582090004699",
+                "4535823562063328488464580608"
+              ],
+              [
+                "428125941375683217345607612618490176759",
+                "1861884545930821017218026274270011006648320"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "7119483483696590228620339776662670239",
+                "15312706511442910111602020338457817120768"
+              ],
+              [
+                "6999331362354232791709691650405523711107",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1045,
+            "modified_support_exact": [
+              [
+                "109451919610567346624392486829593781437",
+                "653342144488221759781228741117223267991552"
+              ],
+              [
+                "428125941375683217345607612618490176759",
+                "1861884545930821017218026274270011006648320"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "1157900328874775839737425409638626065525332053834567",
+                "2205649398221717580881354325227167925371112289145454592"
+              ],
+              [
+                "6999331362354232791709691650405523711107",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": "all_constraints",
+              "sign": 1,
+              "alpha_exact": [
+                "129636420375216",
+                "216060700625341"
+              ],
+              "source": [
+                "R108-R110:0",
+                39
+              ],
+              "support_exact": [
+                "109451919610567346624392486829593781437",
+                "653342144488221759781228741117223267991552"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 1096,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1231,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "1821010273509452650789033486809507923",
+                "5541323053365538741720316292470270853120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "43335874588612407666592241054049735293",
+                "77578522747117542384084428094583791943680"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1239,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "1821010273509452650789033486809507923",
+                "5541323053365538741720316292470270853120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "43335874588612407666592241054049735293",
+                "77578522747117542384084428094583791943680"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1240,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1246,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          },
+          {
+            "id": 1275,
+            "modified_support_exact": [
+              [
+                "13496584657518993045552013",
+                "55851827432867096427403149312"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "31124697620649167168516456319775408997",
+                "65993511534737317696429638524041017950208"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "unresolved",
+            "lower_witness": null,
+            "source_LP": null
+          }
+        ]
+      }
+    }
+  },
+  "stopped_for_time_budget": false,
+  "comparison": {
+    "feasible_witness_replay": {
+      "R89_transported": {
+        "counts": {
+          "excluded": 1275,
+          "attained": 0,
+          "unresolved": 0
+        },
+        "all_augmented_layouts_radius_upper_exact_nm": [
+          "1219953548207187186428220703001459363885210224492951189049875716862577902949221620754976876258552421883673835450772499976543069622058104972551343870191382539647506150653",
+          "25440120288203746185351923953321737429472816594766435270657903057667440389832235109038229631663949106385401797254711398294214811561087419740894765820432875520000000000"
+        ],
+        "confirmed_two_exchange_designs_excluded": 1625625,
+        "frontier": [
+          {
+            "id": 70,
+            "modified_support_exact": [
+              [
+                "5575721596429469387736892633415069732065355",
+                "20759966439360849790052613070196153403775647744"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "91502726320679783970669093359672150369457215137800585105",
+                "154186068226018777088847137204953445096424257280763456651264"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R89_transported-0070.json",
+              "support_exact": [
+                "5575721596429469387736892633415069732065355",
+                "20759966439360849790052613070196153403775647744"
+              ]
+            },
+            "source_LP": "support-R89_transported-0070.json"
+          },
+          {
+            "id": 693,
+            "modified_support_exact": [
+              [
+                "18937998188090940890900221683664265910076217",
+                "91343852333183793228516902093499301151127896064"
+              ],
+              [
+                "8942199109621311794974581251223093904856687",
+                "24791459677891512113655988807224775381679603712"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "14067122064769693728122223149732859497343335539291281653",
+                "26431897410173505702791058476818323393040243699573824946176"
+              ],
+              [
+                "356923357424625664730972098673286920918767387",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "18937998188090940890900221683664265910076217",
+                "91343852333183793228516902093499301151127896064"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 696,
+            "modified_support_exact": [
+              [
+                "47389491453034986580686558424835499899301535",
+                "228359630832969347690578743772157687441532125184"
+              ],
+              [
+                "8942199109621311794974581251223093904856687",
+                "24791459677891512113655988807224775381679603712"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "82088255273305895908189885747928312706007307756933363335",
+                "154186068226018777088847137204953445096424257280763456651264"
+              ],
+              [
+                "356923357424625664730972098673286920918767387",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0660.json",
+              "support_exact": [
+                "47389491453034986580686558424835499899301535",
+                "228359630832969347690578743772157687441532125184"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 811,
+            "modified_support_exact": [
+              [
+                "2348983221831141184925339025239199676326001",
+                "10149316925909780102499647305868625583317975040"
+              ],
+              [
+                "17213391774005290992715995700860466154996557",
+                "74374379033674536340967966421674326145038811136"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "34310626971027498100692692088380046620213262944982123089",
+                "61674427290407701135231215722653184475817974408493462978560"
+              ],
+              [
+                "289630918540615153985517862303625212001752859",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R89_transported-0811.json",
+              "support_exact": [
+                "2348983221831141184925339025239199676326001",
+                "10149316925909780102499647305868625583317975040"
+              ]
+            },
+            "source_LP": "support-R89_transported-0811.json"
+          },
+          {
+            "id": 848,
+            "modified_support_exact": [
+              [
+                "18937998188090940890900221683664265910076217",
+                "91343852333183793228516902093499301151127896064"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "14067122064769693728122223149732859497343335539291281653",
+                "26431897410173505702791058476818323393040243699573824946176"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "18937998188090940890900221683664265910076217",
+                "91343852333183793228516902093499301151127896064"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 851,
+            "modified_support_exact": [
+              [
+                "47389491453034986580686558424835499899301535",
+                "228359630832969347690578743772157687441532125184"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "82088255273305895908189885747928312706007307756933363335",
+                "154186068226018777088847137204953445096424257280763456651264"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0660.json",
+              "support_exact": [
+                "47389491453034986580686558424835499899301535",
+                "228359630832969347690578743772157687441532125184"
+              ]
+            },
+            "source_LP": null
+          }
+        ]
+      },
+      "R90_reoptimized": {
+        "counts": {
+          "excluded": 1275,
+          "attained": 0,
+          "unresolved": 0
+        },
+        "all_augmented_layouts_radius_upper_exact_nm": [
+          "424928201107872076396504963990694893147792503820496132060207821395086227410878231536515872389585766964115672874168583257462019288800027813735887499290787376183774666387",
+          "8057757617786298910424699465361728917066760118928298562646996312004594741052469808477784868495083816355918657269238260512874115761240175731469619603229900800000000000"
+        ],
+        "confirmed_two_exchange_designs_excluded": 1625625,
+        "frontier": [
+          {
+            "id": 15,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0015.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0015.json"
+          },
+          {
+            "id": 19,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0015.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 64,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0064.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0064.json"
+          },
+          {
+            "id": 68,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0064.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 115,
+            "modified_support_exact": [
+              [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "27397637011165498056252695139867291868262908801",
+                "46888805234309344001498708944626875374760475230208"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0115.json",
+              "support_exact": [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0115.json"
+          },
+          {
+            "id": 250,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0250.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0250.json"
+          },
+          {
+            "id": 253,
+            "modified_support_exact": [
+              [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "27397637011165498056252695139867291868262908801",
+                "46888805234309344001498708944626875374760475230208"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0253.json",
+              "support_exact": [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0253.json"
+          },
+          {
+            "id": 254,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0250.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 261,
+            "modified_support_exact": [
+              [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "27397637011165498056252695139867291868262908801",
+                "46888805234309344001498708944626875374760475230208"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0253.json",
+              "support_exact": [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 394,
+            "modified_support_exact": [
+              [
+                "78235584412922235163839151205413921",
+                "340282366920978757055389692679554072576"
+              ],
+              [
+                "85614559977556657779736300661877065723",
+                "372376909186164203443605254854002201329664"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "1349484735705621495117956671960213956736396900447",
+                "2297551456481157856073436738286716893363263286280192"
+              ],
+              [
+                "34994956284158366248246822754136263414927",
+                "59580305469786272550976840776640352212746240"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0394.json",
+              "support_exact": [
+                "78235584412922235163839151205413921",
+                "340282366920978757055389692679554072576"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0394.json"
+          },
+          {
+            "id": 610,
+            "modified_support_exact": [
+              [
+                "56106570480227977887842492649844115",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "109152702873793838516480519540838031703",
+                "551669495090613634731267044228151409377280"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19137556065778748573168841769366954100553391157825",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "525160612668556120051887472359467306717",
+                "945719134441051945253600647248259558932480"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0610.json",
+              "support_exact": [
+                "56106570480227977887842492649844115",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0610.json"
+          },
+          {
+            "id": 648,
+            "modified_support_exact": [
+              [
+                "555446064124972547071195684861837525",
+                "2722258935367662062977855936677600559104"
+              ],
+              [
+                "1013057138644598622896356615601918756879",
+                "4965025455815522712581403398053362684395520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "1407311406214532746070431306390614280343616798265",
+                "2506419770706562987367876008331856792554484617183232"
+              ],
+              [
+                "318602974776042709316621847956751980779",
+                "567431480664631167152160388348955735359488"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0648.json",
+              "support_exact": [
+                "555446064124972547071195684861837525",
+                "2722258935367662062977855936677600559104"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0648.json"
+          },
+          {
+            "id": 657,
+            "modified_support_exact": [
+              [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ],
+              [
+                "147054455909579318858867347755583141081",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "5190357459295894837003309430712298319190527321963",
+                "9190205825923780718376444569251778572323138821947392"
+              ],
+              [
+                "11216400328051321262544623953234972250017",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0657.json"
+          },
+          {
+            "id": 660,
+            "modified_support_exact": [
+              [
+                "44134903341846856955642074931193355",
+                "212676479325601223568039707627294294016"
+              ],
+              [
+                "441577983229559269059990637829841255923",
+                "2127868052492366876820601456308584007598080"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19470555647532843321462730731752901535328801433725",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "33660810218176960537168752507471488065091",
+                "59580305469786272550976840776640352212746240"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0660.json",
+              "support_exact": [
+                "44134903341846856955642074931193355",
+                "212676479325601223568039707627294294016"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0660.json"
+          },
+          {
+            "id": 748,
+            "modified_support_exact": [
+              [
+                "526082134358539437369586709052436147",
+                "2722258935367704061344171337867308564480"
+              ],
+              [
+                "959501374026108774645927918150629495183",
+                "4965025455815522712581403398053362684395520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "10122021419371812388990942393343411148425095096249",
+                "18380411651848412142670191522398646145776191967068160"
+              ],
+              [
+                "1562411579812505061868578555525880325783",
+                "2837157403323155835760801941744778676797440"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0748.json",
+              "support_exact": [
+                "526082134358539437369586709052436147",
+                "2722258935367704061344171337867308564480"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0748.json"
+          },
+          {
+            "id": 756,
+            "modified_support_exact": [
+              [
+                "77118641046500418509451658360903261",
+                "340282366920978757055389692679554072576"
+              ],
+              [
+                "225046051829503261973386527137549653475",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "121994840841681704004614514811294289582798371157",
+                "208868314225559805097585158026065172123933026025472"
+              ],
+              [
+                "11599796599173165573964068758829637369249",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0756.json",
+              "support_exact": [
+                "77118641046500418509451658360903261",
+                "340282366920978757055389692679554072576"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0756.json"
+          },
+          {
+            "id": 759,
+            "modified_support_exact": [
+              [
+                "38592472565693903588762206612759999",
+                "170141183460489378527694846339777036288"
+              ],
+              [
+                "675718617189660139293779367263204608417",
+                "2979015273489313627548842038832017610637312"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "447463642534448450917499952706253918532706410727",
+                "765850485493719285357812246095572297787754428760064"
+              ],
+              [
+                "34810999031542503789364601993500025067587",
+                "59580305469786272550976840776640352212746240"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0759.json",
+              "support_exact": [
+                "38592472565693903588762206612759999",
+                "170141183460489378527694846339777036288"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0759.json"
+          },
+          {
+            "id": 787,
+            "modified_support_exact": [
+              [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "5190357459295894837003309430712298319190527321963",
+                "9190205825923780718376444569251778572323138821947392"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 790,
+            "modified_support_exact": [
+              [
+                "44134903341846856955642074931193355",
+                "212676479325601223568039707627294294016"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19470555647532843321462730731752901535328801433725",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0660.json",
+              "support_exact": [
+                "44134903341846856955642074931193355",
+                "212676479325601223568039707627294294016"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 976,
+            "modified_support_exact": [
+              [
+                "8669841790602411055125976369831897",
+                "37809151880108750783932188075506008064"
+              ],
+              [
+                "35578344666339784019384647009307140871",
+                "155157045494235084768168856189167583887360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "122553367002234836534781392650959587839881130621",
+                "208868314225559805097585158026065172123933026025472"
+              ],
+              [
+                "11652903679874592688977573033269958331237",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0976.json",
+              "support_exact": [
+                "8669841790602411055125976369831897",
+                "37809151880108750783932188075506008064"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0976.json"
+          },
+          {
+            "id": 979,
+            "modified_support_exact": [
+              [
+                "38592472565693903588762206612759999",
+                "170141183460489378527694846339777036288"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "447463642534448450917499952706253918532706410727",
+                "765850485493719285357812246095572297787754428760064"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0759.json",
+              "support_exact": [
+                "38592472565693903588762206612759999",
+                "170141183460489378527694846339777036288"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 1002,
+            "modified_support_exact": [
+              [
+                "78244470774661423813364196014742257",
+                "340282366920978757055389692679554072576"
+              ],
+              [
+                "214060711194194795456009428178134126757",
+                "930942272965410508609013137135005503324160"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "449848245167950699935609172277190448362547080853",
+                "765850485493719285357812246095572297787754428760064"
+              ],
+              [
+                "6999302440835553582534723610327303402339",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1002.json",
+              "support_exact": [
+                "78244470774661423813364196014742257",
+                "340282366920978757055389692679554072576"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1002.json"
+          },
+          {
+            "id": 1045,
+            "modified_support_exact": [
+              [
+                "7113138398564233599431861537704199",
+                "30934760629179887005035426607232188416"
+              ],
+              [
+                "142707234924833817675539238453577591853",
+                "620628181976940339072675424756670335549440"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "1349545083966179698326568321973488782394030581703",
+                "2297551456481157856073436738286716893363263286280192"
+              ],
+              [
+                "2333101416035556500022718769318625447809",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1045.json",
+              "support_exact": [
+                "7113138398564233599431861537704199",
+                "30934760629179887005035426607232188416"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1045.json"
+          },
+          {
+            "id": 1096,
+            "modified_support_exact": [
+              [
+                "7414597504970742852827652493880539",
+                "24305883351498482646813549477111005184"
+              ],
+              [
+                "336577544022144530081640969201249907539",
+                "1103338990181227269462534088456302818754560"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "60687826000691250781101532545596527",
+                "113427455640326252351796564226518024192"
+              ],
+              [
+                "5312939433412749801844627569366977087339",
+                "9930050911631045425162806796106725368791040"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1096.json",
+              "support_exact": [
+                "7414597504970742852827652493880539",
+                "24305883351498482646813549477111005184"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1096.json"
+          },
+          {
+            "id": 1231,
+            "modified_support_exact": [
+              [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ],
+              [
+                "1998784931178091097537454284517793134839",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "104751129226203493221525184545720181330422414389",
+                "196932981984138134219656975139667778253157373575168"
+              ],
+              [
+                "10563837867961171354832080546664835243493",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1231.json",
+              "support_exact": [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1231.json"
+          },
+          {
+            "id": 1239,
+            "modified_support_exact": [
+              [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ],
+              [
+                "1821010273509452650789033486809507923",
+                "5541323053365538741720316292470270853120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "104751129226203493221525184545720181330422414389",
+                "196932981984138134219656975139667778253157373575168"
+              ],
+              [
+                "43335874588612407666592241054049735293",
+                "77578522747117542384084428094583791943680"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1231.json",
+              "support_exact": [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 1240,
+            "modified_support_exact": [
+              [
+                "150984343740259808453336198419263",
+                "510934484866334470053137676696027136"
+              ],
+              [
+                "106705174688081377406048963091010387907",
+                "361092760422947106369556610767517286137856"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "178814685863496384833639370869691193",
+                "340282366920978757055389692679554072576"
+              ],
+              [
+                "1159585298030152646616934518124114130429",
+                "2206677980362454538925068176912605637509120"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1240.json",
+              "support_exact": [
+                "150984343740259808453336198419263",
+                "510934484866334470053137676696027136"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1240.json"
+          },
+          {
+            "id": 1246,
+            "modified_support_exact": [
+              [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "104751129226203493221525184545720181330422414389",
+                "196932981984138134219656975139667778253157373575168"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1231.json",
+              "support_exact": [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 1275,
+            "modified_support_exact": [
+              [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "104751129226203493221525184545720181330422414389",
+                "196932981984138134219656975139667778253157373575168"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1231.json",
+              "support_exact": [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ]
+            },
+            "source_LP": null
+          }
+        ]
+      }
+    },
+    "line_segment_repair": {
+      "R89_transported": {
+        "counts": {
+          "excluded": 1275,
+          "attained": 0,
+          "unresolved": 0
+        },
+        "all_augmented_layouts_radius_upper_exact_nm": [
+          "17854563499839892954102638741374811766295706668549439118806595766887959534950168788382432947393866823069145432420370560664541326786411470512029871586120971440808114515269",
+          "345293537780961231520530510406467520956983559588960609879736412697193052601649036193895814767886349945130054480415482000317277265188749878354868973555821838336000000000"
+        ],
+        "confirmed_two_exchange_designs_excluded": 1625625,
+        "frontier": [
+          {
+            "id": 70,
+            "modified_support_exact": [
+              [
+                "1594656376578828244892751293551198419616225525",
+                "9453495574586009178698568936988701866683690647552"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "242576773627586231877675006686389329910438756876843783582025",
+                "491483511077223433782106094706770092996051218863122287882665984"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": "zero",
+              "sign": 1,
+              "alpha_exact": [
+                "324415141988962024",
+                "516536316984986897"
+              ],
+              "source": [
+                "R108-R110:0",
+                31
+              ],
+              "support_exact": [
+                "1594656376578828244892751293551198419616225525",
+                "9453495574586009178698568936988701866683690647552"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 693,
+            "modified_support_exact": [
+              [
+                "18937998188090940890900221683664265910076217",
+                "91343852333183793228516902093499301151127896064"
+              ],
+              [
+                "8942199109621311794974581251223093904856687",
+                "24791459677891512113655988807224775381679603712"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "14067122064769693728122223149732859497343335539291281653",
+                "26431897410173505702791058476818323393040243699573824946176"
+              ],
+              [
+                "356923357424625664730972098673286920918767387",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "18937998188090940890900221683664265910076217",
+                "91343852333183793228516902093499301151127896064"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 696,
+            "modified_support_exact": [
+              [
+                "47389491453034986580686558424835499899301535",
+                "228359630832969347690578743772157687441532125184"
+              ],
+              [
+                "8942199109621311794974581251223093904856687",
+                "24791459677891512113655988807224775381679603712"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "82088255273305895908189885747928312706007307756933363335",
+                "154186068226018777088847137204953445096424257280763456651264"
+              ],
+              [
+                "356923357424625664730972098673286920918767387",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0660.json",
+              "support_exact": [
+                "47389491453034986580686558424835499899301535",
+                "228359630832969347690578743772157687441532125184"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 811,
+            "modified_support_exact": [
+              [
+                "2348983221831141184925339025239199676326001",
+                "10149316925909780102499647305868625583317975040"
+              ],
+              [
+                "17213391774005290992715995700860466154996557",
+                "74374379033674536340967966421674326145038811136"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "34310626971027498100692692088380046620213262944982123089",
+                "61674427290407701135231215722653184475817974408493462978560"
+              ],
+              [
+                "289630918540615153985517862303625212001752859",
+                "520620653235721754386775764951720283015271677952"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R89_transported-0811.json",
+              "support_exact": [
+                "2348983221831141184925339025239199676326001",
+                "10149316925909780102499647305868625583317975040"
+              ]
+            },
+            "source_LP": "support-R89_transported-0811.json"
+          },
+          {
+            "id": 848,
+            "modified_support_exact": [
+              [
+                "18937998188090940890900221683664265910076217",
+                "91343852333183793228516902093499301151127896064"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "14067122064769693728122223149732859497343335539291281653",
+                "26431897410173505702791058476818323393040243699573824946176"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "18937998188090940890900221683664265910076217",
+                "91343852333183793228516902093499301151127896064"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 851,
+            "modified_support_exact": [
+              [
+                "47389491453034986580686558424835499899301535",
+                "228359630832969347690578743772157687441532125184"
+              ],
+              [
+                "19816970105718162394713858342443386652695",
+                "73784106184200928909690442878645164826427392"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "82088255273305895908189885747928312706007307756933363335",
+                "154186068226018777088847137204953445096424257280763456651264"
+              ],
+              [
+                "1755487029480258357350039073078877756467005",
+                "2958071893384782695379407755407501608041316352"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0660.json",
+              "support_exact": [
+                "47389491453034986580686558424835499899301535",
+                "228359630832969347690578743772157687441532125184"
+              ]
+            },
+            "source_LP": null
+          }
+        ]
+      },
+      "R90_reoptimized": {
+        "counts": {
+          "excluded": 1275,
+          "attained": 0,
+          "unresolved": 0
+        },
+        "all_augmented_layouts_radius_upper_exact_nm": [
+          "424928201107872076396504963990694893147792503820496132060207821395086227410878231536515872389585766964115672874168583257462019288800027813735887499290787376183774666387",
+          "8057757617786298910424699465361728917066760118928298562646996312004594741052469808477784868495083816355918657269238260512874115761240175731469619603229900800000000000"
+        ],
+        "confirmed_two_exchange_designs_excluded": 1625625,
+        "frontier": [
+          {
+            "id": 15,
+            "modified_support_exact": [
+              [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "5190357459295894837003309430712298319190527321963",
+                "9190205825923780718376444569251778572323138821947392"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 19,
+            "modified_support_exact": [
+              [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "5190357459295894837003309430712298319190527321963",
+                "9190205825923780718376444569251778572323138821947392"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 64,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0064.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0064.json"
+          },
+          {
+            "id": 68,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0064.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 115,
+            "modified_support_exact": [
+              [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "27397637011165498056252695139867291868262908801",
+                "46888805234309344001498708944626875374760475230208"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0115.json",
+              "support_exact": [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0115.json"
+          },
+          {
+            "id": 250,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "147221459877220128158088658747359964601",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "11221076439145263922922820661004723308577",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0250.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0250.json"
+          },
+          {
+            "id": 253,
+            "modified_support_exact": [
+              [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ],
+              [
+                "225279857384200566957921613680112900483",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "27397637011165498056252695139867291868262908801",
+                "46888805234309344001498708944626875374760475230208"
+              ],
+              [
+                "11604472710267111673654770489680902309409",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0253.json",
+              "support_exact": [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0253.json"
+          },
+          {
+            "id": 254,
+            "modified_support_exact": [
+              [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19471954936689304101520963787773934724530250919745",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0250.json",
+              "support_exact": [
+                "58858051336756459647793094091044435",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 261,
+            "modified_support_exact": [
+              [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "27397637011165498056252695139867291868262908801",
+                "46888805234309344001498708944626875374760475230208"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0253.json",
+              "support_exact": [
+                "689274655254826675230792912900571",
+                "3038235418937310330851693684638875648"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 394,
+            "modified_support_exact": [
+              [
+                "78235584412922235163839151205413921",
+                "340282366920978757055389692679554072576"
+              ],
+              [
+                "85614559977556657779736300661877065723",
+                "372376909186164203443605254854002201329664"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "1349484735705621495117956671960213956736396900447",
+                "2297551456481157856073436738286716893363263286280192"
+              ],
+              [
+                "34994956284158366248246822754136263414927",
+                "59580305469786272550976840776640352212746240"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0394.json",
+              "support_exact": [
+                "78235584412922235163839151205413921",
+                "340282366920978757055389692679554072576"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0394.json"
+          },
+          {
+            "id": 610,
+            "modified_support_exact": [
+              [
+                "56106570480227977887842492649844115",
+                "283568639100801631424052943503059058688"
+              ],
+              [
+                "109152702873793838516480519540838031703",
+                "551669495090613634731267044228151409377280"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19137556065778748573168841769366954100553391157825",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "525160612668556120051887472359467306717",
+                "945719134441051945253600647248259558932480"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0610.json",
+              "support_exact": [
+                "56106570480227977887842492649844115",
+                "283568639100801631424052943503059058688"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0610.json"
+          },
+          {
+            "id": 648,
+            "modified_support_exact": [
+              [
+                "555446064124972547071195684861837525",
+                "2722258935367662062977855936677600559104"
+              ],
+              [
+                "1013057138644598622896356615601918756879",
+                "4965025455815522712581403398053362684395520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "1407311406214532746070431306390614280343616798265",
+                "2506419770706562987367876008331856792554484617183232"
+              ],
+              [
+                "318602974776042709316621847956751980779",
+                "567431480664631167152160388348955735359488"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0648.json",
+              "support_exact": [
+                "555446064124972547071195684861837525",
+                "2722258935367662062977855936677600559104"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0648.json"
+          },
+          {
+            "id": 657,
+            "modified_support_exact": [
+              [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ],
+              [
+                "147054455909579318858867347755583141081",
+                "709289350830788958940200485436194669199360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "5190357459295894837003309430712298319190527321963",
+                "9190205825923780718376444569251778572323138821947392"
+              ],
+              [
+                "11216400328051321262544623953234972250017",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0657.json"
+          },
+          {
+            "id": 660,
+            "modified_support_exact": [
+              [
+                "44134903341846856955642074931193355",
+                "212676479325601223568039707627294294016"
+              ],
+              [
+                "441577983229559269059990637829841255923",
+                "2127868052492366876820601456308584007598080"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19470555647532843321462730731752901535328801433725",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "33660810218176960537168752507471488065091",
+                "59580305469786272550976840776640352212746240"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0660.json",
+              "support_exact": [
+                "44134903341846856955642074931193355",
+                "212676479325601223568039707627294294016"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0660.json"
+          },
+          {
+            "id": 748,
+            "modified_support_exact": [
+              [
+                "526082134358539437369586709052436147",
+                "2722258935367704061344171337867308564480"
+              ],
+              [
+                "959501374026108774645927918150629495183",
+                "4965025455815522712581403398053362684395520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "10122021419371812388990942393343411148425095096249",
+                "18380411651848412142670191522398646145776191967068160"
+              ],
+              [
+                "1562411579812505061868578555525880325783",
+                "2837157403323155835760801941744778676797440"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0748.json",
+              "support_exact": [
+                "526082134358539437369586709052436147",
+                "2722258935367704061344171337867308564480"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0748.json"
+          },
+          {
+            "id": 756,
+            "modified_support_exact": [
+              [
+                "77118641046500418509451658360903261",
+                "340282366920978757055389692679554072576"
+              ],
+              [
+                "225046051829503261973386527137549653475",
+                "993005091163104542516280679610672536879104"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "121994840841681704004614514811294289582798371157",
+                "208868314225559805097585158026065172123933026025472"
+              ],
+              [
+                "11599796599173165573964068758829637369249",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0756.json",
+              "support_exact": [
+                "77118641046500418509451658360903261",
+                "340282366920978757055389692679554072576"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0756.json"
+          },
+          {
+            "id": 759,
+            "modified_support_exact": [
+              [
+                "38592472565693903588762206612759999",
+                "170141183460489378527694846339777036288"
+              ],
+              [
+                "675718617189660139293779367263204608417",
+                "2979015273489313627548842038832017610637312"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "447463642534448450917499952706253918532706410727",
+                "765850485493719285357812246095572297787754428760064"
+              ],
+              [
+                "34810999031542503789364601993500025067587",
+                "59580305469786272550976840776640352212746240"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0759.json",
+              "support_exact": [
+                "38592472565693903588762206612759999",
+                "170141183460489378527694846339777036288"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0759.json"
+          },
+          {
+            "id": 787,
+            "modified_support_exact": [
+              [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "5190357459295894837003309430712298319190527321963",
+                "9190205825923780718376444569251778572323138821947392"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0657.json",
+              "support_exact": [
+                "4409346328879219946554788317054521",
+                "21267647932559203642540821361704566784"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 790,
+            "modified_support_exact": [
+              [
+                "44134903341846856955642074931193355",
+                "212676479325601223568039707627294294016"
+              ],
+              [
+                "308889574085450993121759334715011459",
+                "1343351043240130604053410010295823237120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "19470555647532843321462730731752901535328801433725",
+                "34463271847215666429266946306510575398189120647856128"
+              ],
+              [
+                "777699935057493854453895214700358247307",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0660.json",
+              "support_exact": [
+                "44134903341846856955642074931193355",
+                "212676479325601223568039707627294294016"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 976,
+            "modified_support_exact": [
+              [
+                "8669841790602411055125976369831897",
+                "37809151880108750783932188075506008064"
+              ],
+              [
+                "35578344666339784019384647009307140871",
+                "155157045494235084768168856189167583887360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "122553367002234836534781392650959587839881130621",
+                "208868314225559805097585158026065172123933026025472"
+              ],
+              [
+                "11652903679874592688977573033269958331237",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0976.json",
+              "support_exact": [
+                "8669841790602411055125976369831897",
+                "37809151880108750783932188075506008064"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-0976.json"
+          },
+          {
+            "id": 979,
+            "modified_support_exact": [
+              [
+                "38592472565693903588762206612759999",
+                "170141183460489378527694846339777036288"
+              ],
+              [
+                "1981633109568821505407854986864834869",
+                "8619835860790838042676047566064865771520"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "447463642534448450917499952706253918532706410727",
+                "765850485493719285357812246095572297787754428760064"
+              ],
+              [
+                "777637216468644338863735740387681589195",
+                "1324006788217472723355040906147563382505472"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-0759.json",
+              "support_exact": [
+                "38592472565693903588762206612759999",
+                "170141183460489378527694846339777036288"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 1002,
+            "modified_support_exact": [
+              [
+                "78244470774661423813364196014742257",
+                "340282366920978757055389692679554072576"
+              ],
+              [
+                "214060711194194795456009428178134126757",
+                "930942272965410508609013137135005503324160"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "449848245167950699935609172277190448362547080853",
+                "765850485493719285357812246095572297787754428760064"
+              ],
+              [
+                "6999302440835553582534723610327303402339",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1002.json",
+              "support_exact": [
+                "78244470774661423813364196014742257",
+                "340282366920978757055389692679554072576"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1002.json"
+          },
+          {
+            "id": 1045,
+            "modified_support_exact": [
+              [
+                "48086524203795947677505495422191254375",
+                "236836527376983071616302972791015776190464"
+              ],
+              [
+                "428125941375683217345607612618490176759",
+                "1861884545930821017218026274270011006648320"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "448131282140778403026002157261531576571185770865605",
+                "799547906855381683087510213283331070809061792357023744"
+              ],
+              [
+                "6999331362354232791709691650405523711107",
+                "11916061093957254510195368155328070442549248"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": "all_constraints",
+              "sign": 1,
+              "alpha_exact": [
+                "64818210187608",
+                "78322003976687"
+              ],
+              "source": "support-R90_reoptimized-1002.json",
+              "support_exact": [
+                "48086524203795947677505495422191254375",
+                "236836527376983071616302972791015776190464"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 1096,
+            "modified_support_exact": [
+              [
+                "7414597504970742852827652493880539",
+                "24305883351498482646813549477111005184"
+              ],
+              [
+                "336577544022144530081640969201249907539",
+                "1103338990181227269462534088456302818754560"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "60687826000691250781101532545596527",
+                "113427455640326252351796564226518024192"
+              ],
+              [
+                "5312939433412749801844627569366977087339",
+                "9930050911631045425162806796106725368791040"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1096.json",
+              "support_exact": [
+                "7414597504970742852827652493880539",
+                "24305883351498482646813549477111005184"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1096.json"
+          },
+          {
+            "id": 1231,
+            "modified_support_exact": [
+              [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ],
+              [
+                "1998784931178091097537454284517793134839",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "104751129226203493221525184545720181330422414389",
+                "196932981984138134219656975139667778253157373575168"
+              ],
+              [
+                "10563837867961171354832080546664835243493",
+                "19860101823262090850325613592213450737582080"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1231.json",
+              "support_exact": [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1231.json"
+          },
+          {
+            "id": 1239,
+            "modified_support_exact": [
+              [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ],
+              [
+                "1821010273509452650789033486809507923",
+                "5541323053365538741720316292470270853120"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "104751129226203493221525184545720181330422414389",
+                "196932981984138134219656975139667778253157373575168"
+              ],
+              [
+                "43335874588612407666592241054049735293",
+                "77578522747117542384084428094583791943680"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1231.json",
+              "support_exact": [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 1240,
+            "modified_support_exact": [
+              [
+                "150984343740259808453336198419263",
+                "510934484866334470053137676696027136"
+              ],
+              [
+                "106705174688081377406048963091010387907",
+                "361092760422947106369556610767517286137856"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "178814685863496384833639370869691193",
+                "340282366920978757055389692679554072576"
+              ],
+              [
+                "1159585298030152646616934518124114130429",
+                "2206677980362454538925068176912605637509120"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1240.json",
+              "support_exact": [
+                "150984343740259808453336198419263",
+                "510934484866334470053137676696027136"
+              ]
+            },
+            "source_LP": "support-R90_reoptimized-1240.json"
+          },
+          {
+            "id": 1246,
+            "modified_support_exact": [
+              [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "104751129226203493221525184545720181330422414389",
+                "196932981984138134219656975139667778253157373575168"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1231.json",
+              "support_exact": [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ]
+            },
+            "source_LP": null
+          },
+          {
+            "id": 1275,
+            "modified_support_exact": [
+              [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ],
+              [
+                "2366291854194366778165446072026214766583",
+                "6620033941087363616775204530737816912527360"
+              ]
+            ],
+            "support_interval_exact": [
+              [
+                "104751129226203493221525184545720181330422414389",
+                "196932981984138134219656975139667778253157373575168"
+              ],
+              [
+                "2333271727401999679343211181838020027745",
+                "3972020364652418170065122718442690147516416"
+              ]
+            ],
+            "classification": "excluded",
+            "lower_witness": {
+              "anchor": null,
+              "sign": 1,
+              "alpha_exact": [
+                "1",
+                "1"
+              ],
+              "source": "support-R90_reoptimized-1231.json",
+              "support_exact": [
+                "17123559420790359520799361093290321",
+                "56713727820170125903617515644877012992"
+              ]
+            },
+            "source_LP": null
+          }
+        ]
+      }
+    }
+  },
+  "safe_required_exchanges_at_least_three": {
+    "feasible_witness_replay": true,
+    "line_segment_repair": true
+  },
+  "distinct_support_solves": 21,
+  "charged_support_slots": {
+    "feasible_witness_replay": 21,
+    "line_segment_repair": 18
+  },
+  "inherited_pooled_interval_exact_nm": [
+    [
+      "36248453800006295417955322792186302488395358748635423476622428755510669090081572346797386181485462853719484030718027443773127694764811128369331",
+      "785608634003252920787689027061895826147336433468637522211463038572152139140761008905886886671017154179543702351398277109053051109376000000000"
+    ],
+    [
+      "5214899112709953458587306146442945639674589948489719271994703213257447139723769204905659788491867097907742543618469680892758660761991901756317756081777",
+      "68529435121677132041804920320947071355175854466638621576442890667904000958597025969596694613317672030043870033460627536909630376937326116864000000000"
+    ]
+  ],
+  "inherited_pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "stage": "completed"
+}
