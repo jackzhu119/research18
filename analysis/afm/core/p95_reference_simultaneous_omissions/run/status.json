@@ -1,0 +1,11 @@
+{
+  "round": "round-107",
+  "started_at_utc": "2026-12-08T17:21:22+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_simultaneous_omissions/p95_reference_simultaneous_omissions.py",
+  "state": "completed",
+  "pid": 11083,
+  "identity": "7558097",
+  "result_sha256": "175df443d8816245f443b28713fc2ec1a9389b7110a3a6e1ed099ae107a35e46",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T17:22:00+00:00"
+}
