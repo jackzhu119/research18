@@ -1,0 +1,11 @@
+{
+  "round": "round-98",
+  "started_at_utc": "2026-12-08T08:15:47+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_half_chord_budget/p95_reference_half_chord_budget.py",
+  "state": "completed",
+  "pid": 7099,
+  "identity": "4284621",
+  "result_sha256": "3c3ebfdb52ea1784f8a7917841a3348c3f701b08f5de6067174ab911bb98a4c2",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T08:15:52+00:00"
+}

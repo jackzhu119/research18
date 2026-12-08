@@ -1,0 +1,2 @@
+{"design": "restricted_dual_support", "radius_intervals_nm": {"ranked_omission_loss": [27.50150572503166, 27.501505725032995], "minimax_coverage": [9.649977803929804, 9.649977803930055]}, "larger_certified_interval": "ranked_omission_loss"}
+{"design": "nested_equal_coverage", "radius_intervals_nm": {"ranked_omission_loss": [220.64012544141818, 220.6401254414268], "minimax_coverage": [20.348196268096054, 20.34819627129913]}, "larger_certified_interval": "ranked_omission_loss"}

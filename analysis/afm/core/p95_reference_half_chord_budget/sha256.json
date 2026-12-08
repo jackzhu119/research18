@@ -1,0 +1,15 @@
+{
+  "checkpoint.json": "33ef3f46e277d4f091966bfdd971c46a1f73f2c4a5688ad08f56d0fd97103bad",
+  "exposure.json": "6a83eb922cd4a0a6ca895f0d1092a430bb5af2e8e5fc5f01d9b0a6a1bf13dd64",
+  "nested_equal_coverage-half-chord-proof.json": "614db51f6f680a445db8dd0af30c061b88cafa4d4d4bfa9efe383b4d572a3fa8",
+  "p95_reference_half_chord_budget.py": "35682c40b61e0657632c19a147efed355d40744444405b9b4510a3f68f903b68",
+  "protocol.md": "7188efe48e9817154d6dfd823ba246dfbb76a1d71d7e18997a7866f7dcdf2a5b",
+  "restricted_dual_support-half-chord-proof.json": "35fb383b29ce35389dd403c074df9365b2ca5331b18802de826a9f30e7b07f06",
+  "results.json": "3c3ebfdb52ea1784f8a7917841a3348c3f701b08f5de6067174ab911bb98a4c2",
+  "review.md": "de6a23745230aef2ba2675695894beac34c10d1d11a1a0f7d39685c5bc2f2e26",
+  "run.log": "f6dec874ba9a235a51f6b74db970041a2c5a584a21a65e211e27f454d738ac2d",
+  "status.json": "804cb148a65a8daa60cf049496ef79c1c5cecbee13ef9cff7c3fceac7e364f50",
+  "theory.md": "c16d65f104da58b0b1bc45be4352eea847087abfd2613ff4a6484cbb39ede45c",
+  "verification.json": "652683b0e3e5218afc24edef422b23b14dd1947e7e883978cbd8eb9ad19b38e1",
+  "verify_reference_half_chord_budget.py": "ec850b7c66fb561eb7f81ee568c1c6c0c4b8eae4fff6b99507fb94026c23a459"
+}
