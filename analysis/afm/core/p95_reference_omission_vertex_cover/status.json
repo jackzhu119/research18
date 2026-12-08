@@ -1,0 +1,11 @@
+{
+  "round": "round-101",
+  "started_at_utc": "2026-12-08T11:19:37+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_omission_vertex_cover/p95_reference_omission_vertex_cover.py",
+  "state": "completed",
+  "pid": 8126,
+  "identity": "5387636",
+  "result_sha256": "71962bc72f5b9daddf8d2d5990e2d3e9647587b4c7772ac2fc7f7e6f7cf18934",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T11:19:39+00:00"
+}

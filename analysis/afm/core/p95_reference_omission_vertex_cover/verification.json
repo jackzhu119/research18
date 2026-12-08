@@ -1,0 +1,82 @@
+{
+  "result_sha256": "71962bc72f5b9daddf8d2d5990e2d3e9647587b4c7772ac2fc7f7e6f7cf18934",
+  "program_sha256": "d0ac7542b13a601ae872b9bde33622d60fd7fc7f2050b1036929c7e38dedf770",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "protocol_sha256": "18b904c392f92aa46e671a36098f01b601a3a38c0653500298456294f6279cd8",
+  "theory_sha256": "ce0b6beacce05f67bc8b8075f414aa754a016b195d1fd328ee246bd580226952",
+  "checkpoint_sha256": "2cbe05939b7ede1313ddbf292826d55c826bdbf0d9c10923b7e8dd2d1402251d",
+  "verification_implementation_sha256": "ab5e2e5274b9aa5bb8df1e222051d2b13d0a367eb90caed164334c2c4dff6b46",
+  "verification_status": "completed",
+  "pair_scores_checked": 5108,
+  "dag_nodes_replayed": 19,
+  "thresholds_checked": 39,
+  "strict_track_gains": 2,
+  "adjacent_covers_checked": 4,
+  "small_graph_decisions": 360,
+  "tracks": {
+    "R89_transported": {
+      "0": {
+        "edges_checked": 1378,
+        "dag_nodes": 1,
+        "thresholds": 10,
+        "strict_track_gain": true,
+        "adjacent_cover_count": 27
+      },
+      "1": {
+        "edges_checked": 1176,
+        "dag_nodes": 1,
+        "thresholds": 9,
+        "strict_track_gain": false,
+        "adjacent_cover_count": 24
+      }
+    },
+    "R90_reoptimized": {
+      "0": {
+        "edges_checked": 1378,
+        "dag_nodes": 1,
+        "thresholds": 10,
+        "strict_track_gain": false,
+        "adjacent_cover_count": 27
+      },
+      "1": {
+        "edges_checked": 1176,
+        "dag_nodes": 16,
+        "thresholds": 10,
+        "strict_track_gain": true,
+        "adjacent_cover_count": 24
+      }
+    }
+  },
+  "certificate_caps": {
+    "R89_transported": {
+      "R100_upper_nm": 75.89612286736931,
+      "R101_upper_nm": 75.23736209507669
+    },
+    "R90_reoptimized": {
+      "R100_upper_nm": 52.443644956711076,
+      "R101_upper_nm": 51.88487889890922
+    }
+  },
+  "global_interval_nm": [
+    33.00212410235124,
+    75.23736209507669
+  ],
+  "upper_reduction_nm": 0.65876077229263,
+  "target_P95_nm": -0.07879113162266242,
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}
