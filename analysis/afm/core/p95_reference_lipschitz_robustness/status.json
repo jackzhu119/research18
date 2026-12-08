@@ -1,0 +1,11 @@
+{
+  "round": "round-95",
+  "started_at_utc": "2026-12-08T05:23:14+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_lipschitz_robustness/p95_reference_lipschitz_robustness.py",
+  "state": "completed",
+  "pid": 6253,
+  "identity": "3249360",
+  "result_sha256": "488f43d744a8c125688526cec5e3ae91c3ef37f50a5ef57b1e2099d860cbbfaa",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T05:23:20+00:00"
+}
