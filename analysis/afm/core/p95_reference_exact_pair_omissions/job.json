@@ -1,0 +1,8 @@
+{
+  "round": "round-104",
+  "program": "/workspace/afm-research/core/p95_reference_exact_pair_omissions/p95_reference_exact_pair_omissions.py",
+  "args": [
+    "/workspace/afm-research/runs/round-103"
+  ],
+  "launch_mark_utc": "2026-12-08T14:22:35+00:00"
+}
