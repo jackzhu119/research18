@@ -1,0 +1,136 @@
+{
+  "parent_R92_result_sha256": "7cdb14451ce561bf114d990ab3fe43d8f7248ceefc65a90d75048e748bfb01f7",
+  "parent_R92_verification_sha256": "fc3340d84c7dfaf9fa49a9f55d49aaba0b54ca956e82a2c0fab41b9fe4540f8b",
+  "program_sha256": "dc4f230bacae78906b819c6fbcafc57492a56d62d30a78c29c45463676155cf0",
+  "protocol_sha256": "4b53688f1d8a3ac75fb3f5c763ead6d3b8a29141f83c21592327eadf38aaec9f",
+  "theory_sha256": "0b3c9b9160f5463deb6a54911e26d09f7d2be9ddda9329f13fdc5a11fc3b0fd9",
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "main_LP_reoptimizations": 0,
+  "total_budget_seconds": 120.0,
+  "controls": {
+    "opposing": {
+      "pointwise_loss": [
+        "3",
+        "2"
+      ],
+      "shared_loss": [
+        "0",
+        "1"
+      ]
+    },
+    "matched": {
+      "pointwise_loss": [
+        "3",
+        "2"
+      ],
+      "shared_loss": [
+        "3",
+        "2"
+      ]
+    },
+    "theta_cap_plus_outward_rounding_loss": [
+      "3",
+      "16"
+    ]
+  },
+  "cases": [
+    {
+      "design": "restricted_dual_support",
+      "reference_readouts": 112,
+      "certificates_evaluated": 2,
+      "proof": "restricted_dual_support-bow-replay.json",
+      "proof_sha256": "9faf176b910fdf5fec26897568a5b0f650c7bc613fee0d7a54226067f9dedc3f",
+      "robustness_by_error_model": {
+        "pointwise_envelope": {
+          "certificate": "R90_reoptimized",
+          "certified_peak_bow_radius_exact_nm": [
+            "46605154885722379823085415018525246056508318391102687327085979828513717401533450160168067947624166526210765182351749570565449893269042879331997",
+            "24778679812469361483167604630018770703780472816315572369541066667010699310486664832423524059217000351627641462650647996760352652001280000000000"
+          ],
+          "certified_peak_bow_radius_nm": 1.8808570609265993
+        },
+        "shared_track_bow": {
+          "certificate": "R90_reoptimized",
+          "certified_peak_bow_radius_exact_nm": [
+            "46605154885722379823085415018525246056508318391102687327085979828513717401533450160168067947624166526210765182351749570565449893269042879331997",
+            "206263061828738001711614440894872103507444335768504495962781413787175727975161538680135017294679322692149904322675559863207906508800000000000"
+          ],
+          "certified_peak_bow_radius_nm": 225.9500778884929
+        }
+      },
+      "shared_model_improves_certification": true
+    },
+    {
+      "design": "nested_equal_coverage",
+      "reference_readouts": 112,
+      "certificates_evaluated": 2,
+      "proof": "nested_equal_coverage-bow-replay.json",
+      "proof_sha256": "c908cb90a1877a762b788ceb6b1530297acf2ddaf889cf2d8a55259c75766aa7",
+      "robustness_by_error_model": {
+        "pointwise_envelope": {
+          "certificate": "fixed_curvature_objective",
+          "certified_peak_bow_radius_exact_nm": [
+            "139617475333886237006981754619354823497144466117814766817972432969705776569240614501154034905929117288033238008649984635374397105038897630092573",
+            "40469738639013246495971990681054871557856775232216457482033173331537086828988345132516208031513564158512205868690618469401391834071040000000000"
+          ],
+          "certified_peak_bow_radius_nm": 3.4499228319526023
+        },
+        "shared_track_bow": {
+          "certificate": "fixed_curvature_objective",
+          "certified_peak_bow_radius_exact_nm": [
+            "10750545600709240249537595105690321409280123891071737044983877338667344795831527316588860687756542031178559326666048816923828577087995117517128121",
+            "19933999952891108572117964657804858603284181975349827448869380953304971955311116614734481352129979467641581150055051382625389458227200000000000"
+          ],
+          "certified_peak_bow_radius_nm": 539.3069943872476
+        }
+      },
+      "shared_model_improves_certification": true
+    }
+  ],
+  "pinned_reference_endpoints": [
+    0,
+    1,
+    693,
+    694
+  ],
+  "pinned_theta_readout": 9,
+  "anchors_unchanged": [
+    696,
+    697,
+    698,
+    699,
+    700,
+    701
+  ],
+  "target_P95_exact_nm": [
+    "-11838326436567840711838225636645",
+    "150249478497943342797915984756736"
+  ],
+  "sign_margin_nm": 0.07879113162266242,
+  "reference_readouts_per_layout": 112,
+  "anchored_theta_response_per_nm_exact": [
+    "304",
+    "5929"
+  ],
+  "certification_status": "completed",
+  "elapsed_seconds": 17.719909624000138,
+  "checkpoint_sha256": "80cf845122cbc4c1ee21aea7c1273db50e92da23e9542d26c98e94890217fae9"
+}

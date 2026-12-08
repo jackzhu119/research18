@@ -1,0 +1,11 @@
+{
+  "round": "round-93",
+  "started_at_utc": "2026-12-08T03:22:29+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_bow_robustness/p95_reference_bow_robustness.py",
+  "state": "completed",
+  "pid": 5221,
+  "identity": "2524877",
+  "result_sha256": "b5392e426c415182b35426c2a946f6916b28af680b8581e53525440dc4cc2701",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T03:22:48+00:00"
+}
