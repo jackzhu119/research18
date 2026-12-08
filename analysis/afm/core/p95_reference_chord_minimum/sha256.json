@@ -1,0 +1,15 @@
+{
+  "checkpoint.json": "0d3e7edeffeecd32f544eada8176a64e4cf0f6711d28b94f83cbcefc46a34a98",
+  "exposure.json": "d3db9b421f3579ea2ae6c4688094e8d4fb91dc6145ab22a2d28e91d4207d2527",
+  "nested_equal_coverage-omission-proof.json": "68ca51abb39bd7c73c1422787e4e5e2457f0726ba023d90adfda950d772024e7",
+  "p95_reference_chord_minimum.py": "7506b3c00b1497187fb4bf40ee2c3fc127890eda6653adb7dbe76fff5433ec28",
+  "protocol.md": "1ddcb06badf4709ed5325053d0ad57beac2b0ee87cfc6191b5b526fe0f9c2d78",
+  "restricted_dual_support-omission-proof.json": "39097ee176946877b4cb68652aab30ab8ed4da89419f49a96a74e532ad590623",
+  "results.json": "40cfbfe93b56ed2235114a7fe1005e7afca31b6aa3a14fa25e3b3af43fc67c42",
+  "review.md": "8da6fa6d084fc1329a69a190849629bf68c655ec754a5812712b74f82bcde98c",
+  "run.log": "7f365640cc15e766b3766ee41d241d5ef90399f53137037a6eee06f21880b1b6",
+  "status.json": "3e7de44c5513908976967b533c2ebb8f50019a8ffb2b26ed3d09d609735add5b",
+  "theory.md": "93cf4b0642e6b8f68faefb8685ce9ec4f6dc59b7e6847aa41e805051329b4fb0",
+  "verification.json": "bee5d6ad9a51a8d04e7b6cae79c857620f29de04cd98bcd8f310755a157ee5b7",
+  "verify_reference_chord_minimum.py": "cd1ba15431331437e0801bbacb8a3975e6497e1cb08079b77f3c97576b25b786"
+}

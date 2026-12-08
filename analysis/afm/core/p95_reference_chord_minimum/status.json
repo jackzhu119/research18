@@ -1,0 +1,11 @@
+{
+  "round": "round-97",
+  "started_at_utc": "2026-12-08T07:20:23+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_chord_minimum/p95_reference_chord_minimum.py",
+  "state": "completed",
+  "pid": 6755,
+  "identity": "3952265",
+  "result_sha256": "40cfbfe93b56ed2235114a7fe1005e7afca31b6aa3a14fa25e3b3af43fc67c42",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T07:20:28+00:00"
+}

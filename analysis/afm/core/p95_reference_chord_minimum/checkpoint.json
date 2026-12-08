@@ -1,0 +1,130 @@
+{
+  "parent_R96_result_sha256": "37f13cef0835d03cd0cd0cc71a18283f1900303b4ba8a755150893962c39a909",
+  "parent_R96_verification_sha256": "fa3c7182a0cfdc4e98673dfa8096df3165e70601af48e60eecb468b202e30441",
+  "program_sha256": "7506b3c00b1497187fb4bf40ee2c3fc127890eda6653adb7dbe76fff5433ec28",
+  "protocol_sha256": "1ddcb06badf4709ed5325053d0ad57beac2b0ee87cfc6191b5b526fe0f9c2d78",
+  "theory_sha256": "93cf4b0642e6b8f68faefb8685ce9ec4f6dc59b7e6847aa41e805051329b4fb0",
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "target_P95_exact_nm": [
+    "-11838326436567840711838225636645",
+    "150249478497943342797915984756736"
+  ],
+  "sign_margin_nm": 0.07879113162266242,
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "main_LP_reoptimizations": 0,
+  "total_budget_seconds": 120.0,
+  "controls": {
+    "opposing": {
+      "all_chords_loss_exact": [
+        "15",
+        "32"
+      ],
+      "one_chord_released_loss_exact": [
+        [
+          "3",
+          "4"
+        ],
+        [
+          "3",
+          "4"
+        ]
+      ],
+      "minimum_exact_count": 2
+    },
+    "matched": {
+      "all_chords_loss_exact": [
+        "15",
+        "8"
+      ],
+      "one_chord_released_loss_exact": [
+        [
+          "15",
+          "8"
+        ],
+        [
+          "15",
+          "8"
+        ]
+      ],
+      "minimum_exact_count": 0
+    },
+    "null_middle": {
+      "all_chords_loss_exact": [
+        "1",
+        "2"
+      ],
+      "sufficient_chord_centers_exact": [
+        [
+          "1",
+          "4"
+        ],
+        [
+          "3",
+          "4"
+        ]
+      ]
+    }
+  },
+  "cases": [
+    {
+      "design": "restricted_dual_support",
+      "reference_readouts": 112,
+      "chord_constraints": 102,
+      "winning_certificates": [
+        "R90_reoptimized"
+      ],
+      "full_chord_radius_nm": 112.06221410011099,
+      "no_chord_radius_nm": 9.628055595530457,
+      "minimum_chords_to_preserve_exact_radius_bounds": [
+        102,
+        102
+      ],
+      "single_omissions_with_strict_layout_loss": 102,
+      "strict_radius_drop_lower_bounds_range_nm": [
+        1.230980152237564e-13,
+        62.87770644150797
+      ],
+      "omission_proof": "restricted_dual_support-omission-proof.json",
+      "omission_proof_sha256": "39097ee176946877b4cb68652aab30ab8ed4da89419f49a96a74e532ad590623"
+    },
+    {
+      "design": "nested_equal_coverage",
+      "reference_readouts": 112,
+      "chord_constraints": 102,
+      "winning_certificates": [
+        "fixed_curvature_objective"
+      ],
+      "full_chord_radius_nm": 220.67562156881166,
+      "no_chord_radius_nm": 18.175165482486797,
+      "minimum_chords_to_preserve_exact_radius_bounds": [
+        102,
+        102
+      ],
+      "single_omissions_with_strict_layout_loss": 102,
+      "strict_radius_drop_lower_bounds_range_nm": [
+        6.661746951030007e-16,
+        147.75271235292644
+      ],
+      "omission_proof": "nested_equal_coverage-omission-proof.json",
+      "omission_proof_sha256": "68ca51abb39bd7c73c1422787e4e5e2457f0726ba023d90adfda950d772024e7"
+    }
+  ],
+  "stage": "layout_complete"
+}
