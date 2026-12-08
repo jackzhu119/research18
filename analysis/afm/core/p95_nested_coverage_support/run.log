@@ -1,0 +1,2 @@
+{"design": "restricted_dual_support", "refs": 112, "new_lp_statuses": [0], "certified_distance_lower_nm": 0.10439265440927922, "excludes": true}
+{"design": "nested_equal_coverage", "refs": 112, "new_lp_statuses": [0, 1, 1, 1], "certified_distance_lower_nm": 0.054853149943861895, "excludes": false}

@@ -1,0 +1,19 @@
+{
+  "checkpoint.json": "8e2ca458835eaf5236ebd1af1d0748b46ce125484a1605fc730ef578e585e7d2",
+  "exposure.json": "11df63b9a0eaf12dbfd22b3aa56e56de60552b50636654224f171ed1ecebadf7",
+  "nested-designs.npz": "8b61019f17ec9625f44af2e9b25dcebc6828f959a3a0702448e4461935f2dba3",
+  "nested_equal_coverage-stage-1.npz": "02771e1776de742ef1cfa9bdeca8a6f576ce13eace0781ca9bfc25be8d6bd3a8",
+  "nested_equal_coverage-stage-2.npz": "f5f8f0105094415ac2777fc4b3c8ba96629a5666dbae2c536e62c7a1cbc80069",
+  "nested_equal_coverage-stage-3.npz": "55e78fa4aff70f5dbfb6cc36e32a3b27eddc7fbca4df2c1e25c3d7c45fe48f1c",
+  "nested_equal_coverage-stage-4.npz": "f03090b526dfa38372ee048162e7df57c1bf6640933de6dde0942cc3c581419d",
+  "p95_nested_coverage_support.py": "5005de70982bb40b97d55558ef74f19451a2ffd631efbe80b629b37ecf8312b2",
+  "protocol.md": "4612b7c327f7350e84f7ffc8a9b9f643fb2a40ce386ee8998eda7032c07e369f",
+  "restricted_dual_support-stage-1.npz": "e7c86fe1e23d625d840ac074ab3ef3acc2737944564d26ce6216056a2228f723",
+  "results.json": "29c608356a45b8bac7ea0b6baa0d83e83d23ef5aebbcfba0a4d924ea4400576f",
+  "review.md": "347f9855f919edc40665550e336087485ac2c1c31d6aa7cc730d1cbd1e2f11c6",
+  "run.log": "a21f99d73e5457cb9224005f4ba0e374a4c5fda15861035386ab7832db8918be",
+  "status.json": "e100d44af72b4c14eb258f347b789653739805498def1bd6daf8928a26ae228b",
+  "theory.md": "dcba3db50e148cb1ae47449e2a50ff81fafc707cb7070ca59d92bef6f29d3688",
+  "verification.json": "b45d8605c97b5222da409dcda71d21fafe38c633743febf3696a3eaaa5a1a6d6",
+  "verify_nested_coverage_support.py": "ac6596e213599b683155035ceca27303061e8d32b6692da1f1bfc5c956ec4684"
+}

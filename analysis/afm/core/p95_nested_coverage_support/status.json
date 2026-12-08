@@ -1,0 +1,11 @@
+{
+  "round": "round-90",
+  "started_at_utc": "2026-12-08T00:13:19+00:00",
+  "program": "/workspace/afm-research/core/p95_nested_coverage_support/p95_nested_coverage_support.py",
+  "state": "completed",
+  "pid": 1623,
+  "identity": "1389881",
+  "result_sha256": "29c608356a45b8bac7ea0b6baa0d83e83d23ef5aebbcfba0a4d924ea4400576f",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T00:13:59+00:00"
+}

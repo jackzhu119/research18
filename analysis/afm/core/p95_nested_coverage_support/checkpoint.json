@@ -1,0 +1,858 @@
+{
+  "parent_R89_result_sha256": "d1405ae12d8681db487d9ea6daa3289483b21a6c0f89955289b31c320521a82b",
+  "parent_R89_verification_sha256": "3f0d24f0f0848ee82a0f905351447649004a5f4a43b0f48e5c29c1b124189d26",
+  "program_sha256": "5005de70982bb40b97d55558ef74f19451a2ffd631efbe80b629b37ecf8312b2",
+  "protocol_sha256": "4612b7c327f7350e84f7ffc8a9b9f643fb2a40ce386ee8998eda7032c07e369f",
+  "theory_sha256": "dcba3db50e148cb1ae47449e2a50ff81fafc707cb7070ca59d92bef6f29d3688",
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "first_fold_outer_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "per_layout_main_LP_seconds": 16.0,
+  "per_stage_LP_seconds": 4.0,
+  "max_stages": 4,
+  "add_per_stage": 8,
+  "per_fast_row_seconds": 0.03125,
+  "total_budget_seconds": 120.0,
+  "new_real_acquisitions": 0,
+  "controls": {
+    "pinned_peak_response": 1.0,
+    "only_half_response_old_theta_upper": 2.0,
+    "counterexample_old_theta_after_peak_loss": 1.5
+  },
+  "parent_224_raw_system_sha256": "d0188b199c5f44096dbd72c84f63cf3f94d4061608c4e437100aedf8454cf698",
+  "source_R89_stage_certificate_sha256": "58bed10e1e4c2dc5a24829458b652d29af1c7160ca5e5a31f7ebd5a55f854c50",
+  "same_budget_224_distance_lower_exact_nm": [
+    "1423442184079305727604618301599443311585940869975981447642260620797630029319843964863350690003367667182728735011188760285863217615851647471",
+    "13645962991601733193898351816341200456340271430822214812057856258531408377564537995306450149204323375059220351262688090409209430016000000000"
+  ],
+  "original_target_P95_exact_nm": [
+    "-11838326436567840711838225636645",
+    "150249478497943342797915984756736"
+  ],
+  "archived_compatible_distance_upper_nm": 0.7787802058907211,
+  "initial_active_aperture_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    25,
+    26,
+    43,
+    47,
+    53,
+    67,
+    70,
+    80,
+    85,
+    88,
+    91,
+    93,
+    95,
+    107
+  ],
+  "design_file": "nested-designs.npz",
+  "design_sha256": "8b61019f17ec9625f44af2e9b25dcebc6828f959a3a0702448e4461935f2dba3",
+  "pinned_reference_indices": [
+    0,
+    1,
+    9,
+    693,
+    694,
+    696,
+    697,
+    698,
+    699,
+    700,
+    701
+  ],
+  "pinned_original_track_endpoints": [
+    0,
+    1,
+    693,
+    694
+  ],
+  "pinned_original_peak_index": 9,
+  "source_active_reference_count": 106,
+  "references_per_layout": 112,
+  "per_long_track_reference_count": [
+    55,
+    51
+  ],
+  "stage": "design_complete",
+  "cases": [
+    {
+      "design": "restricted_dual_support",
+      "reference_readouts": 112,
+      "original_row_mask_sha256": "6f8ed9e4ffab9c225e5efdba8ecf10cb91385edd202cd8068f66b17dfa34745c",
+      "full_distance_projection_sha256": "3fc73c9d6493fcfa52a3271943832c8390b79d62111a29b0d0d556493e8dabac",
+      "omitted_source_nonzero_rows": 0,
+      "transported_certificate": {
+        "transferred_box_lower_exact_nm": [
+          "-307430210070128201203141219255970120492648989831117425780032853",
+          "6582018229284824168619876730229402019930943462534319453394436096"
+        ],
+        "transferred_R65_lower_exact_nm": [
+          "-2973249948821150643911081990876369904536061341237205744623274457765757",
+          "64277521770359611021678483693646504100888119751311713412055040000000000"
+        ],
+        "transferred_R81_lower_exact_nm": [
+          "-578787198164175318653098891734788754206372311920397616454389379327881",
+          "12855504354071922204335696738729300820177623950262342682411008000000000"
+        ],
+        "aperture_allowance_exact_nm": [
+          "2286682424116302353385616734565440056829057842008321397529796920302179335674827859211911774399945949340697527",
+          "14450073032590926043527028839576008912791615962367542633863513665004641302748919061218168242552383705583429128372092928"
+        ],
+        "aperture_allowance_nm": 1.5824711881793832e-10,
+        "certified_box_distance_lower_exact_nm": [
+          "2151087781916667425686512953760633796437197629124537611832502721804489777456187479906957924758519938907504572028430479967475640588361",
+          "20960199155100262185827868389900083900938656917742921951320867213104243267939130360790707429177840704090962459539488906868545684504576"
+        ],
+        "certified_box_distance_lower_nm": 0.10262725873924922,
+        "certified_full_fast_distance_lower_exact_nm": [
+          "1423442184079305727604618301599443311585940869975981447642260620797630029319843964863350690003367667182728735011188760285863217615851647471",
+          "13645962991601733193898351816341200456340271430822214812057856258531408377564537995306450149204323375059220351262688090409209430016000000000"
+        ],
+        "certified_full_fast_distance_lower_nm": 0.10431232921819797,
+        "adaptive_direction_nonzeros": 16,
+        "excludes_sign_margin_ball": true
+      },
+      "stages": [
+        {
+          "active_aperture_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            25,
+            26,
+            43,
+            47,
+            53,
+            67,
+            70,
+            80,
+            85,
+            88,
+            91,
+            93,
+            95,
+            107
+          ],
+          "stage_matrix_shape": [
+            5800,
+            26147
+          ],
+          "stage_matrix_sha256": "7b97a330f3d0918498329dec5266bf66e870a61299893ff90b4bbc8f3f94cd9c",
+          "solver_status": 0,
+          "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lp_wall_seconds": 3.5868624309987354,
+          "returned_signed_dual": true,
+          "numeric_relaxed_distance_nm": 0.10272106785885793,
+          "rank_free_support": {
+            "original_direction": [
+              [
+                4,
+                "-2703085709314783",
+                "4611686018427387904"
+              ],
+              [
+                10,
+                "-7002572725669053",
+                "576460752303423488"
+              ],
+              [
+                25,
+                "-107938094316199",
+                "144115188075855872"
+              ],
+              [
+                26,
+                "-8812036612843717",
+                "18446744073709551616"
+              ],
+              [
+                43,
+                "-3526575623457539",
+                "288230376151711744"
+              ],
+              [
+                47,
+                "405766499346657",
+                "144115188075855872"
+              ],
+              [
+                53,
+                "1606734429552655",
+                "1152921504606846976"
+              ],
+              [
+                67,
+                "783519002566901",
+                "9007199254740992"
+              ],
+              [
+                70,
+                "-4886512309939951",
+                "144115188075855872"
+              ],
+              [
+                80,
+                "4089485424874831",
+                "1152921504606846976"
+              ],
+              [
+                85,
+                "941021906167967",
+                "72057594037927936"
+              ],
+              [
+                88,
+                "-3756936836868741",
+                "72057594037927936"
+              ],
+              [
+                91,
+                "4095057770494859",
+                "18014398509481984"
+              ],
+              [
+                93,
+                "-3450544170227059",
+                "9007199254740992"
+              ],
+              [
+                95,
+                "2971855202443871",
+                "18014398509481984"
+              ],
+              [
+                107,
+                "-41216574910193",
+                "9007199254740992"
+              ]
+            ],
+            "norm_l1": [
+              "18446744073709556225",
+              "18446744073709551616"
+            ],
+            "target_linear_value_nm": [
+              "-51737313775529195484974449049147925998573474522063",
+              "346451709632485882714829610015247675405262674460672"
+            ],
+            "box_lower_nm": [
+              "-2340797079715040402920339262496599133211970059132287806631",
+              "50216813883093446110686315385661331328818843555712276103168"
+            ],
+            "four_point_lower_nm": [
+              "-1483611033616029073169226632353115261637436237414703207737728929248557",
+              "32138760885179805510839241846823252050444059875655856706027520000000000"
+            ],
+            "all_fast_lower_nm": [
+              "-44079176131216288012219237366139903101864088276759556796154845879",
+              "980797146154168869349342097376197877515993038197505392640000000000"
+            ],
+            "known_physical_upper_nm": [
+              "-405083002554493666617885090519113",
+              "332306998946228968225951765070086144"
+            ]
+          },
+          "moment_adjusted_support": {
+            "aperture_allowance_exact_nm": [
+              "1829345939293042655164269849426146401184480812303840012508843495522612605361538661200275268656350220463063799",
+              "11560058426072746899126789452715865731772074742508819948424182068923843343525123358101973165814159414899935506889441280"
+            ],
+            "aperture_allowance_nm": 1.582471188179383e-10,
+            "certified_box_distance_lower_exact_nm": [
+              "1076526704510046755244333264464181414185387987903945028982352613517709376318783783129033679092267158655164080728751564406537470387647",
+              "10480099577550136590682169430101293626480352046457345866858780543202480767176658902454696257291880132709071746707988471297315805593600"
+            ],
+            "certified_box_distance_lower_nm": 0.10272103776724793,
+            "certified_full_fast_distance_lower_exact_nm": [
+              "10684037239980708516576545260915755807588202331626367060050261025227261557701986652829752509898782701734941788550765751628203423794290373831",
+              "102344722437013052643380560840832945571097187953685018231042778742211726241959559594284143137616016920987028776445199915012849664000000000000"
+            ],
+            "certified_full_fast_distance_lower_nm": 0.10439265440927922,
+            "adaptive_direction_nonzeros": 16,
+            "excludes_sign_margin_ball": true
+          },
+          "finite_original_candidate": {
+            "line_fraction": [
+              "221538446899557632",
+              "221544785380927995"
+            ],
+            "minimum_raw_input_slack_nm": [
+              "0",
+              "1"
+            ],
+            "distance_exact_nm": [
+              "34554473804738313076238187420741267731593536404023556723622621564580508167",
+              "321931998523858538793395767972523799810246646442028820232558047658571202560"
+            ],
+            "actual_P95_exact_nm": [
+              "-17502759030917084801173934370185493735787441357192120795763",
+              "1543941815263508554778032029356329691540472239199643867545600"
+            ],
+            "actual_P95_nm": -0.01133641103433023,
+            "in_sign_margin_ball": false,
+            "fast_three_point_audit": {
+              "known_stencils": 25655,
+              "violations": 2450,
+              "maximum_excess_exact_nm": [
+                "768356828770149005929842024051653355969280877",
+                "1021694989196721999872358567357972480000000000"
+              ],
+              "at_first_pixel_yx": [
+                178,
+                60
+              ],
+              "signed_value_at_peak_exact_nm": [
+                "-1275172267264775146966834405897271",
+                "1596398420619878124800560261496832"
+              ],
+              "maximum_excess_nm": 0.7520413008722371
+            },
+            "continuous_surface_certified": false
+          },
+          "certificate": "restricted_dual_support-stage-1.npz",
+          "certificate_sha256": "e7c86fe1e23d625d840ac074ab3ef3acc2737944564d26ce6216056a2228f723",
+          "added_for_next_stage": []
+        }
+      ],
+      "best_distance_lower_exact_nm": [
+        "10684037239980708516576545260915755807588202331626367060050261025227261557701986652829752509898782701734941788550765751628203423794290373831",
+        "102344722437013052643380560840832945571097187953685018231042778742211726241959559594284143137616016920987028776445199915012849664000000000000"
+      ],
+      "best_distance_lower_nm": 0.10439265440927922,
+      "excludes_frozen_open_ball": true
+    },
+    {
+      "design": "nested_equal_coverage",
+      "reference_readouts": 112,
+      "original_row_mask_sha256": "f823e9d1e6013fb1f170e7f7db495d182252829eaee305c4f7f7a2e8882a91c7",
+      "full_distance_projection_sha256": "2009b5ff07fad4338991e31c40b57d03ca9770ab286a2808beeb2d13233a4a30",
+      "omitted_source_nonzero_rows": 59,
+      "transported_certificate": {
+        "transferred_box_lower_exact_nm": [
+          "-45213087591522810293465943386266768438693848673074792888622304531959",
+          "6582018229284824168619876730229402019930943462534319453394436096"
+        ],
+        "transferred_R65_lower_exact_nm": [
+          "-441534032859906036375765094651205484386491748250841727977634967509838955791",
+          "64277521770359611021678483693646504100888119751311713412055040000000000"
+        ],
+        "transferred_R81_lower_exact_nm": [
+          "-441533967637210921624549449313170629781480024485101299122674174660620236607",
+          "64277521770359611021678483693646504100888119751311713412055040000000000"
+        ],
+        "aperture_allowance_exact_nm": [
+          "2286682424116302353385616734565440056829057842008321397529796920302179335674827859211911774399945949340697527",
+          "14450073032590926043527028839576008912791615962367542633863513665004641302748919061218168242552383705583429128372092928"
+        ],
+        "aperture_allowance_nm": 1.5824711881793832e-10,
+        "certified_box_distance_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "certified_box_distance_lower_nm": 0.0,
+        "certified_full_fast_distance_lower_exact_nm": [
+          "0",
+          "1"
+        ],
+        "certified_full_fast_distance_lower_nm": 0.0,
+        "adaptive_direction_nonzeros": 16,
+        "excludes_sign_margin_ball": false
+      },
+      "stages": [
+        {
+          "active_aperture_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            25,
+            26,
+            43,
+            47,
+            53,
+            67,
+            70,
+            80,
+            85,
+            88,
+            91,
+            93,
+            95,
+            107
+          ],
+          "stage_matrix_shape": [
+            5800,
+            26147
+          ],
+          "stage_matrix_sha256": "dcfe53bd6ce8cee0d45f63eb56c8078d03b7c8e32485b45ee2df54b148e8f896",
+          "solver_status": 0,
+          "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lp_wall_seconds": 3.855278035000083,
+          "returned_signed_dual": true,
+          "numeric_relaxed_distance_nm": 0.10111848602102179,
+          "rank_free_support": {
+            "original_direction": [
+              [
+                4,
+                "-3804026271134233",
+                "4611686018427387904"
+              ],
+              [
+                10,
+                "-1913416979208359",
+                "288230376151711744"
+              ],
+              [
+                25,
+                "-4243480664356357",
+                "9223372036854775808"
+              ],
+              [
+                26,
+                "-2815905989824803",
+                "9223372036854775808"
+              ],
+              [
+                43,
+                "-36322261137899",
+                "18014398509481984"
+              ],
+              [
+                47,
+                "143684600255889",
+                "72057594037927936"
+              ],
+              [
+                67,
+                "4689556208215543",
+                "72057594037927936"
+              ],
+              [
+                70,
+                "-1697640166134163",
+                "36028797018963968"
+              ],
+              [
+                80,
+                "6794278236324417",
+                "1152921504606846976"
+              ],
+              [
+                85,
+                "6791857366034059",
+                "576460752303423488"
+              ],
+              [
+                88,
+                "-3976807746940039",
+                "72057594037927936"
+              ],
+              [
+                91,
+                "8217625362451067",
+                "36028797018963968"
+              ],
+              [
+                93,
+                "-6867169838702327",
+                "18014398509481984"
+              ],
+              [
+                95,
+                "421587763081327",
+                "2251799813685248"
+              ],
+              [
+                107,
+                "-3565355466633843",
+                "576460752303423488"
+              ]
+            ],
+            "norm_l1": [
+              "4611686018427098577",
+              "4611686018427387904"
+            ],
+            "target_linear_value_nm": [
+              "-25296780100219132603460222064834052855633900730609",
+              "173225854816242941357414805007623837702631337230336"
+            ],
+            "box_lower_nm": [
+              "-1359532170214175097013662200904120294232808102530878504252585",
+              "12855504354071922204335696738729300820177623950262342682411008"
+            ],
+            "four_point_lower_nm": [
+              "-434066779919490039188676671710505401513665288409280341001635226844953939",
+              "4113761393303015105387422956393376262456839664083949658371522560000000000"
+            ],
+            "all_fast_lower_nm": [
+              "-750188512434841303636538604247008368511155324758867513600999466298842471",
+              "8227522786606030210774845912786752524913679328167899316743045120000000000"
+            ],
+            "known_physical_upper_nm": [
+              "-60222728668421882968490292071949",
+              "83076749736557242056487941267521536"
+            ]
+          },
+          "moment_adjusted_support": {
+            "aperture_allowance_exact_nm": [
+              "762227498633441657659245127934938415832200950085303615171922194581051289443254087044102149598253313953004481",
+              "4816691010863341149270776736832218471729420016904504247027066695263209702968572084294665673232207390720406185727492096"
+            ],
+            "aperture_allowance_nm": 1.582471237856755e-10,
+            "certified_box_distance_lower_exact_nm": [
+              "105531051028521700687311727413351920326565887090064331326911838186381028987180908649846923385657236517436220069002517075518069705519",
+              "2620024894387369118467933601680617050422390021094841397826876659207271711413191380206391094657915794536751695348752969240746982899712"
+            ],
+            "certified_box_distance_lower_nm": 0.040278644395551684,
+            "certified_full_fast_distance_lower_exact_nm": [
+              "1437166183884812884196345516223115761869437558286472970641236079854864227668002384816299048248446191939939221191728401639344350285210812251483",
+              "26200248943873691184679336016806170504223900210948413978268766592072717114131913802063910946579157945367516953487529692407469828997120000000000"
+            ],
+            "certified_full_fast_distance_lower_nm": 0.054853149943861895,
+            "adaptive_direction_nonzeros": 15,
+            "excludes_sign_margin_ball": false
+          },
+          "finite_original_candidate": {
+            "line_fraction": [
+              "5988623186151233536",
+              "5989110812981309245"
+            ],
+            "minimum_raw_input_slack_nm": [
+              "0",
+              "1"
+            ],
+            "distance_exact_nm": [
+              "24070237776380233569989669323881977792374679618302331852497878002068137469",
+              "135983115818485809952401907982015616289028984022787052541532361360188375040"
+            ],
+            "actual_P95_exact_nm": [
+              "-30795943049461875347255692179899025790038953160200893325303",
+              "5217251336174248789210017089660320687820983590069472539443200"
+            ],
+            "actual_P95_nm": -0.005902714104635064,
+            "in_sign_margin_ball": false,
+            "fast_three_point_audit": {
+              "known_stencils": 25655,
+              "violations": 2293,
+              "maximum_excess_exact_nm": [
+                "20947915913847499320920508655445878510558409627",
+                "27619898599038190257684454159396372480000000000"
+              ],
+              "at_first_pixel_yx": [
+                171,
+                130
+              ],
+              "signed_value_at_peak_exact_nm": [
+                "86870522317754953522166796089773611",
+                "107890228902492930694079899060142080"
+              ],
+              "maximum_excess_nm": 0.7584356560446233
+            },
+            "continuous_surface_certified": false
+          },
+          "certificate": "nested_equal_coverage-stage-1.npz",
+          "certificate_sha256": "02771e1776de742ef1cfa9bdeca8a6f576ce13eace0781ca9bfc25be8d6bd3a8",
+          "added_for_next_stage": [
+            54,
+            55,
+            81,
+            74,
+            75,
+            86,
+            82,
+            79
+          ]
+        },
+        {
+          "active_aperture_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            25,
+            26,
+            43,
+            47,
+            53,
+            54,
+            55,
+            67,
+            70,
+            74,
+            75,
+            79,
+            80,
+            81,
+            82,
+            85,
+            86,
+            88,
+            91,
+            93,
+            95,
+            107
+          ],
+          "stage_matrix_shape": [
+            5816,
+            26147
+          ],
+          "stage_matrix_sha256": "e642b57f5459387289227a14098d397524ba051a170ee1cc26a71c01c4fcd2e0",
+          "solver_status": 1,
+          "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+          "lp_wall_seconds": 4.108017652000854,
+          "returned_signed_dual": false,
+          "numeric_relaxed_distance_nm": null,
+          "rank_free_support": null,
+          "moment_adjusted_support": {
+            "aperture_allowance_exact_nm": [
+              "0",
+              "1"
+            ],
+            "aperture_allowance_nm": 0.0,
+            "certified_box_distance_lower_exact_nm": [
+              "0",
+              "1"
+            ],
+            "certified_box_distance_lower_nm": 0.0,
+            "certified_full_fast_distance_lower_exact_nm": [
+              "0",
+              "1"
+            ],
+            "certified_full_fast_distance_lower_nm": 0.0,
+            "adaptive_direction_nonzeros": 0,
+            "excludes_sign_margin_ball": false
+          },
+          "finite_original_candidate": null,
+          "certificate": "nested_equal_coverage-stage-2.npz",
+          "certificate_sha256": "f5f8f0105094415ac2777fc4b3c8ba96629a5666dbae2c536e62c7a1cbc80069",
+          "added_for_next_stage": [
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "active_aperture_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            25,
+            26,
+            43,
+            47,
+            53,
+            54,
+            55,
+            67,
+            70,
+            74,
+            75,
+            79,
+            80,
+            81,
+            82,
+            85,
+            86,
+            88,
+            91,
+            93,
+            95,
+            107
+          ],
+          "stage_matrix_shape": [
+            5832,
+            26147
+          ],
+          "stage_matrix_sha256": "f5ba70624fd83f931ddf95c7d8aee5775d6dc280147e932f8995391e1b40c962",
+          "solver_status": 1,
+          "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+          "lp_wall_seconds": 4.117250711000452,
+          "returned_signed_dual": false,
+          "numeric_relaxed_distance_nm": null,
+          "rank_free_support": null,
+          "moment_adjusted_support": {
+            "aperture_allowance_exact_nm": [
+              "0",
+              "1"
+            ],
+            "aperture_allowance_nm": 0.0,
+            "certified_box_distance_lower_exact_nm": [
+              "0",
+              "1"
+            ],
+            "certified_box_distance_lower_nm": 0.0,
+            "certified_full_fast_distance_lower_exact_nm": [
+              "0",
+              "1"
+            ],
+            "certified_full_fast_distance_lower_nm": 0.0,
+            "adaptive_direction_nonzeros": 0,
+            "excludes_sign_margin_ball": false
+          },
+          "finite_original_candidate": null,
+          "certificate": "nested_equal_coverage-stage-3.npz",
+          "certificate_sha256": "55e78fa4aff70f5dbfb6cc36e32a3b27eddc7fbca4df2c1e25c3d7c45fe48f1c",
+          "added_for_next_stage": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27
+          ]
+        },
+        {
+          "active_aperture_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            43,
+            47,
+            53,
+            54,
+            55,
+            67,
+            70,
+            74,
+            75,
+            79,
+            80,
+            81,
+            82,
+            85,
+            86,
+            88,
+            91,
+            93,
+            95,
+            107
+          ],
+          "stage_matrix_shape": [
+            5848,
+            26147
+          ],
+          "stage_matrix_sha256": "905c7858fe63ad5e71c17bf46a13a9d9abf44c922fcdb8639b4e3fa6a0b35b2a",
+          "solver_status": 1,
+          "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+          "lp_wall_seconds": 4.13561654500154,
+          "returned_signed_dual": false,
+          "numeric_relaxed_distance_nm": null,
+          "rank_free_support": null,
+          "moment_adjusted_support": {
+            "aperture_allowance_exact_nm": [
+              "0",
+              "1"
+            ],
+            "aperture_allowance_nm": 0.0,
+            "certified_box_distance_lower_exact_nm": [
+              "0",
+              "1"
+            ],
+            "certified_box_distance_lower_nm": 0.0,
+            "certified_full_fast_distance_lower_exact_nm": [
+              "0",
+              "1"
+            ],
+            "certified_full_fast_distance_lower_nm": 0.0,
+            "adaptive_direction_nonzeros": 0,
+            "excludes_sign_margin_ball": false
+          },
+          "finite_original_candidate": null,
+          "certificate": "nested_equal_coverage-stage-4.npz",
+          "certificate_sha256": "f03090b526dfa38372ee048162e7df57c1bf6640933de6dde0942cc3c581419d",
+          "added_for_next_stage": []
+        }
+      ],
+      "best_distance_lower_exact_nm": [
+        "1437166183884812884196345516223115761869437558286472970641236079854864227668002384816299048248446191939939221191728401639344350285210812251483",
+        "26200248943873691184679336016806170504223900210948413978268766592072717114131913802063910946579157945367516953487529692407469828997120000000000"
+      ],
+      "best_distance_lower_nm": 0.054853149943861895,
+      "excludes_frozen_open_ball": false
+    }
+  ]
+}
