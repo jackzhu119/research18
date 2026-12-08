@@ -1,0 +1,70 @@
+{
+  "result_sha256": "7cdb14451ce561bf114d990ab3fe43d8f7248ceefc65a90d75048e748bfb01f7",
+  "verification_status": "completed",
+  "verification_implementation_sha256": "41af44008c6d1b1892f8b0a24f7af1167c853e83e9d10e915c1caff7243d862b",
+  "program_sha256": "4c0318d698a8b482134924a6792142303e7a62a1f3a881963ee27fd51c787a46",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "protocol_sha256": "df7b328b4ef6bd2b2daa7d492c2e28b866451b960c26ff52c01fed0d457c15a9",
+  "theory_sha256": "197a037b048c568cdc55c933f01b6fa6a08ee8eb85003d63bf27d8433d1db37f",
+  "checkpoint_sha256": "460ca8e336a3a98052beda25cd9c7bc219a0c09ac3740e0730f1557087f537a4",
+  "reference_readouts": 112,
+  "fixed_direction_apertures": 15,
+  "frozen_fast_row_choices": {
+    "box": 24,
+    "R65": 1,
+    "R81": 231
+  },
+  "verified_methods": 2,
+  "fixed_fast_rows_per_replay": 256,
+  "exact_row_replays": 768,
+  "target_P95_nm": -0.07879113162266242,
+  "aperture_rounding_allowance_nm": 1.582471237856755e-10,
+  "physical_distance_upper_nm": 0.778780205890721,
+  "best_distance_lower_nm": 0.1018597923983599,
+  "new_certified_designs": [
+    "nested_equal_coverage"
+  ],
+  "curvature_gain_over_box_optimized_nm": 0.0007413307349389369,
+  "methods": {
+    "independent_box_objective": {
+      "certified_distance_lower_nm": 0.10111846166342098,
+      "certified_distance_lower_exact_nm": [
+        "264932886840317766214118687076659737939756775443717252461545365306633616867813139631570828055915061900705108367710035177799070419943",
+        "2620024894387369118467933601680617050422390021094841397826876659207271711413191380206391094657915794536751695348752969240746982899712"
+      ],
+      "independent_box_distance_nm": 0.10111846166342098,
+      "frozen_curvature_distance_nm": 0.08860779275966196,
+      "wall_seconds": 0.5653616890012927,
+      "solver_status": 0,
+      "signed_repaired_observation_rows": 1071,
+      "changed_multipliers": 1140,
+      "maximum_multiplier_repair": 7.237296818329077e-07,
+      "certificate_sha256": "2cdac1a79febd0eab93989ba1650160a48340f493d6d21afb6babd28d03f8d97"
+    },
+    "fixed_curvature_objective": {
+      "certified_distance_lower_nm": 0.1018597923983599,
+      "certified_distance_lower_exact_nm": [
+        "2668751918208322649715653234050766803375877366724543815267168728866752217723727997655047966658484229921540246836162847168784782262810812251483",
+        "26200248943873691184679336016806170504223900210948413978268766592072717114131913802063910946579157945367516953487529692407469828997120000000000"
+      ],
+      "independent_box_distance_nm": 0.08761520785419552,
+      "frozen_curvature_distance_nm": 0.1018597923983599,
+      "wall_seconds": 0.6892031780007528,
+      "solver_status": 0,
+      "signed_repaired_observation_rows": 1137,
+      "changed_multipliers": 1122,
+      "maximum_multiplier_repair": 9.5367431640625e-07,
+      "certificate_sha256": "21876fcb68a773a7f4bb6442d1cf91a3e588a47ac954275c8f40281a742d0671"
+    }
+  },
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

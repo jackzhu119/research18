@@ -1,0 +1,4 @@
+/workspace/afm-research/core/p95_coverage_multiplier_repair/p95_coverage_multiplier_repair.py:110: OptimizeWarning: Unrecognized options detected: {'small_matrix_value': 1e-12}. These will be passed to HiGHS verbatim.
+  fit = linprog(cost,A_ub=P,b_ub=d,bounds=bounds,method='highs-ipm',options={
+{"method": "independent_box_objective", "solver_status": 0, "proposal_available": true, "certified_distance_lower_nm": 0.10111846166342098, "excludes_frozen_open_ball": true}
+{"method": "fixed_curvature_objective", "solver_status": 0, "proposal_available": true, "certified_distance_lower_nm": 0.1018597923983599, "excludes_frozen_open_ball": true}

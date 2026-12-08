@@ -1,0 +1,11 @@
+{
+  "round": "round-92",
+  "started_at_utc": "2026-12-08T02:18:08+00:00",
+  "program": "/workspace/afm-research/core/p95_coverage_multiplier_repair/p95_coverage_multiplier_repair.py",
+  "state": "completed",
+  "pid": 4061,
+  "identity": "2138713",
+  "result_sha256": "7cdb14451ce561bf114d990ab3fe43d8f7248ceefc65a90d75048e748bfb01f7",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T02:18:18+00:00"
+}
