@@ -1,0 +1,2 @@
+{"stage": 1, "active_apertures": 16, "lp_status": 4, "distance_lower_nm": 0.0, "excludes": false}
+{"stage": 2, "active_apertures": 24, "lp_status": 0, "distance_lower_nm": 0.10431232921819797, "excludes": true}

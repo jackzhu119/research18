@@ -1,0 +1,16 @@
+{
+  "checkpoint.json": "2aef5996926f300af895d2fb4df1ca73aa9bea87394bbbddd2c3c749d83a28da",
+  "coverage-reference-rows.npz": "73b10d408814d6afeafeeeaa32eba3b52fbc0f4847241acba1806f774994718a",
+  "exposure.json": "6f51b7ff59e3a0aba183da5127a919826e53ad987242ca2a6c5415c907390d23",
+  "p95_coverage_lazy_projection.py": "c4f77a3d3a39db1fff5df925d3cae1bd36af70364315a2522c4730e109ad1bd1",
+  "projection-stage-1.npz": "c191add3eef2cf6f933e3704db5eb67048e4d3d7353cbd0e94062a4a7980e978",
+  "projection-stage-2.npz": "58bed10e1e4c2dc5a24829458b652d29af1c7160ca5e5a31f7ebd5a55f854c50",
+  "protocol.md": "eaac249e2384ff072fc438ad528ca4a2e828c85c9df82f900078d2e14ef5daf9",
+  "results.json": "d1405ae12d8681db487d9ea6daa3289483b21a6c0f89955289b31c320521a82b",
+  "review.md": "508e81ce410ac7e46c12c33930fb50a53099fec06da27c1f7d2e98c986ab3f74",
+  "run.log": "6b0cbf29392ceb886b0aa9c1385ee86e636c992affb7b84faf82e3c31a3f8973",
+  "status.json": "2d34e30c55ce0ee7879638d7dea65095755f368cbd806765223839da177d7e86",
+  "theory.md": "9ca214b5f54431d730c4630e1078f70a6427a04ecb54e76be357aac826839db6",
+  "verification.json": "3f0d24f0f0848ee82a0f905351447649004a5f4a43b0f48e5c29c1b124189d26",
+  "verify_coverage_lazy_projection.py": "43047cd5830761915f9f2f9b6f792de50c0ccb4f34c6930141091857d475be4c"
+}

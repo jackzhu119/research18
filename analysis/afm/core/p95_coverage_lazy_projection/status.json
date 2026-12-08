@@ -1,0 +1,11 @@
+{
+  "round": "round-89",
+  "started_at_utc": "2026-12-07T23:14:38+00:00",
+  "program": "/workspace/afm-research/core/p95_coverage_lazy_projection/p95_coverage_lazy_projection.py",
+  "state": "completed",
+  "pid": 1388,
+  "identity": "1037776",
+  "result_sha256": "d1405ae12d8681db487d9ea6daa3289483b21a6c0f89955289b31c320521a82b",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-07T23:14:58+00:00"
+}
