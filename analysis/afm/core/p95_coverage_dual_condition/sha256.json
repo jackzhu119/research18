@@ -1,0 +1,16 @@
+{
+  "checkpoint.json": "a8fb009abf35079b13e92961c0f70e6883188aaf6cfcb7d3330e3b14f31f1ac9",
+  "exposure.json": "531fcfb5a5c005cb58402e1b8868a26a86a955b07f914e2c62bb7da48c9ede29",
+  "fixed-original-indices.npz": "16918c4673a6ef8f771d618623836f11abc0a2fdb73ac7e3bd58d308b5d7229a",
+  "original_units-certificate.npz": "5cf212366bec586b855be12a8481e638dec3b1737ab9da5462f9be8f5794a8e6",
+  "p95_coverage_dual_condition.py": "d7bb5749f8ddbab56c3ea263dd2669e573a0309989a81a30a3dbd676d0b859cb",
+  "power_of_two-certificate.npz": "379aba69ceb207ff779afdb79f20e0d56750128e3db5b8f5fb2d3e7994f1f024",
+  "protocol.md": "df5bc3ae08b07df247cd468705c5a3203e9c7340119b74ed29f9337e0c146e97",
+  "results.json": "181b9cd51165111c5b009701a6966b06ea0c8137d480176862598257fc6bd898",
+  "review.md": "4c0bbaaf4b9d27ed17a875cdcb65263c311471724cb62ae58a7315aa9b5031f8",
+  "run.log": "b0197e963e37ba1b14aedcef0c0a0b7f9db66e4c0230c3bde9de656cd09c80b9",
+  "status.json": "8a074366410683789afa382e24b683048ba6ef5d8d505f01f7c71486754a5903",
+  "theory.md": "af64b3baf9b2fb05c2482f14755a403571d369b3e168441d644d7fa62288d232",
+  "verification.json": "46fe71466688a8100db68e6f96e6c43a04144982b083d5cebf7ea4600181696f",
+  "verify_coverage_dual_condition.py": "9e684a38fee35ece24fb0ea53deca4f17cd4fa6ac5843e4327d712406cb38d2f"
+}

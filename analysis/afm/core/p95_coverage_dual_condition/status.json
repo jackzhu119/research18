@@ -1,0 +1,11 @@
+{
+  "round": "round-91",
+  "started_at_utc": "2026-12-08T01:23:09+00:00",
+  "program": "/workspace/afm-research/core/p95_coverage_dual_condition/p95_coverage_dual_condition.py",
+  "state": "completed",
+  "pid": 2703,
+  "identity": "1808811",
+  "result_sha256": "181b9cd51165111c5b009701a6966b06ea0c8137d480176862598257fc6bd898",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T01:23:38+00:00"
+}
