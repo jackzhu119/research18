@@ -1,0 +1,235 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "e773a4b74fa1a546e887fac7931ddce1202ee89a90c266eddaf066a8c7adea21",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "203e8060dd1cc6f893bf631a4e0f66570f6bf071a3b15eec426e8fa33a7e93c5",
+  "proof_files_sha256": {
+    "controls.json": "06ad1569c0d7389bcf8e923e2601fa949f1d447945a9830da0dbbf34b7f78f6a",
+    "trial-R89_transported-shared.json": "f3f5fb1cb014459d85c61054d171c6d6ce60a941e1649b021fe90f79a4ea6d45",
+    "master-R89_transported-shared.json": "670f87c2bcb7e0767b9488ee27513b869afa0ecf21423de4351f99762220b805",
+    "actual-support-R89_transported-shared-0.json": "47b311345ac36412942b1e80d8693c267da896f04881c9bdd281fef016dd7011",
+    "actual-support-R89_transported-shared-1.json": "677a7a3c560b2d7775e79dd7f9d172f4f4ef77e91d555da3518e72c9656f2a0b",
+    "trial-R90_reoptimized-shared.json": "8c542022ad3c649ed8893b297e2870a2c519d5bd646f9ef10b4bf270d3d7a675",
+    "master-R90_reoptimized-shared.json": "06510992495217f5aa64f2c8ad20771c631a0f4cf345616bd7bf976b48b170c1",
+    "actual-support-R90_reoptimized-shared-0.json": "6b714e5d55aefc843ba529c204f162f529a10559802fab31bd6e600d328d2e3c",
+    "actual-support-R90_reoptimized-shared-1.json": "98389a5ebcd12bfa36169e8c2405160cc19139207f4a72e614d22fc4ab220839",
+    "trial-R89_transported-frozen_witnesses.json": "d30f879cfb00ad3f9e98529b465c56dead96439d449fe880d852f2e47c8bc8a9",
+    "master-R89_transported-frozen_witnesses.json": "80cbf711fe24d8a40f11124ffec62c2ce1b1aff3924468170408e49beada6ff2",
+    "actual-support-R89_transported-frozen_witnesses-0.json": "e950251085546c76e262073af772887de89d5691b1b104526b6c2a9c690263fd",
+    "actual-support-R89_transported-frozen_witnesses-1.json": "f34d39d65458d4d07411af8b5ab6926d9f6c2f07044e99d2658441981298be58",
+    "trial-R89_transported-separated_witnesses.json": "e5b85f21822a32061f446240cab3267600b9d810e9fac76137eb3ca7aaecf7d2",
+    "master-R89_transported-separated_witnesses.json": "44d3baa27b8baa86306c6f823f8cac24f342193b0ed5da3eaf28bd80462abce6",
+    "actual-support-R89_transported-separated_witnesses-0.json": "32772f10ac3574a36c83fac81f2bdb3258bf7dab2239a4e54750c1fa9415c8ab",
+    "actual-support-R89_transported-separated_witnesses-1.json": "949bc075b76983355aa90eaaa8b97bb84fa9564ae0e9f3d76c83381dcc993285",
+    "trial-R90_reoptimized-frozen_witnesses.json": "2a174f9b901f4dde98459c3f55d94c8fdbd944c3985b8108b78f81f4a8fa8d8a",
+    "master-R90_reoptimized-frozen_witnesses.json": "2fad7c676b0bd9cc74bb149a87e5d2e5a5bfb7e407a65f5ef612e1947c4b293b",
+    "actual-support-R90_reoptimized-frozen_witnesses-0.json": "15aad4dcf99a9e2cc787512f34d8c749c5a4937846b14d992ee16b07a6657b21",
+    "actual-support-R90_reoptimized-frozen_witnesses-1.json": "fa7d8b893bb8ba2d0f88a16e17a4811a0c80ec97afd0e564ad5d2dff864dd443",
+    "trial-R90_reoptimized-separated_witnesses.json": "31e0f85c673aa840c771df9175b71195ad2fde951f1ddd5f94face2d3a4b89f9",
+    "master-R90_reoptimized-separated_witnesses.json": "04488a6d2fd76311305bd6e6e4e330b47dc2507016dc014ae50982deae2ed9bc",
+    "actual-support-R90_reoptimized-separated_witnesses-0.json": "dcf626169ebff477a9b7c07984d90797d51f053c41ed754deacea993481a7795",
+    "actual-support-R90_reoptimized-separated_witnesses-1.json": "0e17d98d693d4227f42168736e1f1779a1d583d922599d37868bc6bd30b96a7f",
+    "second-stage-plan.json": "931d3554c3c6ce62cbc6f1f8af7111e150df31f2868db469df7d015ba3c42f23",
+    "verified-actual-layouts.json": "dcf303101f8b0cfb8c74d7fe7f2fd77a0e972a7fe25ac718dac51475d9da5e16"
+  },
+  "proof_artifacts": 27,
+  "replayed_original_witness_count": 307,
+  "replayed_separating_supports": 4,
+  "checked_masters": 6,
+  "checked_elastic_roots": [
+    {
+      "certificate": "R89_transported",
+      "method": "frozen_witnesses",
+      "interval_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "13",
+          "36028797018963968"
+        ]
+      ],
+      "row_count": 4710,
+      "interval": [
+        0.0,
+        3.608224830031759e-16
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "separated_witnesses",
+      "interval_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "21",
+          "72057594037927936"
+        ]
+      ],
+      "row_count": 4718,
+      "interval": [
+        0.0,
+        2.914335439641036e-16
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "frozen_witnesses",
+      "interval_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "47",
+          "72057594037927936"
+        ]
+      ],
+      "row_count": 4588,
+      "interval": [
+        0.0,
+        6.522560269672795e-16
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "separated_witnesses",
+      "interval_exact": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "3187",
+          "14699749183737298944"
+        ]
+      ],
+      "row_count": 4596,
+      "interval": [
+        0.0,
+        2.1680642031129743e-16
+      ]
+    }
+  ],
+  "replayed_actual_LPs": 12,
+  "replayed_actual_signed_rows": 1860,
+  "replayed_actual_original_positions": 636,
+  "candidate_summary": [
+    {
+      "certificate": "R89_transported",
+      "method": "shared_first_slot",
+      "allocation": [
+        17,
+        34
+      ],
+      "interval_nm": [
+        17.237399789637667,
+        17.237399789639817
+      ],
+      "actual_loss_over_numeric_master_incumbent": 4.414657388451793
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "shared_first_slot",
+      "allocation": [
+        15,
+        36
+      ],
+      "interval_nm": [
+        16.882899980034132,
+        16.882899980035212
+      ],
+      "actual_loss_over_numeric_master_incumbent": 4.416595925238164
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "frozen_witnesses",
+      "allocation": [
+        17,
+        34
+      ],
+      "interval_nm": [
+        19.979712996112116,
+        19.97971299611668
+      ],
+      "actual_loss_over_numeric_master_incumbent": 3.808724096969408
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "separated_witnesses",
+      "allocation": [
+        17,
+        34
+      ],
+      "interval_nm": [
+        12.61295435160927,
+        12.612954351609632
+      ],
+      "actual_loss_over_numeric_master_incumbent": 6.033258522785112
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "frozen_witnesses",
+      "allocation": [
+        15,
+        36
+      ],
+      "interval_nm": [
+        12.22808355646683,
+        12.228083556467059
+      ],
+      "actual_loss_over_numeric_master_incumbent": 6.097844107271573
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "separated_witnesses",
+      "allocation": [
+        15,
+        36
+      ],
+      "interval_nm": [
+        18.61537435895971,
+        18.61537435896117
+      ],
+      "actual_loss_over_numeric_master_incumbent": 4.005557224914604
+    }
+  ],
+  "pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "decisions": {
+    "R89_transported": {
+      "strict_target_exclusion": false,
+      "certified_target_attainment": false
+    },
+    "R90_reoptimized": {
+      "strict_target_exclusion": false,
+      "certified_target_attainment": false
+    }
+  },
+  "program_sha256": "b33b424f9eacb851966d22b4e0d96d05db84be78d9d3746cf3d8f0730548eb45",
+  "protocol_sha256": "ee3465670f1972d2812c604e8bbe1ee39e7fc3dee7c28de9cab4938620625859",
+  "theory_sha256": "f1bab20140d04e3573eeff5e933b791e3052b5ec584aa48626a473786415189b",
+  "checkpoint_sha256": "25dc9dc931e784b5be6e93e6a9246a1b1456f695d1bdca22253e0007c8333546",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 19.826114170995425,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

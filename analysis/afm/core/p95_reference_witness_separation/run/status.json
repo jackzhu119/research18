@@ -1,0 +1,11 @@
+{
+  "round": "round-116",
+  "started_at_utc": "2026-12-09T02:22:46+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_witness_separation/p95_reference_witness_separation.py",
+  "state": "completed",
+  "pid": 15291,
+  "identity": "10806496",
+  "result_sha256": "e773a4b74fa1a546e887fac7931ddce1202ee89a90c266eddaf066a8c7adea21",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-09T02:23:07+00:00"
+}

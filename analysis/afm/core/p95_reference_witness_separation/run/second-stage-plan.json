@@ -1,0 +1,120 @@
+[
+  {
+    "certificate": "R89_transported",
+    "method": "frozen_witnesses",
+    "model_sha256": "14464fb2629703ea5064c3303bb8f0730ef643648ceaa506d56e9bb064c7a582",
+    "shape": [
+      4709,
+      123
+    ],
+    "paired_clause_count": 3506,
+    "allocated_clause_counts": [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      26,
+      26,
+      26,
+      15,
+      24,
+      26,
+      28,
+      86,
+      87,
+      86,
+      86,
+      114,
+      117
+    ]
+  },
+  {
+    "certificate": "R89_transported",
+    "method": "separated_witnesses",
+    "model_sha256": "5b136f8debf757507abc6e57f4a0df9cfeeef849079b8b410fb62a552be46205",
+    "shape": [
+      4717,
+      123
+    ],
+    "paired_clause_count": 3510,
+    "allocated_clause_counts": [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      26,
+      26,
+      26,
+      15,
+      24,
+      26,
+      28,
+      86,
+      87,
+      86,
+      86,
+      114,
+      117
+    ]
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "method": "frozen_witnesses",
+    "model_sha256": "4367d3c2df777be035400953da2f1be1b46c53354cc88d611785404aa97f0ff2",
+    "shape": [
+      4587,
+      120
+    ],
+    "paired_clause_count": 3500,
+    "allocated_clause_counts": [
+      30,
+      30,
+      31,
+      28,
+      22,
+      22,
+      15,
+      14,
+      16,
+      18,
+      21,
+      86,
+      121,
+      117,
+      120,
+      120
+    ]
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "method": "separated_witnesses",
+    "model_sha256": "988a852bd6bb2049ecec4e8bbeb0256d122d9e46353bb212155e852905cbb380",
+    "shape": [
+      4595,
+      120
+    ],
+    "paired_clause_count": 3504,
+    "allocated_clause_counts": [
+      30,
+      30,
+      31,
+      28,
+      22,
+      22,
+      15,
+      14,
+      16,
+      18,
+      21,
+      86,
+      121,
+      117,
+      120,
+      120
+    ]
+  }
+]
