@@ -1,0 +1,116 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "a6bc458cb4028107e21848daa6577b831982a1527eaf28c2d38da9b065688bc7",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "88982f022fc1386c65ddae254bc4db4ff7231fbe1327445bdfdca6afd948be4f",
+  "proof_files_sha256": {
+    "R89_transported-track-0-proof.json": "fc55a0b80386436aa4dab4e38a7fef4ef5ce03201223a66d3e5eae11cd32ba04",
+    "R89_transported-track-1-proof.json": "821a446df41a6cb08dfdc1ffb45437ee4d11c5f8c4cc39b65945b737a6c017d2",
+    "R90_reoptimized-track-0-proof.json": "80868f3597c0a0ed42446de81af50b7d0a7260b24dfd8cb63ec493c7045ee2c2",
+    "R90_reoptimized-track-1-proof.json": "5f36b9e6104c7d6a8b6dd8af074e7d1737f6d18c5eff9be5b4405b1617c35483",
+    "pairing-plan.json": "ff6b7957912ec13a102f7b16bd4bdc23f10ab5cb6212824516cf95704ec7918a",
+    "R89_transported-zero_multiplier_only-actual-layout-proof.json": "4393b3ba495d5a83f8d0d8a5166eba8409896d7bf6c62a4ada720875e0a89e10",
+    "actual-support-R89_transported-zero_multiplier_only-0.json": "7097ffeeafa04adf6be8b0c042d4f4fef8d3dea5edb6cec5cb0ca30f58ffb2b9",
+    "actual-support-R89_transported-zero_multiplier_only-1.json": "0faecbee0d51c6813b7d25cff96e521430938a192c890d1d5f84ae294eee2e79",
+    "R89_transported-remove_positive_pairs-actual-layout-proof.json": "580b1c3505f8b4a56af60cca94684b9ca22ed39ee954df8b7a32dc8fb30ed901",
+    "actual-support-R89_transported-remove_positive_pairs-0.json": "2ed15a4a168df1bd2a900e5988597d864f61836cb1dec7463b78e1ad878448b3",
+    "R90_reoptimized-zero_multiplier_only-actual-layout-proof.json": "08e828f9877021783e16cd7f2e7bbae322b19f30334a545c9f67069feb449998",
+    "actual-support-R90_reoptimized-zero_multiplier_only-0.json": "bf4abd800a8d4b411833c6a58dfb4fe2cc4cbc598ee97c4c1862d4675245fd80",
+    "R90_reoptimized-remove_positive_pairs-actual-layout-proof.json": "4a5681cff65cf3ddbad243506556b1a177731227494d55910d6efc58d11be834",
+    "actual-support-R90_reoptimized-remove_positive_pairs-0.json": "b1be5aa91362db2b9393826217bf30a0599a8eefb96d960cfebc27775417c9f2",
+    "verified-actual-layouts.json": "1699f4194f27674ecfd20250b5e82f605bb219c60c38bee35de75e38f8e7141b"
+  },
+  "proof_artifacts": 15,
+  "replayed_original_records": 327,
+  "replayed_source_rows": 50954,
+  "replayed_source_positions": 17749,
+  "replayed_signed_dual_path_steps": 2602,
+  "replayed_new_actual_support_LPs": 5,
+  "replayed_new_actual_rows": 748,
+  "replayed_new_actual_positions": 271,
+  "strict_transport_gains_nm": {
+    "R89_transported": 0.9413783173838791,
+    "R90_reoptimized": 0.9442262969089947
+  },
+  "verified_attaining_layouts": [
+    {
+      "certificate": "R89_transported",
+      "method": "zero_multiplier_only",
+      "allocation": [
+        19,
+        32
+      ],
+      "exchange_distance_from_R108_start": 6,
+      "radius_nm": [
+        54.13759712457255,
+        54.13759712458414
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "remove_positive_pairs",
+      "allocation": [
+        19,
+        32
+      ],
+      "exchange_distance_from_R108_start": 5,
+      "radius_nm": [
+        55.07891942035455,
+        55.078919420366496
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "zero_multiplier_only",
+      "allocation": [
+        19,
+        32
+      ],
+      "exchange_distance_from_R108_start": 7,
+      "radius_nm": [
+        54.30798915974974,
+        54.30798915976145
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "remove_positive_pairs",
+      "allocation": [
+        19,
+        32
+      ],
+      "exchange_distance_from_R108_start": 6,
+      "radius_nm": [
+        55.25227412892562,
+        55.252274128937536
+      ]
+    }
+  ],
+  "actual_margin_from_query_nm": 1.132531030211656,
+  "actual_margin_from_fixed_27_24_upper_nm": 4.100516581007378,
+  "pooled_interval_nm": [
+    55.25227412892562,
+    76.09721433498851
+  ],
+  "program_sha256": "12d8e053d383aa1a0dfa02c8888e46ec6e6e54510ca982ca8f42b2a7d179f207",
+  "protocol_sha256": "ee75cc1d8a4a2704451fc8c25b2974ed9a041e9fa3dce0763ad41ccc3d80835e",
+  "theory_sha256": "8b875f97ac0d0015e7d83b1aeb8dc6b3ae1203ff1377c8cb11c62d68819fbcb8",
+  "checkpoint_sha256": "7547e28c56889f70e19984a113917e533a41cb478a6d13cddb1e130e50813c4c",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 13.117253026997787,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

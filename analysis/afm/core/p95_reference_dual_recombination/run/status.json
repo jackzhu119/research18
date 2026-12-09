@@ -1,0 +1,11 @@
+{
+  "round": "round-119",
+  "started_at_utc": "2026-12-09T05:17:56+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_dual_recombination/p95_reference_dual_recombination.py",
+  "state": "completed",
+  "pid": 16858,
+  "identity": "11857562",
+  "result_sha256": "a6bc458cb4028107e21848daa6577b831982a1527eaf28c2d38da9b065688bc7",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-09T05:18:11+00:00"
+}
