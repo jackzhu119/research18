@@ -1,0 +1,11 @@
+{
+  "round": "round-118",
+  "started_at_utc": "2026-12-09T04:21:05+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_layout_conditioned_support/p95_reference_layout_conditioned_support.py",
+  "state": "completed",
+  "pid": 15899,
+  "identity": "11516450",
+  "result_sha256": "83473f574892f00ed107020c84807d99afe255f16601b8040a7b5ddacc0d15e1",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-09T04:21:25+00:00"
+}

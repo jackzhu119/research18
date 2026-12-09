@@ -1,0 +1,133 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "83473f574892f00ed107020c84807d99afe255f16601b8040a7b5ddacc0d15e1",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "31c27961947f79f4d4053b7fd12258b4725912900c86703a716ce053aab4e060",
+  "proof_files_sha256": {
+    "R89_transported-block_count_minima-model.json": "b2cae20eb6c0ba99944e3a2b8a678e0681ae7e1691eae075b963e256053241d5",
+    "R89_transported-block_count_minima-trial.json": "aa851189c65b1be965fd7184d94e1ec74d5424652024ad4f63c7cf808d83e582",
+    "actual-support-R89_transported-block_count_minima-0.json": "155232b268e49e9086253bbbcf1663ec7260a1179306e7f6cf5cf0c2e2fc518b",
+    "actual-support-R89_transported-block_count_minima-1.json": "798d145640abf2f6523be5131e246ba3280eed2d8759306b5e6e78b84abdafbf",
+    "R89_transported-original_block_masks-model.json": "30f9ef7e323270247a51f066e935cfe4d494fb1a9ef7a7f58bfe0db6b90549bc",
+    "R89_transported-original_block_masks-trial.json": "381c330d7f76082143cca89f3327e864cea0edf3a9d953b0fe66895e7d58373d",
+    "actual-support-R89_transported-original_block_masks-0.json": "7a1305641b0214857a53202c1c39bdd1cd083718dccb1767f351af23d11fa5a2",
+    "actual-support-R89_transported-original_block_masks-1.json": "6d9a2e7ede5c652abd17bb1b44a08566fa1a269bf58c73d66c8bf321f3da7724",
+    "R90_reoptimized-block_count_minima-model.json": "a1243ba6225b33dc6bd96fe91bc403d7088cb65618b7e9d8699920cecff8e9c3",
+    "R90_reoptimized-block_count_minima-trial.json": "0ecb79da589743b52ed816b382057125b59cc2c286401eb43d7fe97a87bd62fb",
+    "actual-support-R90_reoptimized-block_count_minima-0.json": "1211e5d30cd39b3f58b7f222b5243ea8d2f7a0b5b343b086cbb55789cceba170",
+    "actual-support-R90_reoptimized-block_count_minima-1.json": "c7d42c6423c63a85f954f17ad671085a675abfd0ecfdf2e65a33548e46b36ac8",
+    "R90_reoptimized-original_block_masks-model.json": "b552a3fd970c8d0ebea6a3dd568ded52eb73ec6c816789ee67f250e143a96bd3",
+    "R90_reoptimized-original_block_masks-trial.json": "b606114dc61be0aae5a4a9a318431065223b8a400af0fcd4811aedcabb9d54b7",
+    "actual-support-R90_reoptimized-original_block_masks-0.json": "e1721fa1cb4d6ce142a5bdbfc83bcfa329a64a31320c746b22ccd861d2659607",
+    "actual-support-R90_reoptimized-original_block_masks-1.json": "a4f83d1a4550128450600dc2c346206005cdafd5a2e0a9bed1c397724b239c3c",
+    "query-plan.json": "ae25949dea265569809162b9d07da5bf3f1747dc88a7fb82bb6cb57a80d743b8",
+    "verified-actual-layouts.json": "cd443388eec90da2df172deb7828a0d8ddb4a82921b0fda0e2b36498d4124d5a"
+  },
+  "proof_artifacts": 18,
+  "replayed_archived_error_witnesses": 319,
+  "replayed_local_subsets": 2508,
+  "replayed_models": 4,
+  "replayed_actual_support_LPs": 8,
+  "replayed_elastic_LPs": 4,
+  "replayed_actual_signed_rows": 1240,
+  "replayed_actual_original_positions": 424,
+  "strict_historical_layout_loss_increases": 4,
+  "maximum_historical_layout_support_gain": 4.629627724085444e-05,
+  "candidate_intervals_nm": [
+    {
+      "certificate": "R89_transported",
+      "method": "block_count_minima",
+      "allocation": [
+        17,
+        34
+      ],
+      "actual_radius_nm": [
+        9.680018117209409,
+        9.680018117209698
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "original_block_masks",
+      "allocation": [
+        17,
+        34
+      ],
+      "actual_radius_nm": [
+        10.983182643464605,
+        10.983182643465078
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "block_count_minima",
+      "allocation": [
+        15,
+        36
+      ],
+      "actual_radius_nm": [
+        10.572749569241648,
+        10.572749569241726
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "original_block_masks",
+      "allocation": [
+        15,
+        36
+      ],
+      "actual_radius_nm": [
+        12.303996132882313,
+        12.303996132883348
+      ]
+    }
+  ],
+  "elastic_intervals": [
+    [
+      0.0,
+      6.32903106141335e-10
+    ],
+    [
+      0.0,
+      2.7533531010703882e-14
+    ],
+    [
+      0.0,
+      2.958744360626042e-14
+    ],
+    [
+      0.0,
+      8.619548154074823e-11
+    ]
+  ],
+  "best_new_actual_by_method_nm": {
+    "block_count_minima": 10.572749569241648,
+    "original_block_masks": 12.303996132882313
+  },
+  "pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "program_sha256": "493789efd790bf030f17087fa3927fcbba344bbd4d79156b632a5530d7da11e8",
+  "protocol_sha256": "55e1c7797a1fae9b321ae505d608f48235a5a8861cc997aa92fbe0ea42fd09ca",
+  "theory_sha256": "de6ac62399bb339f95e48cbf5d3d4a3821ba92b334db9b999bcf0952d50e057f",
+  "checkpoint_sha256": "da1d5dd13c70b9b115b692e0555cf27ec1c2f981a8e46fdd8f262648efbfe809",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 18.25207278400194,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

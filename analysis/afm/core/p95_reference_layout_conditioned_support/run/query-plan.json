@@ -1,0 +1,50 @@
+[
+  {
+    "certificate": "R89_transported",
+    "method": "block_count_minima",
+    "file": "R89_transported-block_count_minima-model.json",
+    "sha256": "b2cae20eb6c0ba99944e3a2b8a678e0681ae7e1691eae075b963e256053241d5",
+    "model_sha256": "06e853423c4398b2accd36db67f12fb7156d52cd4348d10c9e2d959a23eac4cb",
+    "matrix_shape": [
+      5235,
+      1377
+    ],
+    "pattern_columns": 1254
+  },
+  {
+    "certificate": "R89_transported",
+    "method": "original_block_masks",
+    "file": "R89_transported-original_block_masks-model.json",
+    "sha256": "30f9ef7e323270247a51f066e935cfe4d494fb1a9ef7a7f58bfe0db6b90549bc",
+    "model_sha256": "da050fa8506dfc1de1ca2953aa2b3103aa31e52e12581df61f8893dafb88f463",
+    "matrix_shape": [
+      5235,
+      1377
+    ],
+    "pattern_columns": 1254
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "method": "block_count_minima",
+    "file": "R90_reoptimized-block_count_minima-model.json",
+    "sha256": "a1243ba6225b33dc6bd96fe91bc403d7088cb65618b7e9d8699920cecff8e9c3",
+    "model_sha256": "2b770382adfae9e1980b06ab3a47340f68937986ccbe106f1c05c29dfadf19c0",
+    "matrix_shape": [
+      5113,
+      1374
+    ],
+    "pattern_columns": 1254
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "method": "original_block_masks",
+    "file": "R90_reoptimized-original_block_masks-model.json",
+    "sha256": "b552a3fd970c8d0ebea6a3dd568ded52eb73ec6c816789ee67f250e143a96bd3",
+    "model_sha256": "0ef94ad9edea6546473e3061269e32fc0df71fd38466043b011692cf1d63f72c",
+    "matrix_shape": [
+      5113,
+      1374
+    ],
+    "pattern_columns": 1254
+  }
+]
