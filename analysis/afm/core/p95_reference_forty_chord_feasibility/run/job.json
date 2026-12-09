@@ -1,0 +1,8 @@
+{
+  "round": "round-121",
+  "program": "/workspace/afm-research/core/p95_reference_forty_chord_feasibility/p95_reference_forty_chord_feasibility.py",
+  "args": [
+    "/workspace/afm-research/runs/round-120"
+  ],
+  "launch_mark_utc": "2026-12-09T07:17:46+00:00"
+}

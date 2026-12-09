@@ -1,0 +1,11 @@
+{
+  "round": "round-121",
+  "started_at_utc": "2026-12-09T07:17:46+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_forty_chord_feasibility/p95_reference_forty_chord_feasibility.py",
+  "state": "completed",
+  "pid": 20829,
+  "identity": "12576526",
+  "result_sha256": "155fe4b179d7819de0bc5d5662e98364999676231d5b946902b88f1b461b91c1",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-09T07:18:00+00:00"
+}
