@@ -1,0 +1,11 @@
+{
+  "round": "round-123",
+  "started_at_utc": "2026-12-09T09:17:04+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_high_order_count_frontier/p95_reference_high_order_count_frontier.py",
+  "state": "completed",
+  "pid": 21351,
+  "identity": "13292302",
+  "result_sha256": "cb42178c66733c2b32e67ff6ef564310adbc20a68fe5595ddaadd6b44f365c7a",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-09T09:17:21+00:00"
+}

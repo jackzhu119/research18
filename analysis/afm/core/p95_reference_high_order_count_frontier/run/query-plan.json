@@ -1,0 +1,86 @@
+[
+  {
+    "certificate": "R89_transported",
+    "track": 1,
+    "quota": 34,
+    "first_open_total": 42,
+    "propagated_open_cases": 61
+  },
+  {
+    "certificate": "R89_transported",
+    "track": 0,
+    "quota": 16,
+    "first_open_total": 42,
+    "propagated_open_cases": 57
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "track": 0,
+    "quota": 14,
+    "first_open_total": 42,
+    "propagated_open_cases": 26
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "track": 1,
+    "quota": 28,
+    "first_open_total": 42,
+    "propagated_open_cases": 17
+  },
+  {
+    "certificate": "R89_transported",
+    "track": 1,
+    "quota": 26,
+    "first_open_total": 42,
+    "propagated_open_cases": 12
+  },
+  {
+    "certificate": "R89_transported",
+    "track": 0,
+    "quota": 8,
+    "first_open_total": 42,
+    "propagated_open_cases": 8
+  },
+  {
+    "certificate": "R89_transported",
+    "track": 1,
+    "quota": 35,
+    "first_open_total": 43,
+    "propagated_open_cases": 68
+  },
+  {
+    "certificate": "R89_transported",
+    "track": 0,
+    "quota": 17,
+    "first_open_total": 43,
+    "propagated_open_cases": 64
+  },
+  {
+    "certificate": "R89_transported",
+    "track": 1,
+    "quota": 33,
+    "first_open_total": 43,
+    "propagated_open_cases": 53
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "track": 0,
+    "quota": 15,
+    "first_open_total": 43,
+    "propagated_open_cases": 33
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "track": 1,
+    "quota": 30,
+    "first_open_total": 43,
+    "propagated_open_cases": 31
+  },
+  {
+    "certificate": "R90_reoptimized",
+    "track": 1,
+    "quota": 29,
+    "first_open_total": 43,
+    "propagated_open_cases": 24
+  }
+]
