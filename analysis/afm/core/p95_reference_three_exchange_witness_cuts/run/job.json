@@ -1,0 +1,8 @@
+{
+  "round": "round-113",
+  "program": "/workspace/afm-research/core/p95_reference_three_exchange_witness_cuts/p95_reference_three_exchange_witness_cuts.py",
+  "args": [
+    "/workspace/afm-research/runs/round-112"
+  ],
+  "launch_mark_utc": "2026-12-08T23:21:40+00:00"
+}

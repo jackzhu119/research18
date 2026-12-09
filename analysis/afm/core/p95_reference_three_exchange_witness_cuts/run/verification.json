@@ -1,0 +1,112 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "1b5396e15d62b9486c219d8210b1bf7398e888f6371fd2876ede72f30e2ba83d",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "5769013f49e3857bd1751d0008a1d764190c6c6482473f23dcfe6a591f7a099f",
+  "proof_files_sha256": {
+    "actual-layout-plan.json": "f8342c067986163553e6ff5188187b6beac059c5ccedca9f0e7674bd9d77d832",
+    "support-01.json": "ec3f58bb858c7eb42bc94bbbcf76e19e52c5e76d5b4dd679901e1e13a2254fd0",
+    "support-02.json": "c8487c1d3f562a87828754bf77a382bfa9e03ac9882ff5de0d3fb12a87bd72e4",
+    "support-03.json": "36ed41b8dc135b95bc1a410e40822edcff190d64f9addb1fd85230fc55fb1d82",
+    "support-04.json": "daaa763e63f28072c12e9b46c2949f2f0c9996535b26566087128bd99f39c839",
+    "support-05.json": "f8c5c7c7ab2147f4db395a50197fdea2395f2031656621679c90c28695c7d569",
+    "support-06.json": "359f5a9ffccd30459da2b715d824234ca1c32ca1ba8c64e40ba76063b59a6ef2",
+    "support-07.json": "9bc98776c55f9f36f805a0454e0c475a90403c694ba6a8310eefec9d01fa7fa9",
+    "support-08.json": "2cf9471c23b57a3503a933d6c4a51bbda09ae54df49b94de764222359034cd73",
+    "R89_transported-screening-proof.json": "13cd760a96d766477537ab234b6069b3c41ac3c38af9bcbb04af7558882ce23b",
+    "R90_reoptimized-screening-proof.json": "50b66078f89183137a46706f94df036a70798bfb2e269aac92e2145e0aa69644",
+    "verified-three-exchange-frontier.json": "dcbd5f56c5117156ac7a019cef86408b5991f4b4c2de84642336f06054c3ca2f"
+  },
+  "proof_artifacts": 12,
+  "input_support_records": 115,
+  "input_signed_rows_replayed": 17648,
+  "input_positions_replayed": 6261,
+  "new_support_LPs_replayed": 8,
+  "new_support_signed_rows_replayed": 1240,
+  "new_support_positions_replayed": 424,
+  "designs_replayed_by_seed": 433680625,
+  "add_sets_replayed_by_seed": 20825,
+  "recorded_slots": {
+    "augmentation_only": 8,
+    "deletion_aware": 8
+  },
+  "counts": {
+    "R89_transported": {
+      "augmentation_only": {
+        "excluded": 432420785,
+        "unresolved_before_actual_tests": 1259840,
+        "fully_excluded_adds": 20761,
+        "excluded_masks_sha256": "40e18bcf44c54af4e33bde752f897446173ec6eaf089c1cf55d6739f776c039e"
+      },
+      "deletion_aware": {
+        "excluded": 432639133,
+        "unresolved_before_actual_tests": 1041492,
+        "fully_excluded_adds": 20761,
+        "excluded_masks_sha256": "b882b23c2a56540bf2e8ba103d2ecafeb83da23d9cc44adae46129d5bbbf324b"
+      }
+    },
+    "R90_reoptimized": {
+      "augmentation_only": {
+        "excluded": 431642575,
+        "unresolved_before_actual_tests": 2038050,
+        "fully_excluded_adds": 20705,
+        "excluded_masks_sha256": "21619a24bc20c23b1863bbda569507fbdc85d5a62e7b5569be047bc7ce44afc1"
+      },
+      "deletion_aware": {
+        "excluded": 431883794,
+        "unresolved_before_actual_tests": 1796831,
+        "fully_excluded_adds": 20705,
+        "excluded_masks_sha256": "efa62d7ee95f3fe4211ed489acfd77e916a55f091c1729258cb4231d167a48bd"
+      }
+    }
+  },
+  "unresolved": {
+    "R89_transported": {
+      "outcome": "unresolved",
+      "unresolved_after_deletion_aware_actual_tests": 1041490
+    },
+    "R90_reoptimized": {
+      "outcome": "unresolved",
+      "unresolved_after_deletion_aware_actual_tests": 1796829
+    }
+  },
+  "maximum_tested_radius_upper_nm": {
+    "R89_transported": {
+      "augmentation_only": 30.77884049092223,
+      "deletion_aware": 26.5201198563529
+    },
+    "R90_reoptimized": {
+      "augmentation_only": 30.78513913086201,
+      "deletion_aware": 30.085591607858266
+    }
+  },
+  "pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "open_add_counts": {
+    "R89_transported": 64,
+    "R90_reoptimized": 120
+  },
+  "program_sha256": "0ebe16b5924988eaa9fb99816a6ecaf86a6fcc7cb176c86dbb3a3335e54ec028",
+  "protocol_sha256": "6109e1ae6525e397a75f528c73153df942021fec26fb25e5cb752aec53be2f26",
+  "theory_sha256": "2ada0e4d32d4cb0bac1727e0448a84aa3dc5dc74085c9493901fe20d2343f81d",
+  "checkpoint_sha256": "0b92bb98a86efea4cf6a9daf0be2066e6f7582f2ed9f3357e6e864488225bc4b",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 20.996133424996515,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

@@ -1,0 +1,2876 @@
+{
+  "R112_result_sha256": "c6ec862615d60d856c1c19a13b2bf505bd9ce614952432b846aea8e34afda172",
+  "R112_verification_sha256": "7cea9c2bea1bbe22b077f079ee865e5e876cbeadbc15cc1b38f8535b3ca7c2ec",
+  "program_sha256": "0ebe16b5924988eaa9fb99816a6ecaf86a6fcc7cb176c86dbb3a3335e54ec028",
+  "protocol_sha256": "6109e1ae6525e397a75f528c73153df942021fec26fb25e5cb752aec53be2f26",
+  "theory_sha256": "2ada0e4d32d4cb0bac1727e0448a84aa3dc5dc74085c9493901fe20d2343f81d",
+  "query_exact_nm": [
+    "209392704498576081661649737591349418905919421337891909516118258942804146695970428206181217100462466164560084530245595016728459259285608684923303657746603501590279569538940880249341138301885109983",
+    "3869063164557997489372317296513978432917509113076570583338995936710886874082969662735155580838367469140725548790474677663956510141050859339371827290107416579759591013442576882807603200000000000"
+  ],
+  "target_P95_exact_nm": [
+    "-11838326436567840711838225636645",
+    "150249478497943342797915984756736"
+  ],
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "original_reference_indices": [
+    0,
+    1,
+    9,
+    135,
+    174,
+    306,
+    339,
+    345,
+    346,
+    351,
+    355,
+    360,
+    361,
+    366,
+    367,
+    372,
+    376,
+    381,
+    382,
+    387,
+    388,
+    393,
+    397,
+    402,
+    403,
+    408,
+    409,
+    414,
+    415,
+    423,
+    427,
+    429,
+    433,
+    435,
+    442,
+    444,
+    448,
+    450,
+    454,
+    456,
+    463,
+    465,
+    469,
+    471,
+    475,
+    477,
+    484,
+    486,
+    490,
+    496,
+    498,
+    502,
+    504,
+    508,
+    510,
+    514,
+    516,
+    520,
+    522,
+    529,
+    531,
+    535,
+    537,
+    541,
+    543,
+    550,
+    552,
+    556,
+    558,
+    564,
+    571,
+    573,
+    577,
+    583,
+    585,
+    589,
+    594,
+    595,
+    600,
+    601,
+    606,
+    607,
+    615,
+    616,
+    621,
+    627,
+    628,
+    636,
+    637,
+    642,
+    643,
+    648,
+    649,
+    657,
+    658,
+    663,
+    664,
+    669,
+    670,
+    676,
+    681,
+    682,
+    687,
+    688,
+    693,
+    694,
+    696,
+    697,
+    698,
+    699,
+    700,
+    701
+  ],
+  "selected_total_chords": 51,
+  "exchange_count_per_design": 3,
+  "max_track_slots_per_arm": 8,
+  "per_LP_seconds": 4.0,
+  "total_seconds": 120.0,
+  "reserve_seconds": 16.0,
+  "controls": {
+    "exclusions_per_add": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "total_exclusions": [
+      6,
+      7
+    ],
+    "drop_count_masks": [
+      2,
+      5
+    ],
+    "count_cut_masks_for_add_4": [
+      5,
+      5
+    ],
+    "threshold_exact": [
+      "1",
+      "2"
+    ],
+    "equality_cut_generated": false
+  },
+  "inherited_pooled_interval_exact_nm": [
+    [
+      "36248453800006295417955322792186302488395358748635423476622428755510669090081572346797386181485462853719484030718027443773127694764811128369331",
+      "785608634003252920787689027061895826147336433468637522211463038572152139140761008905886886671017154179543702351398277109053051109376000000000"
+    ],
+    [
+      "5214899112709953458587306146442945639674589948489719271994703213257447139723769204905659788491867097907742543618469680892758660761991901756317756081777",
+      "68529435121677132041804920320947071355175854466638621576442890667904000958597025969596694613317672030043870033460627536909630376937326116864000000000"
+    ]
+  ],
+  "physical_first_fold_nm": [
+    2.9459799822781156,
+    4.592605894268206
+  ],
+  "new_real_acquisitions": 0,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_simulated_acquisitions": 0,
+  "new_independent_calibrations": 0,
+  "raw_rasters_rescored": 0,
+  "stage": "completed",
+  "raw_data_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "archive_artifacts_sha256": {
+    "round-108/design-1-proof.json": "79e82099aab0fa8cd1444d8006f92c58e34a01f12817f8135eac0ab499646af6",
+    "round-108/design-2-proof.json": "032d9f248bf1dabda5135b5a7a695219acbf211ca8990ac854329f874f2b088a",
+    "round-108/design-3-proof.json": "56e639b9f687793e95722ec2154271be8eab297e55ee4c6372e667e963f2785a",
+    "round-108/design-4-proof.json": "132c768ec11716073195660ccc378bba6cf39d2d43b68bf9cb335b47d6edc18a",
+    "round-109/support-01.json": "84585c36ba98deb80b87f4bb3531183f29ddb1b92b5e21f3fb9d4a820178625a",
+    "round-109/support-02.json": "99e31470a3c40cfd77746182756f6341682966cb386426cd41b9777579c60885",
+    "round-109/support-03.json": "03a6c0ba163d38e757b83bb5ef600105dbdc8dfc992aa5a4f977449ae447654a",
+    "round-109/support-04.json": "2731808fcb967900574ddd0f88014e215e3704f1f3efd41eec39694c5997f7c7",
+    "round-109/support-05.json": "23a8218d2785ec75c2d474033907f07828c1916e6ff477ff078c3cb407f53827",
+    "round-109/support-06.json": "c335a75c7a5dacfc58157d6c3b8bfde5cd4d9aad713e5e142041e0530f44bb9a",
+    "round-109/support-07.json": "7aebeb4139326dfd0aa92206e20a31a9a9496f8e4e4031bff9d86094f6b90902",
+    "round-109/support-08.json": "6f344c304f07a85e1c5f22dad85c461a28dd0b943882260818831dec224eb65d",
+    "round-109/support-09.json": "113f5c5bda2927aad839fe5d131bd1bcb0f3e58d344ac2c7836e65db28749e51",
+    "round-109/support-10.json": "c9e95371f90f3884417d84329c6f8ccd5b46b2a602cc305ea9b3c42be01f38df",
+    "round-109/support-11.json": "62557bd4dbe040ef0e4efc335235c68a7f5f8de78d02cf6931e3bd16f3be9aaf",
+    "round-109/support-12.json": "7cfe27df159e2f2cc92f23cb1e4848d5bdf3bc0f10c63468d4374968902af309",
+    "round-109/support-13.json": "5566a1fe980e906d17eaa286278286bb775a62ad973138f701c2dd9f8ac9ce55",
+    "round-109/support-14.json": "52a145adc8d2ba458d46b8e08f6175336fabe6cc541377f0ac54334ff2f7f7c8",
+    "round-109/support-15.json": "c3999033699d200dee5bdde0d9accdf0f64827927750e7d21446ba6cd5728d44",
+    "round-109/support-16.json": "27691328e90dae6ad21fd3ee83cf75c0744c62a0831118111b1b7eecff4a8d84",
+    "round-109/support-17.json": "aef897752385c4845549569e71732ef48ec66b37187918da920dda6d8c787635",
+    "round-109/support-18.json": "7ee065af6bceafc32dbc9ef5636fe67bd9f2e0cf5888e1bf239e4dd15b27a123",
+    "round-109/support-19.json": "ffe94e3118a8066ceb38e57607a8e8d95e41e13abad8c11022fb95dc659aa6be",
+    "round-109/support-20.json": "98350158573545581934e8df04a17f45c21bc654d539122db3e418e6e98bfbc8",
+    "round-109/support-21.json": "45af0c3830a01f750fa7b3f021788292ea49ad129e7226c3b2282d380dd1fff7",
+    "round-109/support-22.json": "53b939e06d189bdc3018609b5048e65eab8b14c62db1949db1da1be7a32f7f5c",
+    "round-109/support-23.json": "d4558421cf054d7334248ab2210a29479c6a8396f28d86d231d17c6f3ed1397c",
+    "round-109/support-24.json": "bad5407a2b4036c4d42442b83107558c54960b09bf0500ea5428e2d321271561",
+    "round-109/support-25.json": "69256ccf4ee678d340664dd7b82d40b533ee24d3ad2ef118344c9307e2219e7d",
+    "round-109/support-26.json": "941db7e999b4375a37d6051bea295c737dce2dff7e97c3e0afaea083b188ea4a",
+    "round-109/support-27.json": "9f89b74fd0d4674b2cf3fed72d406b5d43b7f0e814bd5747c58a2936761a7c22",
+    "round-109/support-28.json": "3ed26da53fe0aad338a114a6f7a5a4c48f1b89787f0378fca99bce4f8ec589ef",
+    "round-109/support-29.json": "f38e8de2d30df0b1c57ac821842435bad1f71e64c33ad05e394e7bb77dd0dc69",
+    "round-109/support-30.json": "1d4d290a24b9bf60aa838e76ec7333fb19cc35050f8b6b73302e36315eb8249f",
+    "round-109/support-31.json": "5763314267123c0411535b3f60bb023f5faf940449e5668455a9a5ed35a98f18",
+    "round-109/support-32.json": "f3c9aca19019c49e9ae323374af9cb7be73936a1b05d179028a7b94177f9551d",
+    "round-109/support-33.json": "0f479365ecba2f19914a3edc0626f2126246bc4985938c933d3f84019041b339",
+    "round-109/support-34.json": "b5d43458b00844ebba5e61fac6e2e96fe23547f379fd8c00d93121a16826393a",
+    "round-109/support-35.json": "6cc7c8b1c369d1141ed65ad5779e2b9e01a166f73df311d8a6b4987087aca4de",
+    "round-109/support-36.json": "818d6748d78e88dcf0a484148e2e08ef0824eb3f28a3765993a96748e03ffd78",
+    "round-109/support-37.json": "4713cc84bbc20baee8739a13d4afbeb9eaa21c1e05efd4e7b83f18c15c8073db",
+    "round-109/support-38.json": "4b5898adb37145bd8bf48251baef215780e0447c96fe94c7f80e40f644fb4d36",
+    "round-109/support-39.json": "644a818d023232a858dceea397af93b534c90a990adf20745329703b3c316454",
+    "round-109/support-40.json": "dc155f45f3af8c02cbe747f899602f10f55a76b9fc7980cff60a00ed4ae85493",
+    "round-109/support-41.json": "d80efe64e3b5874aa3546041500cb8e2c3ffc4e2b70294a665347a13cd29cbc8",
+    "round-109/support-42.json": "3ea498e81d4bb0c92ec3d9bf51805337ee7d48e2cbf93188d4beba764a67c46e",
+    "round-109/support-43.json": "23ec7e0b3218f02ffb4775e16c4ab097c01460b02066ac4d067d4ca2d5e770b2",
+    "round-109/support-44.json": "7df7002afad714011f72bb33e8c41cc015e019651877831dc0cb99d21b177f88",
+    "round-109/support-45.json": "0ef7631d122cde96f47b38f6535a98c3b8237df22e5bcc12abccd6963400230b",
+    "round-109/support-46.json": "a10da5e6b3e3bebff22166b90084919c013cc476af9dbbcae41a45976e6bbe11",
+    "round-109/support-47.json": "6d5bceefefc08d90fd31ac587efd4136df32b720a2a9b6bbe6bef7350187688d",
+    "round-109/support-48.json": "d309bd7ed322d9357b462f023c264f9ad436d37b781eeada4de994a6a2487637",
+    "round-109/support-49.json": "1b2e4b048ea077fd65f03393143ae65f7986d491209f2b2f570758203ab940cb",
+    "round-109/support-50.json": "c652e8e6a692bb131690f2f46dcbae35412a5d1a086ae4850bdf9aef9792408e",
+    "round-109/support-51.json": "91606c21dcaba62a18412dff746508b6ce73de09aad93011ada0f7eb3fbbce38",
+    "round-109/support-52.json": "43986908124612b46a48446fb1664c21e84dfa96a833bc3aeee45da5f9e45217",
+    "round-109/support-53.json": "7f36890b5e34ef5f5caec0d9076ec8d90c89932b0fc6596b656ba5564100e02e",
+    "round-109/support-54.json": "3870d46258437517449ea36a542546ae55eac101c6bdba19a65bb65cf299cf7d",
+    "round-109/support-55.json": "6bc08c26d4d60196069468b28b7c91b94c33a543ab735e34043b26609850c0ec",
+    "round-109/support-56.json": "73a83e5d50200d13a0427d8863dab25bfb5236a1e82fc974eb800e8513198a06",
+    "round-109/support-57.json": "64c1562f5efe7ee8ed130c448618cb541c6f046b86632437ceab679e36858b33",
+    "round-109/support-58.json": "ed87db738d078248159adc4f620ef95abb4c314b6175d49f68a25cbab4f0bcc1",
+    "round-109/support-59.json": "739d8b73e32fc30279fbc377bd508ab67ed0865b25cc0860476b72ffe42e7870",
+    "round-110/track-0-center-648.json": "0c8142c1cf477abc734c79f9f443e3f3d0cb37ccdf956c846334b70e53a55e1d",
+    "round-110/track-0-center-657.json": "4838fb49b3d7810e4b55ffa1854096bb92c62686672b0a26280e26018848b417",
+    "round-110/track-0-center-687.json": "a440d9aa165a15952ba19d6097d55d0f0221c9f59fe8c897c3434499751a3c70",
+    "round-111/R89_transported-support-01.json": "b7410f6ff656516d169af044200f5caa89862e397d04473625a926b5acb64f9b",
+    "round-111/R90_reoptimized-support-01.json": "98ff76488d56300a8d729fdb2b3379af7cf7bd20da123f196a3a58b8201c401d",
+    "round-111/R89_transported-support-02.json": "fe1ef1baee14065fa7685a8412a1af3408a8e88a89da07e3b1b7eeb77092a7c6",
+    "round-111/R90_reoptimized-support-02.json": "0915b333680c41a9f097e7eb9ed96187ed94b9a3f12f4d86bf276fec9ffaf216",
+    "round-111/R89_transported-support-03.json": "3fb53bb26ca7fca56c98a1e819e154b160f7f6d155857fbfd2518e6626a6b7e4",
+    "round-111/R90_reoptimized-support-03.json": "c9e955ab3e555f75dedf1fe7be44c63a1a1eaaf23a95afcba187b57b41240311",
+    "round-111/R89_transported-support-04.json": "6b38675d4da33cdbd7bc16cd081e803ea9e4b75f4cee86aeb4ab6e63648c295b",
+    "round-111/R90_reoptimized-support-04.json": "e64dc0ee79cdaefcbb1c5149594d5eb8f07213e44adf265f10ac9241c71bc08a",
+    "round-111/R89_transported-support-05.json": "9db16efeba49413a0765b9e224e15cc1430c69ef5575b468acbef22b240a5fae",
+    "round-111/R90_reoptimized-support-05.json": "a2e0eb2a067eedeac90cd65abbfeb54404e067e2f27903d28ab1797902763fe6",
+    "round-111/R89_transported-support-06.json": "3c03416d072988824186015bbeb2807053bf9fa79aab602ef147432d185404a5",
+    "round-111/R90_reoptimized-support-06.json": "0ed1bacc254ddb5395d962ef249218fc7650dc8ec1ceaaab78b9436abf72e751",
+    "round-111/R89_transported-support-07.json": "c3be775a4449afffbcfe904fec83225f8cd495f489b017f5bfb836583c20c6df",
+    "round-111/R90_reoptimized-support-07.json": "61c88fe253f490bcc13d69f133726df02c2ad2594312e5e902f81c83ab82db83",
+    "round-111/R89_transported-support-08.json": "a618482a436c219638249b9b5b6c4f1d54b4e5cc421c1230202fbfdbfc0e9384",
+    "round-111/R90_reoptimized-support-08.json": "a930707dcb58df2c496c4936bf43c8e9056d62172b05e8dcd8b4d106f4e2945e",
+    "round-111/R89_transported-support-09.json": "feed522f9b80c934f5efab82ec7dc86bd37bcb29628d58e62c447b5f07cf3fa5",
+    "round-111/R90_reoptimized-support-09.json": "c6c658dd2f7b2e165b6c3238798926e99981b4116e7c5e922bab39baf016bb65",
+    "round-111/R89_transported-support-10.json": "3c83c661f958554feab4d2c093d571cf1d0d0100e046da8f822e70e5a5012600",
+    "round-111/R90_reoptimized-support-10.json": "5702fc22059779b3906642643fa4c6b4dcefc939dc00393b27f40b4e5ff2e359",
+    "round-111/R89_transported-support-11.json": "1a707a5a5036667bbba219d7a51aecd59a3d98d13e60439c9931056386315488",
+    "round-111/R90_reoptimized-support-11.json": "f1742c8bcf5903edfb324584bf3e88ad40614b15f00c67a93db801ed326951f2",
+    "round-111/R89_transported-support-12.json": "afd0fe4e54ad167e3a1062f7ee2683f58c48358b345c32bbc97984f6db59d5ae",
+    "round-111/R90_reoptimized-support-12.json": "9986ce5e431a76a27acc6f5f2c31ad7320409bc53fa36fc0b1650fc4add4d3dd",
+    "round-112/support-R90_reoptimized-0015.json": "581cf891141c7e1a30a514f829afe9b1cc6eaec5112e50359e128c06c3f61646",
+    "round-112/support-R90_reoptimized-0064.json": "c982876ee747cdff6097e493fa74c139fe2f5a2f3768fc0fac3f08fb4c8818d8",
+    "round-112/support-R90_reoptimized-0115.json": "7c5c4a00b48986776d029a2f0dc4e12b95c9684a7cbe2c772ef5dcc742b9e241",
+    "round-112/support-R90_reoptimized-0250.json": "b4380ce8538c6c4f1ca9dfa01bea5f3948d83cf09a20910783cf520876ead8cf",
+    "round-112/support-R90_reoptimized-0253.json": "582409d3933c7621ce6d563c710767741ddba71017c4b1871b8bedf180c87f09",
+    "round-112/support-R90_reoptimized-0394.json": "6e43e24f9c7352306938aeab2873d21c4000058b1cf05bed2dd3d5037b15de56",
+    "round-112/support-R90_reoptimized-0610.json": "522c1a7fa0decef64b79ccbb00326ac3420a8defe620dfa8e719c367018ef45a",
+    "round-112/support-R90_reoptimized-0648.json": "477a6a4c028e5c736e356821216c083ebac79bd70db6966b2605882f645b495a",
+    "round-112/support-R90_reoptimized-0657.json": "c41de842a479f85cbc487fee91bce4f47238794d8a36f32875cbeb1f35be38fe",
+    "round-112/support-R90_reoptimized-0660.json": "44bcd7f0cb6926bc504deae8bc69a0c92867b649fad7c179f0fdc417057cf629",
+    "round-112/support-R90_reoptimized-0748.json": "2204779551f89c3708ef386f4952eac42bb04b9a1c0b6883702fd2e283a08e35",
+    "round-112/support-R90_reoptimized-0756.json": "b102a37945683f7f7fabadd392665234fd7e7a60c9040542c8f3bc51bf25edbf",
+    "round-112/support-R90_reoptimized-0759.json": "3c8943b32317db1c4117e4667a42ae32350552ee3f4905ab78955fa535758fd6",
+    "round-112/support-R90_reoptimized-0976.json": "67bf7fb5d8fc690095615f39ebff5f8ea86e8d2b6dd2cb22c06edbab8b636732",
+    "round-112/support-R90_reoptimized-1002.json": "a6ac0771a3e9a539a859465171687fa0e7d68f9ef7d154952e64028dfa79c621",
+    "round-112/support-R90_reoptimized-1045.json": "b5d1e92b4cad17e113b8048050b776117d27f34ebeae558db70bb4c26eded0c0",
+    "round-112/support-R89_transported-0070.json": "6a0a5cee608215c9325d9802a47a221aaea03e792432141dc387463ea3383df9",
+    "round-112/support-R89_transported-0811.json": "be397145974d52c25924373ed394d14086e45e90fee82043a6bac29142ee40e5",
+    "round-112/support-R90_reoptimized-1096.json": "d0cfa5604542abb6bfdcbcfc230e7eea4581fb2ccfe93194c52c24d38407d392",
+    "round-112/support-R90_reoptimized-1231.json": "759454d8b2e28634ac25fa394d6dd00d83b884b4228c263c6d0c807a2c12421e",
+    "round-112/support-R90_reoptimized-1240.json": "0093baaaa48a2b406e4d678ec586adde0c26fa381f379988d9ead5f20c909b74"
+  },
+  "original_vectors_by_track": [
+    99,
+    16
+  ],
+  "original_rows_replayed": 17648,
+  "original_positions_replayed": 6261,
+  "screens": [
+    {
+      "certificate": "R89_transported",
+      "seed_original_centers": [
+        174,
+        402,
+        409,
+        415,
+        427,
+        433,
+        442,
+        444,
+        448,
+        450,
+        454,
+        456,
+        463,
+        469,
+        484,
+        490,
+        496,
+        498,
+        502,
+        504,
+        508,
+        510,
+        514,
+        516,
+        520,
+        522,
+        529,
+        531,
+        535,
+        537,
+        541,
+        543,
+        550,
+        552,
+        556,
+        558,
+        564,
+        571,
+        573,
+        577,
+        583,
+        589,
+        594,
+        595,
+        600,
+        601,
+        607,
+        616,
+        628,
+        670,
+        681
+      ],
+      "unselected_original_centers": [
+        9,
+        135,
+        306,
+        339,
+        345,
+        346,
+        351,
+        355,
+        360,
+        361,
+        366,
+        367,
+        372,
+        376,
+        381,
+        382,
+        387,
+        388,
+        393,
+        397,
+        403,
+        408,
+        414,
+        423,
+        429,
+        435,
+        465,
+        471,
+        475,
+        477,
+        486,
+        585,
+        606,
+        615,
+        621,
+        627,
+        636,
+        637,
+        642,
+        643,
+        648,
+        649,
+        657,
+        658,
+        663,
+        664,
+        669,
+        676,
+        682,
+        687,
+        688
+      ],
+      "strict_loss_threshold_exact": [
+        "3781645765137446034815438076191621694443134121026025153410083810862135320840078957292103084202572951660544028845157209643687006668885277409139379609021047250242315608327101117192390723744214240104825763783255510847545446659753838171140341",
+        "8019282658795604359107532249392780375935034157030891405912801931866743976222905588346815463097792317594976241108351811633469030295769421392758981739142808449653558795897306221312917203295756609350950266584910458116708737455348830091295588352"
+      ],
+      "design_count": 433680625,
+      "order_of_drop_triples_sha256": "ff6109145cfa63a94536759fd1f7394d66187550c8da4799acdce9c28a8af96b",
+      "drop_mask_bytes": 2604,
+      "cut_count": 1210,
+      "additional_exclusions_from_deleted_rows": 218348,
+      "comparison": {
+        "augmentation_only": {
+          "excluded": 432420785,
+          "unresolved_before_actual_tests": 1259840,
+          "fully_excluded_adds": 20761,
+          "excluded_masks_sha256": "40e18bcf44c54af4e33bde752f897446173ec6eaf089c1cf55d6739f776c039e"
+        },
+        "deletion_aware": {
+          "excluded": 432639133,
+          "unresolved_before_actual_tests": 1041492,
+          "fully_excluded_adds": 20761,
+          "excluded_masks_sha256": "b882b23c2a56540bf2e8ba103d2ecafeb83da23d9cc44adae46129d5bbbf324b"
+        }
+      },
+      "add_triples": 20825,
+      "drop_triples": 20825,
+      "candidate_plan": {
+        "augmentation_only": [
+          {
+            "added": [
+              9,
+              135,
+              306
+            ],
+            "deleted": [
+              409,
+              469,
+              670
+            ],
+            "ranking_loss_exact": [
+              "10364230321990698285232731114325741471694756581921",
+              "22639117081522827025855891102967506912687885532528640"
+            ],
+            "delete_dual_cost_exact": [
+              "961784111109883815391510830817",
+              "524746501265676017208363285271805952"
+            ]
+          },
+          {
+            "added": [
+              9,
+              135,
+              435
+            ],
+            "deleted": [
+              409,
+              469,
+              670
+            ],
+            "ranking_loss_exact": [
+              "10364230321990698285232731114325741471694756581921",
+              "22639117081522827025855891102967506912687885532528640"
+            ],
+            "delete_dual_cost_exact": [
+              "961784111109883815391510830817",
+              "524746501265676017208363285271805952"
+            ]
+          }
+        ],
+        "deletion_aware": [
+          {
+            "added": [
+              9,
+              135,
+              306
+            ],
+            "deleted": [
+              469,
+              628,
+              670
+            ],
+            "ranking_loss_exact": [
+              "10364230321990698285232731114325741471694756581921",
+              "22639117081522827025855891102967506912687885532528640"
+            ],
+            "delete_dual_cost_exact": [
+              "1896668815045752681914398587361",
+              "524746501265676017208363285271805952"
+            ]
+          },
+          {
+            "added": [
+              9,
+              135,
+              435
+            ],
+            "deleted": [
+              469,
+              628,
+              670
+            ],
+            "ranking_loss_exact": [
+              "10364230321990698285232731114325741471694756581921",
+              "22639117081522827025855891102967506912687885532528640"
+            ],
+            "delete_dual_cost_exact": [
+              "1896668815045752681914398587361",
+              "524746501265676017208363285271805952"
+            ]
+          }
+        ]
+      },
+      "file": "R89_transported-screening-proof.json",
+      "sha256": "13cd760a96d766477537ab234b6069b3c41ac3c38af9bcbb04af7558882ce23b"
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "seed_original_centers": [
+        414,
+        415,
+        423,
+        427,
+        429,
+        433,
+        435,
+        442,
+        444,
+        448,
+        450,
+        454,
+        456,
+        463,
+        469,
+        484,
+        490,
+        496,
+        498,
+        502,
+        504,
+        508,
+        510,
+        514,
+        516,
+        520,
+        522,
+        529,
+        531,
+        535,
+        537,
+        541,
+        543,
+        550,
+        552,
+        556,
+        558,
+        564,
+        571,
+        573,
+        577,
+        583,
+        585,
+        589,
+        594,
+        595,
+        601,
+        607,
+        616,
+        628,
+        681
+      ],
+      "unselected_original_centers": [
+        9,
+        135,
+        174,
+        306,
+        339,
+        345,
+        346,
+        351,
+        355,
+        360,
+        361,
+        366,
+        367,
+        372,
+        376,
+        381,
+        382,
+        387,
+        388,
+        393,
+        397,
+        402,
+        403,
+        408,
+        409,
+        465,
+        471,
+        475,
+        477,
+        486,
+        600,
+        606,
+        615,
+        621,
+        627,
+        636,
+        637,
+        642,
+        643,
+        648,
+        649,
+        657,
+        658,
+        663,
+        664,
+        669,
+        670,
+        676,
+        682,
+        687,
+        688
+      ],
+      "strict_loss_threshold_exact": [
+        "602968229243237081906202203003277099679707123953961996951547637286687095321899027744921987770419952507762436097750145840364316896193314584331645421985740112912194383799089423583902029692048009039244738769253346413807770217083266179",
+        "1274630651282565491852368076545839369445647264644446596449661561944761908248727415139963700468984018579320310133036265632862890608432995699685252783956974101011524009052484229614403598037681040660691303664034280477636454495644383444992"
+      ],
+      "design_count": 433680625,
+      "order_of_drop_triples_sha256": "08ba9cc431b5049a71a6fdd5176bb9af2d61736de748a7223917bc45271daf18",
+      "drop_mask_bytes": 2604,
+      "cut_count": 1273,
+      "additional_exclusions_from_deleted_rows": 241219,
+      "comparison": {
+        "augmentation_only": {
+          "excluded": 431642575,
+          "unresolved_before_actual_tests": 2038050,
+          "fully_excluded_adds": 20705,
+          "excluded_masks_sha256": "21619a24bc20c23b1863bbda569507fbdc85d5a62e7b5569be047bc7ce44afc1"
+        },
+        "deletion_aware": {
+          "excluded": 431883794,
+          "unresolved_before_actual_tests": 1796831,
+          "fully_excluded_adds": 20705,
+          "excluded_masks_sha256": "efa62d7ee95f3fe4211ed489acfd77e916a55f091c1729258cb4231d167a48bd"
+        }
+      },
+      "add_triples": 20825,
+      "drop_triples": 20825,
+      "candidate_plan": {
+        "augmentation_only": [
+          {
+            "added": [
+              9,
+              135,
+              174
+            ],
+            "deleted": [
+              415,
+              469,
+              628
+            ],
+            "ranking_loss_exact": [
+              "881024571389082919087746932283178291004296617723716699",
+              "1901580205997296805935999110467753147126043736671994773504"
+            ],
+            "delete_dual_cost_exact": [
+              "146902184227287320457281765964383",
+              "34633269083534617135751976827939192832"
+            ]
+          },
+          {
+            "added": [
+              9,
+              339,
+              345
+            ],
+            "deleted": [
+              415,
+              469,
+              628
+            ],
+            "ranking_loss_exact": [
+              "881024571389082919087746932283178291004296617723716699",
+              "1901580205997296805935999110467753147126043736671994773504"
+            ],
+            "delete_dual_cost_exact": [
+              "146902184227287320457281765964383",
+              "34633269083534617135751976827939192832"
+            ]
+          }
+        ],
+        "deletion_aware": [
+          {
+            "added": [
+              9,
+              135,
+              174
+            ],
+            "deleted": [
+              469,
+              571,
+              628
+            ],
+            "ranking_loss_exact": [
+              "881024571389082919087746932283178291004296617723716699",
+              "1901580205997296805935999110467753147126043736671994773504"
+            ],
+            "delete_dual_cost_exact": [
+              "44625330804901211449126157029619",
+              "7696282018563248252389328183986487296"
+            ]
+          },
+          {
+            "added": [
+              9,
+              339,
+              345
+            ],
+            "deleted": [
+              469,
+              571,
+              628
+            ],
+            "ranking_loss_exact": [
+              "881024571389082919087746932283178291004296617723716699",
+              "1901580205997296805935999110467753147126043736671994773504"
+            ],
+            "delete_dual_cost_exact": [
+              "44625330804901211449126157029619",
+              "7696282018563248252389328183986487296"
+            ]
+          }
+        ]
+      },
+      "file": "R90_reoptimized-screening-proof.json",
+      "sha256": "50b66078f89183137a46706f94df036a70798bfb2e269aac92e2145e0aa69644"
+    }
+  ],
+  "query_plan": {
+    "file": "actual-layout-plan.json",
+    "sha256": "f8342c067986163553e6ff5188187b6beac059c5ccedca9f0e7674bd9d77d832"
+  },
+  "support_slots": [
+    {
+      "certificate": "R89_transported",
+      "method": "augmentation_only",
+      "added": [
+        9,
+        135,
+        306
+      ],
+      "deleted": [
+        409,
+        469,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "961784111109883815391510830817",
+        "524746501265676017208363285271805952"
+      ],
+      "track": 0,
+      "centers": [
+        9,
+        135,
+        174,
+        306,
+        402,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        594,
+        600,
+        681
+      ],
+      "support_exact": [
+        [
+          "68399719237067266633479170834787534330070733",
+          "182687704666384497232953498824271918697191309312"
+        ],
+        [
+          "10125947205170150875826796473947588196408695",
+          "27045228739518013214897442335154300416377749504"
+        ]
+      ],
+      "file": "support-01.json",
+      "sha256": "ec3f58bb858c7eb42bc94bbbcf76e19e52c5e76d5b4dd679901e1e13a2254fd0",
+      "status": 0
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "augmentation_only",
+      "added": [
+        9,
+        135,
+        306
+      ],
+      "deleted": [
+        409,
+        469,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "961784111109883815391510830817",
+        "524746501265676017208363285271805952"
+      ],
+      "track": 1,
+      "centers": [
+        415,
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616,
+        628
+      ],
+      "support_exact": [
+        [
+          "19927071460339566367844240923489537",
+          "42535295865122344631923711584944259072"
+        ],
+        [
+          "290753875834627951395872220094521959657",
+          "620628181976940339072675424756670335549440"
+        ]
+      ],
+      "file": "support-02.json",
+      "sha256": "c8487c1d3f562a87828754bf77a382bfa9e03ac9882ff5de0d3fb12a87bd72e4",
+      "status": 0
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "augmentation_only",
+      "added": [
+        9,
+        135,
+        435
+      ],
+      "deleted": [
+        409,
+        469,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "961784111109883815391510830817",
+        "524746501265676017208363285271805952"
+      ],
+      "track": 0,
+      "centers": [
+        9,
+        135,
+        174,
+        402,
+        435,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        594,
+        600,
+        681
+      ],
+      "support_exact": [
+        [
+          "164737156588457681254019153514416867736008965",
+          "456719261665927421530544357786133163953107238912"
+        ],
+        [
+          "13735217832369928203823022704474844720636941847",
+          "38079682065241362606575598807897254986259871301632"
+        ]
+      ],
+      "file": "support-03.json",
+      "sha256": "36ed41b8dc135b95bc1a410e40822edcff190d64f9addb1fd85230fc55fb1d82",
+      "status": 0
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "augmentation_only",
+      "added": [
+        9,
+        135,
+        435
+      ],
+      "deleted": [
+        409,
+        469,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "961784111109883815391510830817",
+        "524746501265676017208363285271805952"
+      ],
+      "track": 1,
+      "centers": [
+        415,
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616,
+        628
+      ],
+      "support_exact": [
+        [
+          "19927071460339566367844240923489537",
+          "42535295865122344631923711584944259072"
+        ],
+        [
+          "290753875834627951395872220094521959657",
+          "620628181976940339072675424756670335549440"
+        ]
+      ],
+      "file": "support-02.json",
+      "sha256": "c8487c1d3f562a87828754bf77a382bfa9e03ac9882ff5de0d3fb12a87bd72e4",
+      "status": 0
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "deletion_aware",
+      "added": [
+        9,
+        135,
+        306
+      ],
+      "deleted": [
+        469,
+        628,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "1896668815045752681914398587361",
+        "524746501265676017208363285271805952"
+      ],
+      "track": 0,
+      "centers": [
+        9,
+        135,
+        174,
+        306,
+        402,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        594,
+        600,
+        681
+      ],
+      "support_exact": [
+        [
+          "68399719237067266633479170834787534330070733",
+          "182687704666384497232953498824271918697191309312"
+        ],
+        [
+          "10125947205170150875826796473947588196408695",
+          "27045228739518013214897442335154300416377749504"
+        ]
+      ],
+      "file": "support-01.json",
+      "sha256": "ec3f58bb858c7eb42bc94bbbcf76e19e52c5e76d5b4dd679901e1e13a2254fd0",
+      "status": 0
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "deletion_aware",
+      "added": [
+        9,
+        135,
+        306
+      ],
+      "deleted": [
+        469,
+        628,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "1896668815045752681914398587361",
+        "524746501265676017208363285271805952"
+      ],
+      "track": 1,
+      "centers": [
+        409,
+        415,
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616
+      ],
+      "support_exact": [
+        [
+          "11632178812336466706642686213696645",
+          "19334225393237906632309816643039526912"
+        ],
+        [
+          "373392667246814498233374505154568272731",
+          "620628181976940339072675424756670335549440"
+        ]
+      ],
+      "file": "support-04.json",
+      "sha256": "daaa763e63f28072c12e9b46c2949f2f0c9996535b26566087128bd99f39c839",
+      "status": 0
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "deletion_aware",
+      "added": [
+        9,
+        135,
+        435
+      ],
+      "deleted": [
+        469,
+        628,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "1896668815045752681914398587361",
+        "524746501265676017208363285271805952"
+      ],
+      "track": 0,
+      "centers": [
+        9,
+        135,
+        174,
+        402,
+        435,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        594,
+        600,
+        681
+      ],
+      "support_exact": [
+        [
+          "164737156588457681254019153514416867736008965",
+          "456719261665927421530544357786133163953107238912"
+        ],
+        [
+          "13735217832369928203823022704474844720636941847",
+          "38079682065241362606575598807897254986259871301632"
+        ]
+      ],
+      "file": "support-03.json",
+      "sha256": "36ed41b8dc135b95bc1a410e40822edcff190d64f9addb1fd85230fc55fb1d82",
+      "status": 0
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "deletion_aware",
+      "added": [
+        9,
+        135,
+        435
+      ],
+      "deleted": [
+        469,
+        628,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "1896668815045752681914398587361",
+        "524746501265676017208363285271805952"
+      ],
+      "track": 1,
+      "centers": [
+        409,
+        415,
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616
+      ],
+      "support_exact": [
+        [
+          "11632178812336466706642686213696645",
+          "19334225393237906632309816643039526912"
+        ],
+        [
+          "373392667246814498233374505154568272731",
+          "620628181976940339072675424756670335549440"
+        ]
+      ],
+      "file": "support-04.json",
+      "sha256": "daaa763e63f28072c12e9b46c2949f2f0c9996535b26566087128bd99f39c839",
+      "status": 0
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "augmentation_only",
+      "added": [
+        9,
+        135,
+        174
+      ],
+      "deleted": [
+        415,
+        469,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "146902184227287320457281765964383",
+        "34633269083534617135751976827939192832"
+      ],
+      "track": 0,
+      "centers": [
+        9,
+        135,
+        174,
+        414,
+        423,
+        429,
+        435,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        585,
+        594,
+        681
+      ],
+      "support_exact": [
+        [
+          "78259112932483352403717462722462035",
+          "340282366920978757055389692679554072576"
+        ],
+        [
+          "17841730759480070555545772238716624371",
+          "77578522747117542384084428094583791943680"
+        ]
+      ],
+      "file": "support-05.json",
+      "sha256": "f8c5c7c7ab2147f4db395a50197fdea2395f2031656621679c90c28695c7d569",
+      "status": 0
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "augmentation_only",
+      "added": [
+        9,
+        135,
+        174
+      ],
+      "deleted": [
+        415,
+        469,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "146902184227287320457281765964383",
+        "34633269083534617135751976827939192832"
+      ],
+      "track": 1,
+      "centers": [
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616
+      ],
+      "support_exact": [
+        [
+          "170605289561309542484158973146030765",
+          "283568639100822630607210644097913061376"
+        ],
+        [
+          "10372018553705755477666592205849622001",
+          "17239671721581676085352095132129731543040"
+        ]
+      ],
+      "file": "support-06.json",
+      "sha256": "359f5a9ffccd30459da2b715d824234ca1c32ca1ba8c64e40ba76063b59a6ef2",
+      "status": 0
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "augmentation_only",
+      "added": [
+        9,
+        339,
+        345
+      ],
+      "deleted": [
+        415,
+        469,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "146902184227287320457281765964383",
+        "34633269083534617135751976827939192832"
+      ],
+      "track": 0,
+      "centers": [
+        9,
+        339,
+        345,
+        414,
+        423,
+        429,
+        435,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        585,
+        594,
+        681
+      ],
+      "support_exact": [
+        [
+          "78259112932483352403717462722462035",
+          "340282366920978757055389692679554072576"
+        ],
+        [
+          "17841730759480070555545772238716624371",
+          "77578522747117542384084428094583791943680"
+        ]
+      ],
+      "file": "support-07.json",
+      "sha256": "9bc98776c55f9f36f805a0454e0c475a90403c694ba6a8310eefec9d01fa7fa9",
+      "status": 0
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "augmentation_only",
+      "added": [
+        9,
+        339,
+        345
+      ],
+      "deleted": [
+        415,
+        469,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "146902184227287320457281765964383",
+        "34633269083534617135751976827939192832"
+      ],
+      "track": 1,
+      "centers": [
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        571,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616
+      ],
+      "support_exact": [
+        [
+          "170605289561309542484158973146030765",
+          "283568639100822630607210644097913061376"
+        ],
+        [
+          "10372018553705755477666592205849622001",
+          "17239671721581676085352095132129731543040"
+        ]
+      ],
+      "file": "support-06.json",
+      "sha256": "359f5a9ffccd30459da2b715d824234ca1c32ca1ba8c64e40ba76063b59a6ef2",
+      "status": 0
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "deletion_aware",
+      "added": [
+        9,
+        135,
+        174
+      ],
+      "deleted": [
+        469,
+        571,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "44625330804901211449126157029619",
+        "7696282018563248252389328183986487296"
+      ],
+      "track": 0,
+      "centers": [
+        9,
+        135,
+        174,
+        414,
+        423,
+        429,
+        435,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        585,
+        594,
+        681
+      ],
+      "support_exact": [
+        [
+          "78259112932483352403717462722462035",
+          "340282366920978757055389692679554072576"
+        ],
+        [
+          "17841730759480070555545772238716624371",
+          "77578522747117542384084428094583791943680"
+        ]
+      ],
+      "file": "support-05.json",
+      "sha256": "f8c5c7c7ab2147f4db395a50197fdea2395f2031656621679c90c28695c7d569",
+      "status": 0
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "deletion_aware",
+      "added": [
+        9,
+        135,
+        174
+      ],
+      "deleted": [
+        469,
+        571,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "44625330804901211449126157029619",
+        "7696282018563248252389328183986487296"
+      ],
+      "track": 1,
+      "centers": [
+        415,
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616
+      ],
+      "support_exact": [
+        [
+          "105653150222095522562976787131291791",
+          "170141183460489378527694846339777036288"
+        ],
+        [
+          "12332595075940350953892472972455513805637",
+          "19860101823262090850325613592213450737582080"
+        ]
+      ],
+      "file": "support-08.json",
+      "sha256": "2cf9471c23b57a3503a933d6c4a51bbda09ae54df49b94de764222359034cd73",
+      "status": 0
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "deletion_aware",
+      "added": [
+        9,
+        339,
+        345
+      ],
+      "deleted": [
+        469,
+        571,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "44625330804901211449126157029619",
+        "7696282018563248252389328183986487296"
+      ],
+      "track": 0,
+      "centers": [
+        9,
+        339,
+        345,
+        414,
+        423,
+        429,
+        435,
+        444,
+        450,
+        456,
+        498,
+        504,
+        510,
+        516,
+        522,
+        531,
+        537,
+        543,
+        552,
+        558,
+        564,
+        573,
+        585,
+        594,
+        681
+      ],
+      "support_exact": [
+        [
+          "78259112932483352403717462722462035",
+          "340282366920978757055389692679554072576"
+        ],
+        [
+          "17841730759480070555545772238716624371",
+          "77578522747117542384084428094583791943680"
+        ]
+      ],
+      "file": "support-07.json",
+      "sha256": "9bc98776c55f9f36f805a0454e0c475a90403c694ba6a8310eefec9d01fa7fa9",
+      "status": 0
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "deletion_aware",
+      "added": [
+        9,
+        339,
+        345
+      ],
+      "deleted": [
+        469,
+        571,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "44625330804901211449126157029619",
+        "7696282018563248252389328183986487296"
+      ],
+      "track": 1,
+      "centers": [
+        415,
+        427,
+        433,
+        442,
+        448,
+        454,
+        463,
+        484,
+        490,
+        496,
+        502,
+        508,
+        514,
+        520,
+        529,
+        535,
+        541,
+        550,
+        556,
+        577,
+        583,
+        589,
+        595,
+        601,
+        607,
+        616
+      ],
+      "support_exact": [
+        [
+          "105653150222095522562976787131291791",
+          "170141183460489378527694846339777036288"
+        ],
+        [
+          "12332595075940350953892472972455513805637",
+          "19860101823262090850325613592213450737582080"
+        ]
+      ],
+      "file": "support-08.json",
+      "sha256": "2cf9471c23b57a3503a933d6c4a51bbda09ae54df49b94de764222359034cd73",
+      "status": 0
+    }
+  ],
+  "charged_slots": {
+    "augmentation_only": 8,
+    "deletion_aware": 8
+  },
+  "tests": [
+    {
+      "added": [
+        9,
+        135,
+        306
+      ],
+      "deleted": [
+        409,
+        469,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "961784111109883815391510830817",
+        "524746501265676017208363285271805952"
+      ],
+      "certificate": "R89_transported",
+      "method": "augmentation_only",
+      "tracks": [
+        {
+          "track": 0,
+          "centers": [
+            9,
+            135,
+            174,
+            306,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681
+          ],
+          "support_exact": [
+            [
+              "68399719237067266633479170834787534330070733",
+              "182687704666384497232953498824271918697191309312"
+            ],
+            [
+              "10125947205170150875826796473947588196408695",
+              "27045228739518013214897442335154300416377749504"
+            ]
+          ],
+          "file": "support-01.json",
+          "sha256": "ec3f58bb858c7eb42bc94bbbcf76e19e52c5e76d5b4dd679901e1e13a2254fd0",
+          "status": 0
+        },
+        {
+          "track": 1,
+          "centers": [
+            415,
+            427,
+            433,
+            442,
+            448,
+            454,
+            463,
+            484,
+            490,
+            496,
+            502,
+            508,
+            514,
+            520,
+            529,
+            535,
+            541,
+            550,
+            556,
+            571,
+            577,
+            583,
+            589,
+            595,
+            601,
+            607,
+            616,
+            628
+          ],
+          "support_exact": [
+            [
+              "19927071460339566367844240923489537",
+              "42535295865122344631923711584944259072"
+            ],
+            [
+              "290753875834627951395872220094521959657",
+              "620628181976940339072675424756670335549440"
+            ]
+          ],
+          "file": "support-02.json",
+          "sha256": "c8487c1d3f562a87828754bf77a382bfa9e03ac9882ff5de0d3fb12a87bd72e4",
+          "status": 0
+        }
+      ],
+      "support_exact": [
+        [
+          "4666237559523656522369445200700604058886445",
+          "5535991050496499916150106024977936930217918464"
+        ],
+        [
+          "2925510083901747169133122129131718929842040829",
+          "3470804354904811695911838433011468553435144519680"
+        ]
+      ],
+      "classification": "excluded",
+      "tolerance_interval_exact_nm": [
+        [
+          "10006538868270037694156714161245130309237199059909038279506780235791771375572157113766219601151586471750397058284056457785856722430921409607709",
+          "330486940293903011303070150688294896385417975697544478552231799206052144425537946197735025840613434458378506693703946751464190666342400000000"
+        ],
+        [
+          "50189745327273529711667986552415929326886401797146832436290550040228640101269159073563342515292649458303576224357304355721879642603966495491038357913392327",
+          "1657621639779447972000057797788346739454928537426563913609678791844703787592784724870888486862902725147710830846379562680571973978235716457463808000000000"
+        ]
+      ]
+    },
+    {
+      "added": [
+        9,
+        135,
+        435
+      ],
+      "deleted": [
+        409,
+        469,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "961784111109883815391510830817",
+        "524746501265676017208363285271805952"
+      ],
+      "certificate": "R89_transported",
+      "method": "augmentation_only",
+      "tracks": [
+        {
+          "track": 0,
+          "centers": [
+            9,
+            135,
+            174,
+            402,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681
+          ],
+          "support_exact": [
+            [
+              "164737156588457681254019153514416867736008965",
+              "456719261665927421530544357786133163953107238912"
+            ],
+            [
+              "13735217832369928203823022704474844720636941847",
+              "38079682065241362606575598807897254986259871301632"
+            ]
+          ],
+          "file": "support-03.json",
+          "sha256": "36ed41b8dc135b95bc1a410e40822edcff190d64f9addb1fd85230fc55fb1d82",
+          "status": 0
+        },
+        {
+          "track": 1,
+          "centers": [
+            415,
+            427,
+            433,
+            442,
+            448,
+            454,
+            463,
+            484,
+            490,
+            496,
+            502,
+            508,
+            514,
+            520,
+            529,
+            535,
+            541,
+            550,
+            556,
+            571,
+            577,
+            583,
+            589,
+            595,
+            601,
+            607,
+            616,
+            628
+          ],
+          "support_exact": [
+            [
+              "19927071460339566367844240923489537",
+              "42535295865122344631923711584944259072"
+            ],
+            [
+              "290753875834627951395872220094521959657",
+              "620628181976940339072675424756670335549440"
+            ]
+          ],
+          "file": "support-02.json",
+          "sha256": "c8487c1d3f562a87828754bf77a382bfa9e03ac9882ff5de0d3fb12a87bd72e4",
+          "status": 0
+        }
+      ],
+      "support_exact": [
+        [
+          "340927992590722660726989653600576158787633913716859178463",
+          "411162848602655843002036906886098338675247302600454588858368"
+        ],
+        [
+          "1105121818080433364920180162007062487962616153381",
+          "1332788872283447691230145958276403924519095495557120"
+        ]
+      ],
+      "classification": "excluded",
+      "tolerance_interval_exact_nm": [
+        [
+          "390255015862531470072111852288560082060250763336452492900764429195879083647314127436882564444911872398265485273078201853648412174805934974700651",
+          "12679328059082434431828520100079321283195149708606439429221198863971281749500813840006577911354490902515414170254429005940456680954265600000000"
+        ],
+        [
+          "169437992806536000358005023533107465064868620340082072881291100439320404135703501770836067029566959510919657412365434369606444623770405109638678367093218381831895489617",
+          "5505015462051251143679800654917862457225286096390617706238880855427262643612169014293188675630132304995160276102558461331735016627232668767676094495013732352000000000"
+        ]
+      ]
+    },
+    {
+      "added": [
+        9,
+        135,
+        306
+      ],
+      "deleted": [
+        469,
+        628,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "1896668815045752681914398587361",
+        "524746501265676017208363285271805952"
+      ],
+      "certificate": "R89_transported",
+      "method": "deletion_aware",
+      "tracks": [
+        {
+          "track": 0,
+          "centers": [
+            9,
+            135,
+            174,
+            306,
+            402,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681
+          ],
+          "support_exact": [
+            [
+              "68399719237067266633479170834787534330070733",
+              "182687704666384497232953498824271918697191309312"
+            ],
+            [
+              "10125947205170150875826796473947588196408695",
+              "27045228739518013214897442335154300416377749504"
+            ]
+          ],
+          "file": "support-01.json",
+          "sha256": "ec3f58bb858c7eb42bc94bbbcf76e19e52c5e76d5b4dd679901e1e13a2254fd0",
+          "status": 0
+        },
+        {
+          "track": 1,
+          "centers": [
+            409,
+            415,
+            427,
+            433,
+            442,
+            448,
+            454,
+            463,
+            484,
+            490,
+            496,
+            502,
+            508,
+            514,
+            520,
+            529,
+            535,
+            541,
+            550,
+            556,
+            571,
+            577,
+            583,
+            589,
+            595,
+            601,
+            607,
+            616
+          ],
+          "support_exact": [
+            [
+              "11632178812336466706642686213696645",
+              "19334225393237906632309816643039526912"
+            ],
+            [
+              "373392667246814498233374505154568272731",
+              "620628181976940339072675424756670335549440"
+            ]
+          ],
+          "file": "support-04.json",
+          "sha256": "daaa763e63f28072c12e9b46c2949f2f0c9996535b26566087128bd99f39c839",
+          "status": 0
+        }
+      ],
+      "support_exact": [
+        [
+          "902954836667902937692623328273234070126032137195866065471",
+          "925116409356066990606916232742337738768718566810371420585984"
+        ],
+        [
+          "10162979105206440235986259124341126753972244471",
+          "10412413064714435087735515299034405660305433559040"
+        ]
+      ],
+      "classification": "excluded",
+      "tolerance_interval_exact_nm": [
+        [
+          "390255015862531470072111852288560082060250763336452492900764429195879083647314127436882564444911872398265485273078201853648412174805934974700651",
+          "14925094442115327384780186120809154608656082102580588061520030108888907878011875433969139150831447651209345202452026767910460478770380800000000"
+        ],
+        [
+          "33150911636064664618652761573632656294423365888015637285587203140243315410248960909952791537898333165778756405644865653372414641891321991862519939202726925033930425729",
+          "1267838892260904834123494685195367836899316410392884385330426754242507052163373630864763155799483092905349058298224874619298510707912966138539012210565316608000000000"
+        ]
+      ]
+    },
+    {
+      "added": [
+        9,
+        135,
+        435
+      ],
+      "deleted": [
+        469,
+        628,
+        670
+      ],
+      "ranking_loss_exact": [
+        "10364230321990698285232731114325741471694756581921",
+        "22639117081522827025855891102967506912687885532528640"
+      ],
+      "delete_dual_cost_exact": [
+        "1896668815045752681914398587361",
+        "524746501265676017208363285271805952"
+      ],
+      "certificate": "R89_transported",
+      "method": "deletion_aware",
+      "tracks": [
+        {
+          "track": 0,
+          "centers": [
+            9,
+            135,
+            174,
+            402,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            594,
+            600,
+            681
+          ],
+          "support_exact": [
+            [
+              "164737156588457681254019153514416867736008965",
+              "456719261665927421530544357786133163953107238912"
+            ],
+            [
+              "13735217832369928203823022704474844720636941847",
+              "38079682065241362606575598807897254986259871301632"
+            ]
+          ],
+          "file": "support-03.json",
+          "sha256": "36ed41b8dc135b95bc1a410e40822edcff190d64f9addb1fd85230fc55fb1d82",
+          "status": 0
+        },
+        {
+          "track": 1,
+          "centers": [
+            409,
+            415,
+            427,
+            433,
+            442,
+            448,
+            454,
+            463,
+            484,
+            490,
+            496,
+            502,
+            508,
+            514,
+            520,
+            529,
+            535,
+            541,
+            550,
+            556,
+            571,
+            577,
+            583,
+            589,
+            595,
+            601,
+            607,
+            616
+          ],
+          "support_exact": [
+            [
+              "11632178812336466706642686213696645",
+              "19334225393237906632309816643039526912"
+            ],
+            [
+              "373392667246814498233374505154568272731",
+              "620628181976940339072675424756670335549440"
+            ]
+          ],
+          "file": "support-04.json",
+          "sha256": "daaa763e63f28072c12e9b46c2949f2f0c9996535b26566087128bd99f39c839",
+          "status": 0
+        }
+      ],
+      "support_exact": [
+        [
+          "45421961047715411482248825787911254162259761007684848855",
+          "47199816803877473608044200860448866797816109056592881647616"
+        ],
+        [
+          "427529090442862267393100810778715547803906589111",
+          "444262957427815897076715319425467974839698498519040"
+        ]
+      ],
+      "classification": "excluded",
+      "tolerance_interval_exact_nm": [
+        [
+          "130085005287510490024037284096186694020083587778817497633588143065293027882438042478960854814970624132755161757692733951216137391601978324900217",
+          "4905143943245181458596323448014991644273310252994264275734729601274718664972236457421350351467338203282665870550667283514604574579097600000000"
+        ],
+        [
+          "41438639545077762106821757178198780135440798763387205476330629835151156130102512293808161592212346561997039330530086323038782093292425458546002776663639275102840498527",
+          "1562535907436750467335921482551488561987243401135984776238517144281732953004719540805606278535272233976759873448291101869334000631995031884500029401578078208000000000"
+        ]
+      ]
+    },
+    {
+      "added": [
+        9,
+        135,
+        174
+      ],
+      "deleted": [
+        415,
+        469,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "146902184227287320457281765964383",
+        "34633269083534617135751976827939192832"
+      ],
+      "certificate": "R90_reoptimized",
+      "method": "augmentation_only",
+      "tracks": [
+        {
+          "track": 0,
+          "centers": [
+            9,
+            135,
+            174,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "support_exact": [
+            [
+              "78259112932483352403717462722462035",
+              "340282366920978757055389692679554072576"
+            ],
+            [
+              "17841730759480070555545772238716624371",
+              "77578522747117542384084428094583791943680"
+            ]
+          ],
+          "file": "support-05.json",
+          "sha256": "f8c5c7c7ab2147f4db395a50197fdea2395f2031656621679c90c28695c7d569",
+          "status": 0
+        },
+        {
+          "track": 1,
+          "centers": [
+            427,
+            433,
+            442,
+            448,
+            454,
+            463,
+            484,
+            490,
+            496,
+            502,
+            508,
+            514,
+            520,
+            529,
+            535,
+            541,
+            550,
+            556,
+            571,
+            577,
+            583,
+            589,
+            595,
+            601,
+            607,
+            616
+          ],
+          "support_exact": [
+            [
+              "170605289561309542484158973146030765",
+              "283568639100822630607210644097913061376"
+            ],
+            [
+              "10372018553705755477666592205849622001",
+              "17239671721581676085352095132129731543040"
+            ]
+          ],
+          "file": "support-06.json",
+          "sha256": "359f5a9ffccd30459da2b715d824234ca1c32ca1ba8c64e40ba76063b59a6ef2",
+          "status": 0
+        }
+      ],
+      "support_exact": [
+        [
+          "5732065953949002183668296999965763408589622223025",
+          "6892654369444154132954152172374261459475148966985728"
+        ],
+        [
+          "129031628502311940410090874330079846751",
+          "155157045494235084768168856189167583887360"
+        ]
+      ],
+      "classification": "excluded",
+      "tolerance_interval_exact_nm": [
+        [
+          "88973477509106361480435792308093651562424971473923312169891416036253460493836586669411766081827954277311460802671521907443131614422718224179267",
+          "2890143751857340650471156621660688454626017604722986741431455288307640916760752071999252979380887388027191007251907700594787942924288000000000"
+        ],
+        [
+          "83138126303709997470613459794003302420582475275821705506061826038374340333281689735489189132094179972987888576231427711348319665817204478000819743328864896311189537123",
+          "2700592839626450753277205332029002323824952217689806376020500885169675296500055848312297353625283788519307380392239962656004895731971506776227021631898255360000000000"
+        ]
+      ]
+    },
+    {
+      "added": [
+        9,
+        339,
+        345
+      ],
+      "deleted": [
+        415,
+        469,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "146902184227287320457281765964383",
+        "34633269083534617135751976827939192832"
+      ],
+      "certificate": "R90_reoptimized",
+      "method": "augmentation_only",
+      "tracks": [
+        {
+          "track": 0,
+          "centers": [
+            9,
+            339,
+            345,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "support_exact": [
+            [
+              "78259112932483352403717462722462035",
+              "340282366920978757055389692679554072576"
+            ],
+            [
+              "17841730759480070555545772238716624371",
+              "77578522747117542384084428094583791943680"
+            ]
+          ],
+          "file": "support-07.json",
+          "sha256": "9bc98776c55f9f36f805a0454e0c475a90403c694ba6a8310eefec9d01fa7fa9",
+          "status": 0
+        },
+        {
+          "track": 1,
+          "centers": [
+            427,
+            433,
+            442,
+            448,
+            454,
+            463,
+            484,
+            490,
+            496,
+            502,
+            508,
+            514,
+            520,
+            529,
+            535,
+            541,
+            550,
+            556,
+            571,
+            577,
+            583,
+            589,
+            595,
+            601,
+            607,
+            616
+          ],
+          "support_exact": [
+            [
+              "170605289561309542484158973146030765",
+              "283568639100822630607210644097913061376"
+            ],
+            [
+              "10372018553705755477666592205849622001",
+              "17239671721581676085352095132129731543040"
+            ]
+          ],
+          "file": "support-06.json",
+          "sha256": "359f5a9ffccd30459da2b715d824234ca1c32ca1ba8c64e40ba76063b59a6ef2",
+          "status": 0
+        }
+      ],
+      "support_exact": [
+        [
+          "5732065953949002183668296999965763408589622223025",
+          "6892654369444154132954152172374261459475148966985728"
+        ],
+        [
+          "129031628502311940410090874330079846751",
+          "155157045494235084768168856189167583887360"
+        ]
+      ],
+      "classification": "excluded",
+      "tolerance_interval_exact_nm": [
+        [
+          "88973477509106361480435792308093651562424971473923312169891416036253460493836586669411766081827954277311460802671521907443131614422718224179267",
+          "2890143751857340650471156621660688454626017604722986741431455288307640916760752071999252979380887388027191007251907700594787942924288000000000"
+        ],
+        [
+          "83138126303709997470613459794003302420582475275821705506061826038374340333281689735489189132094179972987888576231427711348319665817204478000819743328864896311189537123",
+          "2700592839626450753277205332029002323824952217689806376020500885169675296500055848312297353625283788519307380392239962656004895731971506776227021631898255360000000000"
+        ]
+      ]
+    },
+    {
+      "added": [
+        9,
+        135,
+        174
+      ],
+      "deleted": [
+        469,
+        571,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "44625330804901211449126157029619",
+        "7696282018563248252389328183986487296"
+      ],
+      "certificate": "R90_reoptimized",
+      "method": "deletion_aware",
+      "tracks": [
+        {
+          "track": 0,
+          "centers": [
+            9,
+            135,
+            174,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "support_exact": [
+            [
+              "78259112932483352403717462722462035",
+              "340282366920978757055389692679554072576"
+            ],
+            [
+              "17841730759480070555545772238716624371",
+              "77578522747117542384084428094583791943680"
+            ]
+          ],
+          "file": "support-05.json",
+          "sha256": "f8c5c7c7ab2147f4db395a50197fdea2395f2031656621679c90c28695c7d569",
+          "status": 0
+        },
+        {
+          "track": 1,
+          "centers": [
+            415,
+            427,
+            433,
+            442,
+            448,
+            454,
+            463,
+            484,
+            490,
+            496,
+            502,
+            508,
+            514,
+            520,
+            529,
+            535,
+            541,
+            550,
+            556,
+            577,
+            583,
+            589,
+            595,
+            601,
+            607,
+            616
+          ],
+          "support_exact": [
+            [
+              "105653150222095522562976787131291791",
+              "170141183460489378527694846339777036288"
+            ],
+            [
+              "12332595075940350953892472972455513805637",
+              "19860101823262090850325613592213450737582080"
+            ]
+          ],
+          "file": "support-08.json",
+          "sha256": "2cf9471c23b57a3503a933d6c4a51bbda09ae54df49b94de764222359034cd73",
+          "status": 0
+        }
+      ],
+      "support_exact": [
+        [
+          "289565413376674397529671036985045617",
+          "340282366920978757055389692679554072576"
+        ],
+        [
+          "1877786461151916557345798962840774404957",
+          "2206677980362454538925068176912605637509120"
+        ]
+      ],
+      "classification": "excluded",
+      "tolerance_interval_exact_nm": [
+        [
+          "29657825836368787160145264102697883854141657157974437389963805345417820164612195556470588693942651425770486934223840635814377204807572741393089",
+          "985781706503857826650362615274852478108589340491271153225021067419198206849798579928565448750046186704907435188535077537934282326016000000000"
+        ],
+        [
+          "53943977235871055622734241293880925535498435899835155633024833797148439751447339085235624663788984258728116348209164854695860417161309489785082817340844521",
+          "1793017000928146978360662696072474535759480927037475695607580979796285869775245355573235329770689174507650892971157391914905560772121850386841600000000000"
+        ]
+      ]
+    },
+    {
+      "added": [
+        9,
+        339,
+        345
+      ],
+      "deleted": [
+        469,
+        571,
+        628
+      ],
+      "ranking_loss_exact": [
+        "881024571389082919087746932283178291004296617723716699",
+        "1901580205997296805935999110467753147126043736671994773504"
+      ],
+      "delete_dual_cost_exact": [
+        "44625330804901211449126157029619",
+        "7696282018563248252389328183986487296"
+      ],
+      "certificate": "R90_reoptimized",
+      "method": "deletion_aware",
+      "tracks": [
+        {
+          "track": 0,
+          "centers": [
+            9,
+            339,
+            345,
+            414,
+            423,
+            429,
+            435,
+            444,
+            450,
+            456,
+            498,
+            504,
+            510,
+            516,
+            522,
+            531,
+            537,
+            543,
+            552,
+            558,
+            564,
+            573,
+            585,
+            594,
+            681
+          ],
+          "support_exact": [
+            [
+              "78259112932483352403717462722462035",
+              "340282366920978757055389692679554072576"
+            ],
+            [
+              "17841730759480070555545772238716624371",
+              "77578522747117542384084428094583791943680"
+            ]
+          ],
+          "file": "support-07.json",
+          "sha256": "9bc98776c55f9f36f805a0454e0c475a90403c694ba6a8310eefec9d01fa7fa9",
+          "status": 0
+        },
+        {
+          "track": 1,
+          "centers": [
+            415,
+            427,
+            433,
+            442,
+            448,
+            454,
+            463,
+            484,
+            490,
+            496,
+            502,
+            508,
+            514,
+            520,
+            529,
+            535,
+            541,
+            550,
+            556,
+            577,
+            583,
+            589,
+            595,
+            601,
+            607,
+            616
+          ],
+          "support_exact": [
+            [
+              "105653150222095522562976787131291791",
+              "170141183460489378527694846339777036288"
+            ],
+            [
+              "12332595075940350953892472972455513805637",
+              "19860101823262090850325613592213450737582080"
+            ]
+          ],
+          "file": "support-08.json",
+          "sha256": "2cf9471c23b57a3503a933d6c4a51bbda09ae54df49b94de764222359034cd73",
+          "status": 0
+        }
+      ],
+      "support_exact": [
+        [
+          "289565413376674397529671036985045617",
+          "340282366920978757055389692679554072576"
+        ],
+        [
+          "1877786461151916557345798962840774404957",
+          "2206677980362454538925068176912605637509120"
+        ]
+      ],
+      "classification": "excluded",
+      "tolerance_interval_exact_nm": [
+        [
+          "29657825836368787160145264102697883854141657157974437389963805345417820164612195556470588693942651425770486934223840635814377204807572741393089",
+          "985781706503857826650362615274852478108589340491271153225021067419198206849798579928565448750046186704907435188535077537934282326016000000000"
+        ],
+        [
+          "53943977235871055622734241293880925535498435899835155633024833797148439751447339085235624663788984258728116348209164854695860417161309489785082817340844521",
+          "1793017000928146978360662696072474535759480927037475695607580979796285869775245355573235329770689174507650892971157391914905560772121850386841600000000000"
+        ]
+      ]
+    }
+  ],
+  "distinct_LPs": 8,
+  "stopped_for_time_budget": false,
+  "decisions": {
+    "R89_transported": {
+      "outcome": "unresolved",
+      "unresolved_after_deletion_aware_actual_tests": 1041490
+    },
+    "R90_reoptimized": {
+      "outcome": "unresolved",
+      "unresolved_after_deletion_aware_actual_tests": 1796829
+    }
+  },
+  "pooled_interval_exact_nm": [
+    [
+      "36248453800006295417955322792186302488395358748635423476622428755510669090081572346797386181485462853719484030718027443773127694764811128369331",
+      "785608634003252920787689027061895826147336433468637522211463038572152139140761008905886886671017154179543702351398277109053051109376000000000"
+    ],
+    [
+      "5214899112709953458587306146442945639674589948489719271994703213257447139723769204905659788491867097907742543618469680892758660761991901756317756081777",
+      "68529435121677132041804920320947071355175854466638621576442890667904000958597025969596694613317672030043870033460627536909630376937326116864000000000"
+    ]
+  ],
+  "pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ]
+}

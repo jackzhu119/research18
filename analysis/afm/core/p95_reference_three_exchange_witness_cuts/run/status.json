@@ -1,0 +1,11 @@
+{
+  "round": "round-113",
+  "started_at_utc": "2026-12-08T23:21:40+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_three_exchange_witness_cuts/p95_reference_three_exchange_witness_cuts.py",
+  "state": "completed",
+  "pid": 13388,
+  "identity": "9719923",
+  "result_sha256": "1b5396e15d62b9486c219d8210b1bf7398e888f6371fd2876ede72f30e2ba83d",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-08T23:22:02+00:00"
+}
