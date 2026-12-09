@@ -1,0 +1,11 @@
+{
+  "round": "round-115",
+  "started_at_utc": "2026-12-09T01:17:46+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_global_witness_search/p95_reference_global_witness_search.py",
+  "state": "completed",
+  "pid": 14243,
+  "identity": "10416547",
+  "result_sha256": "cf07be47288f0def1664c3c801bb732669c217b19f2b1175e7d10846e29b1173",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-09T01:19:00+00:00"
+}

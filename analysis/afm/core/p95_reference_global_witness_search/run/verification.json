@@ -1,0 +1,115 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "cf07be47288f0def1664c3c801bb732669c217b19f2b1175e7d10846e29b1173",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "dd43daad6d10c215112663f75363a8e75c8b2f71d17933ed620ad3ba3b2b0550",
+  "proof_files_sha256": {
+    "R89_transported-witness-inequalities.json": "e9f92508dcf1a80a0c4b0b0871977f9875eea9b48aa7e854079976e16e63117f",
+    "R90_reoptimized-witness-inequalities.json": "cde3b3714b493196b5acb9b70e0459e1d79165580d1f743500ef36798a947519",
+    "query-plan.json": "d3de55478e53ac14adaba756740ef110f4a6bd68bb995b0fe8dcb4143ef0a3f2",
+    "design-1-proof.json": "aa3c2ffbc81073093dfc1f5eba3a0aefe40dabd983b08680182eb28ff5695b93",
+    "actual-support-1-0.json": "29ad0b508fb0c74b533db34bcc73d171358d903898f1138d8460fa591362670d",
+    "actual-support-1-1.json": "6baafdc6c1deca18420ec9d9290698319abc4ff122a9a2a08ebf53b7c48dbd4d",
+    "design-2-proof.json": "ddf30409f9d581843b70e467b1158bc8e84c9d4b78559bb286c33094ecdbe1ac",
+    "actual-support-2-0.json": "f51c7c0ed68ef73fac5d054029f80268ac7b8c36ad895805c1bd5b8631c32360",
+    "actual-support-2-1.json": "68c6cf26aa87cc972a9ec1f800026e2689a6e7a63ecce290fbd3ef01959c1e26",
+    "design-3-proof.json": "ecb4d1e990f6c13b4983596192c2b6dec1461ce07a768aeadd62c2cd4113f4aa",
+    "actual-support-3-0.json": "416759c365d1b697dfcce1456190d0aa7637e0366d9b001250c442c8f2ff69d9",
+    "actual-support-3-1.json": "12d165d427633b78b155c0aefc8fcf5de5c37c247e0e3c314f6c4ba3a1e5c3b7",
+    "design-4-proof.json": "ff83976ddcc5eba771643f06782f6ec36d6d49684a2fec83e3a58575153c07c4",
+    "actual-support-4-0.json": "d9f5c58ef1a1e97b1c4914485b9ba6c9e2ccf2c36f0495a693230ad3e17683ac",
+    "actual-support-4-1.json": "59101d6893162608806d2399ac0218d423a8991884bada8ed9fb58845784a3a7",
+    "verified-actual-layouts.json": "2ef5e754c33b18c5e0fdd0655d650c5cb4fc95492c9d3f2c2383f89a9475acf8"
+  },
+  "proof_artifacts": 16,
+  "replayed_witness_records": 299,
+  "replayed_inequality_counts": {
+    "R89_transported": [
+      188,
+      36
+    ],
+    "R90_reoptimized": [
+      174,
+      36
+    ]
+  },
+  "replayed_actual_LPs": 8,
+  "replayed_actual_signed_rows": 1240,
+  "replayed_actual_original_positions": 424,
+  "MIP_time_limits": 4,
+  "replayed_candidate_intervals_nm": [
+    {
+      "certificate": "R89_transported",
+      "method": "shared_support_dual",
+      "allocation": [
+        15,
+        36
+      ],
+      "radius_interval_nm": [
+        38.98474720648058,
+        38.98474720648586
+      ]
+    },
+    {
+      "certificate": "R89_transported",
+      "method": "shared_support_dual_with_witnesses",
+      "allocation": [
+        17,
+        34
+      ],
+      "radius_interval_nm": [
+        42.0676507293055,
+        42.06765072931052
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "shared_support_dual",
+      "allocation": [
+        16,
+        35
+      ],
+      "radius_interval_nm": [
+        38.97005622095446,
+        38.97005622096107
+      ]
+    },
+    {
+      "certificate": "R90_reoptimized",
+      "method": "shared_support_dual_with_witnesses",
+      "allocation": [
+        20,
+        31
+      ],
+      "radius_interval_nm": [
+        45.512199463353305,
+        45.51219946335787
+      ]
+    }
+  ],
+  "pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "program_sha256": "170ff656640f30256189657ac9ab06397300ae7a34c7c233767b262a608e4b4a",
+  "protocol_sha256": "ebceeb44fe7c057ef0e5d384cde91983b5d270d441de21e5fa565605395db78b",
+  "theory_sha256": "0c43b117385aa5b2b3bee3fb1e763ac71a03ce665e1f04a4bb8ecfda12e2937a",
+  "checkpoint_sha256": "74f2f7a47c5ab11df0aa1f39078e64ba0674121946dc24c72a53d5252ea81398",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 72.6333568830014,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}
