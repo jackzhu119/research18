@@ -1,0 +1,11 @@
+{
+  "round": "round-114",
+  "started_at_utc": "2026-12-09T00:17:12+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_three_exchange_projection/p95_reference_three_exchange_projection.py",
+  "state": "completed",
+  "pid": 13627,
+  "identity": "10053186",
+  "result_sha256": "1c6f2b3b748eaa63ded10166c13e7fd0fb452b7bcb5a277c6ce2457aff67a55a",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-09T00:17:26+00:00"
+}

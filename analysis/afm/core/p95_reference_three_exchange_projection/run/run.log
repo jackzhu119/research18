@@ -1,0 +1,1 @@
+{"status": "completed", "decisions": {"R89_transported": {"outcome": "at_least_four_if_reachable", "remaining": 0}, "R90_reoptimized": {"outcome": "at_least_four_if_reachable", "remaining": 0}}, "new_distinct_LPs": 176}

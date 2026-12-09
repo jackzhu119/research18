@@ -1,0 +1,8 @@
+{
+  "round": "round-114",
+  "program": "/workspace/afm-research/core/p95_reference_three_exchange_projection/p95_reference_three_exchange_projection.py",
+  "args": [
+    "/workspace/afm-research/runs/round-113"
+  ],
+  "launch_mark_utc": "2026-12-09T00:17:12+00:00"
+}
