@@ -1,0 +1,8 @@
+{
+  "round": "round-120",
+  "program": "/workspace/afm-research/core/p95_reference_fifty_chord_budget/p95_reference_fifty_chord_budget.py",
+  "args": [
+    "/workspace/afm-research/runs/round-119"
+  ],
+  "launch_mark_utc": "2026-12-09T06:23:40+00:00"
+}
