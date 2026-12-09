@@ -1,0 +1,11 @@
+{
+  "round": "round-122",
+  "started_at_utc": "2026-12-09T08:18:29+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_compact_omission_witnesses/p95_reference_compact_omission_witnesses.py",
+  "state": "completed",
+  "pid": 21118,
+  "identity": "12940808",
+  "result_sha256": "76c9419e5f5272adcb5e1c630fc9c5a3a4bde6dde61914feb50cdb1184f7ce1d",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-09T08:18:41+00:00"
+}

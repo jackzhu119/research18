@@ -1,0 +1,53 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "76c9419e5f5272adcb5e1c630fc9c5a3a4bde6dde61914feb50cdb1184f7ce1d",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "723c618c299d10b4e539024a3a596591da9a8664f1027bc452f31b0c05010c35",
+  "proof_files_sha256": {
+    "allocation-screen.json": "4ad5ef78b884c924a3bf947056908b6a1e2b1e22c61d70678aa50198a2b0cda2",
+    "two_omissions-0-track-0.json": "0da566ba18593d1f28e6feac09f3c15b100c58e8aa08f6fc2667cba15560e6d0",
+    "two_omissions-0-track-1.json": "fc3f2452f121bee4f5312a59f42da20192391ae51dce59a2db63f1a5b9513012",
+    "three_omissions-0-track-0.json": "b86ba3bca63e0a4bdf8b42c0f711b771d60e654add6d0d2b147a39f1fce4e8b1",
+    "three_omissions-0-track-1.json": "4e7f7088800fdadc125d3350c289779006763e94743f447888e432af187af2c1",
+    "verified-41-allocation-propagation.json": "b42cf0eaeb3825eebdb6b597877fd84d309266118c7e9392f0e9efdd7991dc6d",
+    "verified-compact-count-frontier.json": "9ebd08a459c7eb954a2c5793a56db3708ecd561dd281867259895d0ffe1f0e3d"
+  },
+  "proof_artifacts": 7,
+  "cover_decisions_replayed": 40,
+  "cover_nodes_replayed": 2756,
+  "pair_only_feasible_at_rejected_trials": 16,
+  "new_support_LPs": 0,
+  "count_interval": [
+    41,
+    50
+  ],
+  "track_loss_lower": [
+    0.0002299422635708207,
+    0.0003231619421146977
+  ],
+  "total_loss_lower": 0.0005531042056855184,
+  "loss_cap": 0.0004715690824278043,
+  "global_40_upper_nm": 54.046549785987914,
+  "R89_15_25_upper_nm": 46.14175291406756,
+  "global_41_upper_nm": 52.165300438113626,
+  "propagated_count_interval": [
+    42,
+    50
+  ],
+  "allocations_at_41_replayed": 84,
+  "program_sha256": "ab7b433e7a098a06405358a9e7ed3a74122916d5d70af2e9b5fae69e2f32c100",
+  "protocol_sha256": "8eef1d94e9db5abe0cf758b4a6f279ebcd16ec8962c763b852c3a2db998fb49a",
+  "theory_sha256": "c8e78a5b15b81f11a8770cf105fe567779675e922239744fd964095bc48d465c",
+  "checkpoint_sha256": "8bb32fb30758f0775d9cac3525b46d4d9ca4ba381f3063c7c77ddf887a331f8a",
+  "wall_seconds": 10.271076165998238,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

@@ -1,0 +1,8 @@
+{
+  "round": "round-122",
+  "program": "/workspace/afm-research/core/p95_reference_compact_omission_witnesses/p95_reference_compact_omission_witnesses.py",
+  "args": [
+    "/workspace/afm-research/runs/round-121"
+  ],
+  "launch_mark_utc": "2026-12-09T08:18:29+00:00"
+}
