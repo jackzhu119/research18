@@ -1,0 +1,23 @@
+{
+  "new_real_measurements": 0,
+  "new_independent_calibrations": 0,
+  "new_simulated_acquisitions": 0,
+  "raw_rasters_rescored": 0,
+  "original_registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": ["map_0261", "map_0285", "map_0363", "map_0387"],
+  "raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "original_native_readouts": 65536,
+  "original_reference_readouts": 702,
+  "restricted_reference_readouts": 112,
+  "fixed_ring_apertures": 216,
+  "second_fold_ranked_apertures": 108,
+  "fixed_certificates": 2,
+  "selected_chords_total": 51,
+  "original_allocations_per_certificate": 50,
+  "local_layout_subsets_replayed": 2508,
+  "local_LPs_reporting_optimal": 2448,
+  "local_layout_subsets_above_same_count_minimum": 1899,
+  "new_strict_target_quota_improvements": 0,
+  "scope": "Finite original-coordinate calibration certificates for the two frozen directions. No independent validation data entered this round."
+}

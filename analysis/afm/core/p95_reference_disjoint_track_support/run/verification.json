@@ -1,0 +1,58 @@
+{
+  "result_sha256": "462d350ac569e87aaa28161eeea8b9188b8b9a3e51cb166fa1b263c78fe53876",
+  "verification_status": "completed",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "6c399857676356f4f4a96d4d8fb02a8f0ffa2ab264cb96182af8acef7564a1c7",
+  "proof_files_sha256": {
+    "block-plan.json": "be1b04d40d32f99e581e349c79ab995b40c812a177fb124ec1208d78ecaca6c5",
+    "R89_transported-track-0-first-5.json": "c9f507f9b4e362ea9f4280629ec4c607732c46882692583bd7d83cae576ffd2b",
+    "R89_transported-track-0-first-2.json": "1dbdeaaa695d58113134163fb5317384aadfeba51b6e471d78129d5383a08046",
+    "R89_transported-track-1-first-5.json": "6f6c368a64b88f51bcb7063309606362b743106106ed6f76c0accee8662140ba",
+    "R89_transported-track-1-first-2.json": "a052311a4dd0b476c89a2ebd72b8f6be4466b86fc6db1e383f1c4ef0378f92b3",
+    "R90_reoptimized-track-0-first-5.json": "365d65122225405f387867904a6d5f3f6a20bac8b4a5008876012c6b47423f44",
+    "R90_reoptimized-track-0-first-2.json": "6903950d181f311a71e02af2ec081de33f7dd4cf96fb00601296554a0aa37d23",
+    "R90_reoptimized-track-1-first-5.json": "ec3e39712353daed92d9debc9b97e6f8e5701065094aafc3742166d278bd4212",
+    "R90_reoptimized-track-1-first-2.json": "a297ce086ca422700b71c8855b499c921125a6bf4222f8a0a0ba0ef3e8d7f3d0",
+    "quota-bound-proof.json": "e267b770831ae02e92f0fd62bdfcafc406dd383c4775f3cbf32f11bba17daea5",
+    "verified-block-support-manifest.json": "fd41ffb92402e553185e1602b888dbef53745b25c03bf54da5b0c5cc70a3c23e"
+  },
+  "proof_artifacts": 11,
+  "replayed_local_subsets": 2508,
+  "replayed_optimal_local_LPs": 2448,
+  "replayed_original_quota_rows_per_method": 100,
+  "replayed_original_signed_row_occurrences": 1648,
+  "subsets_above_same_count_minimum": 1899,
+  "maximum_local_within_count_support_spread": 8.602791264074731e-05,
+  "raw_track_quota_rows_with_disjoint_gain": 416,
+  "maximum_raw_track_disjoint_gain": 0.00042680415550860483,
+  "new_strict_target_quota_improvements": 0,
+  "target_compatible_quotas": {
+    "R89_transported": 19,
+    "R90_reoptimized": 16
+  },
+  "pooled_interval_nm": [
+    46.14060007881253,
+    76.09721433498851
+  ],
+  "program_sha256": "cf01ef981a170ce23fb04162e8094a296a06dcae110180ffa146cd09856d08a3",
+  "protocol_sha256": "cf128e92e76375d3d7b27175f0b1bf16c9151a2f6558f25d875eec2529ccf323",
+  "theory_sha256": "fba41e4c6414fcd649547e0c84fa5741117bfc21cedf2af5e0a7b9040865d726",
+  "checkpoint_sha256": "3cf3b05422e03d1fd5a00f4eb894a33752189dd9ad5d85c1955a65a214e784eb",
+  "original_readouts": {
+    "native": 65536,
+    "reference": 702,
+    "fixed_apertures": 216,
+    "new_real_measurements": 0
+  },
+  "wall_seconds": 10.425778962002369,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}
