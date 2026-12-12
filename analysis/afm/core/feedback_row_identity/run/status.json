@@ -1,0 +1,11 @@
+{
+  "round": "round-134",
+  "started_at_utc": "2026-12-12T05:21:57+00:00",
+  "program": "/workspace/afm-research/core/feedback_row_identity/feedback_row_identity.py",
+  "state": "completed",
+  "pid": 6141,
+  "identity": "2187363",
+  "result_sha256": "a935680eb7c10f58bb0cacc2943f7f7da5dd22ab92f0b622bb07e870103d2c5b",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T05:22:30+00:00"
+}

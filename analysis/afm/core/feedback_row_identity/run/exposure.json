@@ -1,0 +1,17 @@
+{
+  "round": 134,
+  "public_only": true,
+  "roster_sha256": "9f1771bf71c338768b1e87bc5c73ad9f910f661ea98ba02496e2b269825a5dca",
+  "already_scored_files": 111,
+  "heldout_files": 25,
+  "heldout_specimens": [
+    "C26",
+    "P49"
+  ],
+  "additional_physical_measurements": 0,
+  "true_pairing_is_record_index": true,
+  "topographic_ground_truth": false,
+  "earlier_modes_seen_on_other_specimens": true,
+  "permutation_is_controlled": true,
+  "matched_phase_comparison_post_hoc": true
+}

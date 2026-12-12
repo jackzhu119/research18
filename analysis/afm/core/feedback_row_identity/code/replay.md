@@ -1,0 +1,3 @@
+# Validation files
+
+In the code directory run python fetch_public.py MIRROR and then python verify_rows.py ../run MIRROR. The verifier directly reads both binary formats, uses a different detrending and integration implementation, and computes every pairwise distance. To rerun from scratch use python feedback_row_identity.py MIRROR NEW_FOLDER. For the post hoc matched-channel count run python matched_phase.py ../run. Python 3.11+, numpy 2.3.5, scipy 1.17.0, igor2 0.5.12, lxml 6.1.1 and httpx 0.28.1 were used. Input data have separate public DOI licenses in data_citations.csv. No deposited raster is redistributed here.

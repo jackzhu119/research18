@@ -1,0 +1,27 @@
+{
+  "result_sha256": "a935680eb7c10f58bb0cacc2943f7f7da5dd22ab92f0b622bb07e870103d2c5b",
+  "original_raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/data_citations.csv": "eaa7a4733c7022d3a4e5d8a3bc1c61e5c5ed234e79ff3700fbc7038a02fe418b",
+    "code/feedback_row_identity.py": "e12f155188588daa3e57850e1cd0a7f8434b28172430fe362aa8247c7c4d703e",
+    "code/fetch_public.py": "73a8ae4b4f3052b3939a8c23ac640ee57c4068f4ac22eaef76eb2b1686423da3",
+    "code/matched_phase.py": "a0497cfe57d2ad7dec2b9bcffffe2203d3214e9d21101a9f9cbd94efd9f41f23",
+    "code/protocol.md": "c1df1900d6e941ec71495cd9c4a99e3173693c179a779a6102b8e3b4d701be4f",
+    "code/public_index.json": "9f1771bf71c338768b1e87bc5c73ad9f910f661ea98ba02496e2b269825a5dca",
+    "code/replay.md": "bf12b99d15d8b25d80ba8fb7d2884a37f591f73fe5999e5bf922b4d3a942223d",
+    "code/theory.md": "7a9dccb7970fbe55cb471a8febffb7bb6ceb53b5580788af0e4c56698c32ec1a",
+    "code/verify_rows.py": "0152ccd6220bba0ab8b9341815a6a8b13c54deea77785719834df742483869b6",
+    "run/checkpoint.json": "31984f3107c954034ece43a10862e80c6459c483f12bc1c6cba503d8ddb51839",
+    "run/directions.csv": "58384a8a99d0cebaad76a6ec944521a3faa7770cec9a509c2ee85a7b7f6ac968",
+    "run/exposure.json": "216b72583f6e87dfe743b3e36cb92fc83ca26afe04269935e4ea6f461954a5b8",
+    "run/groups.csv": "9d6b76c525e4c94087ead9a42e0689bd4a1f3c7abe4d3c98e4740863959df0fb",
+    "run/job.json": "3c9a00fd028d6cd81bb9a1063947181e7bb65dc374a85d592d6d9f25775095a3",
+    "run/protocol.md": "c1df1900d6e941ec71495cd9c4a99e3173693c179a779a6102b8e3b4d701be4f",
+    "run/results.json": "a935680eb7c10f58bb0cacc2943f7f7da5dd22ab92f0b622bb07e870103d2c5b",
+    "run/review.md": "d4616f90079617c38c9b465138b4bad9f9b4824faf68ff2fbd9aa4590239ed26",
+    "run/run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run/scans.csv": "3d432efa2fa6e0c0d002023584cfd20ea411415ab9a938df24eb4e33ff767230",
+    "run/status.json": "d58d352f15511cc09d9ada07f92346582caf062fdc425e50c2da7672ce190e76",
+    "run/verification.json": "b3b7eaa7f6c2140ff51b7b82612604b7c4053df5e93e949728ff7e733783dd42"
+  }
+}

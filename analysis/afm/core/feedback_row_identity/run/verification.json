@@ -1,0 +1,48 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "a935680eb7c10f58bb0cacc2943f7f7da5dd22ab92f0b622bb07e870103d2c5b",
+  "verifier_sha256": "0152ccd6220bba0ab8b9341815a6a8b13c54deea77785719834df742483869b6",
+  "proof_files_sha256": {
+    "groups.csv": "9d6b76c525e4c94087ead9a42e0689bd4a1f3c7abe4d3c98e4740863959df0fb",
+    "checkpoint.json": "31984f3107c954034ece43a10862e80c6459c483f12bc1c6cba503d8ddb51839",
+    "scans.csv": "3d432efa2fa6e0c0d002023584cfd20ea411415ab9a938df24eb4e33ff767230",
+    "directions.csv": "58384a8a99d0cebaad76a6ec944521a3faa7770cec9a509c2ee85a7b7f6ac968"
+  },
+  "score_matrices": 1128,
+  "comparisons_per_method": 88947560,
+  "summary": {
+    "R133_replay_primary": {
+      "rows": 76550,
+      "local_first": 75397,
+      "integral_first": 62187,
+      "instant_first": 86,
+      "correct_half": 75870,
+      "correct_pixel": 76516
+    },
+    "R133_replay_other": {
+      "rows": 58118,
+      "local_first": 51834,
+      "integral_first": 34332,
+      "instant_first": 13392,
+      "correct_half": 1618,
+      "correct_pixel": 356
+    },
+    "new_samples_primary": {
+      "rows": 12800,
+      "local_first": 12800,
+      "integral_first": 12799,
+      "instant_first": 2,
+      "correct_half": 12800,
+      "correct_pixel": 12800
+    },
+    "new_samples_other": {
+      "rows": 12800,
+      "local_first": 12800,
+      "integral_first": 12800,
+      "instant_first": 2,
+      "correct_half": 12800,
+      "correct_pixel": 12800
+    }
+  },
+  "new_real_acquisitions": 0
+}
