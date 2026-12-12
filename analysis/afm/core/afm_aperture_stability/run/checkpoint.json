@@ -1,0 +1,20 @@
+{
+  "phase": "complete",
+  "evidence": {
+    "protocol.md": "d3f34ae28650a1d1b7fddf34bbfea56dedfabbe8a78a5e2faab2154076ca4b7c",
+    "design.json": "1466d02f605defb609dd9edfd03d678a66a35705497f83115e0ad0fd0c151398",
+    "theory.md": "11a361af040bdb2f79e3d71881d583a565e6d622758ae6f30350b17dc139ee77",
+    "data_citations.csv": "c98a8be4309d045a5a767f1a01424f911c0bc2b8a5cb7aff55cea8a924551c44",
+    "frozen.json": "17a9d863fdda212f63cafc359aac646a0a906100343f7a6c936b40db7dd81e05",
+    "exposure.json": "9cd9063bfe9b4fcab565221edd88d6632c98f0d86bedaaffdd38e9069dbd9098",
+    "optimal_certificates.csv": "f585124981ea363865a35931d643efa4b5d7e73b978e90c3835cf7a105d7def3",
+    "phase_d2.csv": "685a91cb3027f033fb9c4909d54e07c6d34e79be793b6864bc4019d7deb88faa",
+    "cluster.csv": "a773527b1d2f7fda9bcc3dff3146ed4d49aaa86726ecaeaed8a965eb2705d374",
+    "erasure_budgets.csv": "2be82edbda4c3a1d4889fa3e5f5d734da81a5b855ce9de7b82032008b12440a3",
+    "mismatch.json": "f1cd5f0b907697aa6838a8ec71de2d836593bf374190b5e3e4c0cf9b765a75b7",
+    "dictionary.csv": "62967251df8df225299d1d646453d8cea80d083c8e1ba72fb73ca2c18c138349",
+    "dense.json": "296a88e8df36f881ebfebf32fa0ac2ebc37bb8941cf8c48e251a4cbf067eeb71",
+    "known_erasures.csv": "dcc279ff3d6d0f66503352b4f7e6ed679ec22522fc89f72a0c96ea0dc28826a2",
+    "same_budget.csv": "49660f20929d981a2be2d73d7d28cef5b6b3f7462fbf6524415fd5bc362a036e"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "dd513bfea0e7e097a00b5a9681c25042b334e683a42d76aaa3b812f22286fbd2",
+  "program_sha256": "7d3dad291d4060274c7050a8c2b0a0db2cf734de99b476b927448f343bc085bd",
+  "frozen_sha256": "17a9d863fdda212f63cafc359aac646a0a906100343f7a6c936b40db7dd81e05",
+  "proof_files_sha256": {
+    "protocol.md": "d3f34ae28650a1d1b7fddf34bbfea56dedfabbe8a78a5e2faab2154076ca4b7c",
+    "design.json": "1466d02f605defb609dd9edfd03d678a66a35705497f83115e0ad0fd0c151398",
+    "theory.md": "11a361af040bdb2f79e3d71881d583a565e6d622758ae6f30350b17dc139ee77",
+    "data_citations.csv": "c98a8be4309d045a5a767f1a01424f911c0bc2b8a5cb7aff55cea8a924551c44",
+    "frozen.json": "17a9d863fdda212f63cafc359aac646a0a906100343f7a6c936b40db7dd81e05",
+    "exposure.json": "9cd9063bfe9b4fcab565221edd88d6632c98f0d86bedaaffdd38e9069dbd9098",
+    "optimal_certificates.csv": "f585124981ea363865a35931d643efa4b5d7e73b978e90c3835cf7a105d7def3",
+    "phase_d2.csv": "685a91cb3027f033fb9c4909d54e07c6d34e79be793b6864bc4019d7deb88faa",
+    "cluster.csv": "a773527b1d2f7fda9bcc3dff3146ed4d49aaa86726ecaeaed8a965eb2705d374",
+    "erasure_budgets.csv": "2be82edbda4c3a1d4889fa3e5f5d734da81a5b855ce9de7b82032008b12440a3",
+    "mismatch.json": "f1cd5f0b907697aa6838a8ec71de2d836593bf374190b5e3e4c0cf9b765a75b7",
+    "dictionary.csv": "62967251df8df225299d1d646453d8cea80d083c8e1ba72fb73ca2c18c138349",
+    "dense.json": "296a88e8df36f881ebfebf32fa0ac2ebc37bb8941cf8c48e251a4cbf067eeb71",
+    "known_erasures.csv": "dcc279ff3d6d0f66503352b4f7e6ed679ec22522fc89f72a0c96ea0dc28826a2",
+    "same_budget.csv": "49660f20929d981a2be2d73d7d28cef5b6b3f7462fbf6524415fd5bc362a036e",
+    "checkpoint.json": "be17cea6e6410e782b608cc1848a26318b058e55bde3744fcaf2a297069b715c"
+  },
+  "independent_verifier_sha256": "75d0480ae135eed5eb3a86ce02307be7937d2cf2affc99bcf0880f98c361f653",
+  "optimal_arrays": 24,
+  "paired_world_raw_readings_per_sign": 324,
+  "phase_tests": 5,
+  "cluster_cells": 108,
+  "angular_limits": 36,
+  "largest_last_relative_error": 0.0009373142027749193,
+  "budget_pairs": 20,
+  "direction_cost_profiles": 1177,
+  "dictionary_by_effective_row_count": {
+    "2": 536850,
+    "1": 1246125,
+    "3": 10000,
+    "0": 250000
+  },
+  "common_best_indices": [
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        4
+      ]
+    ]
+  ],
+  "dictionary_estimable": 10000,
+  "loss_classes": 950,
+  "loss_masks": 8546,
+  "raw_rows_checked": 16938,
+  "expanded_rows": 268101,
+  "dense_ols_over_optimum": "1417614424/1122767821",
+  "unrestricted_polynomial_degree": "6",
+  "mismatch_positions": 25,
+  "raw_qr_layouts": 288,
+  "qr_decimal_digits": 110,
+  "max_raw_replay_difference": "4.395179095e-68",
+  "max_raw_dual_residual": "5.8914337391652e-103",
+  "physical_validation": 0
+}

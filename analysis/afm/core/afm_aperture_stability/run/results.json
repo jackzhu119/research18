@@ -1,0 +1,118 @@
+{
+  "optimal_arrays": 24,
+  "d2_phases": 5,
+  "coalescence": {
+    "rows": 108,
+    "last_scale_checks": 36,
+    "last_scale_failures": 0,
+    "largest_last_relative_error": "3591074830087170857066855774940119210997105062490925362271378239452856061076308359989/3831239107927513865399734470419638213646744442466305803244890134641482137600000000000000"
+  },
+  "erasure_budget_cells": 20,
+  "analytic_mismatch_sites": 25,
+  "dictionary": {
+    "total": 2042975,
+    "estimable": 10000,
+    "unbounded": 2032975,
+    "radius": "82/9",
+    "number_box_optima": 1,
+    "variance_at_box": [
+      "379/36",
+      "379/36"
+    ],
+    "variance_factor": "379/36",
+    "number_c_optima": 1,
+    "box_at_c_optima": [
+      "82/9",
+      "82/9"
+    ]
+  },
+  "losses": {
+    "dense_box": "82/9",
+    "dense_ols": "2835228848/246461229",
+    "arrays": {
+      "saturated_loss": {
+        "readings": 9,
+        "at_most_losses": 1,
+        "masks": 10,
+        "classes": 10,
+        "unbounded": 9,
+        "sharp": 1,
+        "finite_ols_ties": 1,
+        "worst_box": "unbounded",
+        "worst_ols": "unbounded"
+      },
+      "finite_loss_one": {
+        "readings": 12,
+        "at_most_losses": 1,
+        "masks": 13,
+        "classes": 13,
+        "unbounded": 0,
+        "sharp": 0,
+        "finite_ols_ties": 13,
+        "worst_box": "57/4",
+        "worst_ols": "57/4"
+      },
+      "optimum_loss_one": {
+        "readings": 18,
+        "at_most_losses": 1,
+        "masks": 19,
+        "classes": 10,
+        "unbounded": 0,
+        "sharp": 19,
+        "finite_ols_ties": 19,
+        "worst_box": "82/9",
+        "worst_ols": "82/9"
+      },
+      "finite_loss_three": {
+        "readings": 16,
+        "at_most_losses": 3,
+        "masks": 697,
+        "classes": 697,
+        "unbounded": 0,
+        "sharp": 0,
+        "finite_ols_ties": 433,
+        "worst_box": "4449/152",
+        "worst_ols": "4449/152"
+      },
+      "optimum_loss_three": {
+        "readings": 36,
+        "at_most_losses": 3,
+        "masks": 7807,
+        "classes": 220,
+        "unbounded": 0,
+        "sharp": 7807,
+        "finite_ols_ties": 7807,
+        "worst_box": "82/9",
+        "worst_ols": "82/9"
+      }
+    }
+  },
+  "same_budget": {
+    "rows": 288,
+    "failures": 0,
+    "max_relative_discrepancy": "2.2569696882298216297950996066632945976282771590371748382778027718747e-88"
+  },
+  "status": "checks_complete_pending_independent_review",
+  "program_sha256": "7d3dad291d4060274c7050a8c2b0a0db2cf734de99b476b927448f343bc085bd",
+  "proof_files_sha256": {
+    "protocol.md": "d3f34ae28650a1d1b7fddf34bbfea56dedfabbe8a78a5e2faab2154076ca4b7c",
+    "design.json": "1466d02f605defb609dd9edfd03d678a66a35705497f83115e0ad0fd0c151398",
+    "theory.md": "11a361af040bdb2f79e3d71881d583a565e6d622758ae6f30350b17dc139ee77",
+    "data_citations.csv": "c98a8be4309d045a5a767f1a01424f911c0bc2b8a5cb7aff55cea8a924551c44",
+    "frozen.json": "17a9d863fdda212f63cafc359aac646a0a906100343f7a6c936b40db7dd81e05",
+    "exposure.json": "9cd9063bfe9b4fcab565221edd88d6632c98f0d86bedaaffdd38e9069dbd9098",
+    "optimal_certificates.csv": "f585124981ea363865a35931d643efa4b5d7e73b978e90c3835cf7a105d7def3",
+    "phase_d2.csv": "685a91cb3027f033fb9c4909d54e07c6d34e79be793b6864bc4019d7deb88faa",
+    "cluster.csv": "a773527b1d2f7fda9bcc3dff3146ed4d49aaa86726ecaeaed8a965eb2705d374",
+    "erasure_budgets.csv": "2be82edbda4c3a1d4889fa3e5f5d734da81a5b855ce9de7b82032008b12440a3",
+    "mismatch.json": "f1cd5f0b907697aa6838a8ec71de2d836593bf374190b5e3e4c0cf9b765a75b7",
+    "dictionary.csv": "62967251df8df225299d1d646453d8cea80d083c8e1ba72fb73ca2c18c138349",
+    "dense.json": "296a88e8df36f881ebfebf32fa0ac2ebc37bb8941cf8c48e251a4cbf067eeb71",
+    "known_erasures.csv": "dcc279ff3d6d0f66503352b4f7e6ed679ec22522fc89f72a0c96ea0dc28826a2",
+    "same_budget.csv": "49660f20929d981a2be2d73d7d28cef5b6b3f7462fbf6524415fd5bc362a036e",
+    "checkpoint.json": "be17cea6e6410e782b608cc1848a26318b058e55bde3744fcaf2a297069b715c"
+  },
+  "elapsed_seconds": 3.3172690580031485,
+  "mpmath_version": "1.3.0",
+  "physical_measurements": 0
+}

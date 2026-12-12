@@ -1,0 +1,12 @@
+{
+  "public_only": true,
+  "source": "Analytic polynomial models and designed numerical controls",
+  "raw_physical_readings": 0,
+  "independent_specimens": 0,
+  "independent_instruments": 0,
+  "independent_labs": 0,
+  "history_rescored": 0,
+  "independent_physical_verification": false,
+  "units": "Normalized height and length, no measured scanner error assigned",
+  "limitations": "Product box, exact line angles and scale, degree cap, per-row independent polynomial nuisance. Repeated sites are technical readings."
+}

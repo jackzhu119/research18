@@ -1,0 +1,6 @@
+sin_alpha_sq,transverse_r2,trace_r2,mixed_r2,effective_rows_y_trace_xy,longitudinal_r2
+0,unbounded,unbounded,unbounded,"[null,null,null]",1
+9/25,1681/81,1024/81,625/144,"[3,3,2]",1
+1/2,9,4,4,"[3,2,2]",1
+16/25,289/64,4,4,"[3,2,2]",1
+1,1,4,4,"[1,2,2]",1
