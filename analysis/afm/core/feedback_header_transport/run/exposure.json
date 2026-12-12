@@ -1,0 +1,25 @@
+{
+  "round": 133,
+  "public_only": true,
+  "public_roster_sha256": "a3de55a1f6fec840c29e2d3b68d66bba6d5b6ee2d3311901eeb7bf6ce55985e6",
+  "development_files": 12,
+  "development_group": "C47",
+  "previously_unscored": 111,
+  "previously_read": "header values, labels and hashes",
+  "challenge_submissions": 4,
+  "heldout_specimen_groups": 13,
+  "events_from_headers": true,
+  "new_instrument_acquisitions": 0,
+  "new_independent_calibration": 0,
+  "known_physical_truth": false,
+  "reserved_drive_specimens": [
+    "C26",
+    "P49"
+  ],
+  "scored_channel_pairs": 129,
+  "partial_scans_included": [
+    32625,
+    32626
+  ],
+  "physical_coefficients_frozen_after_C47": true
+}

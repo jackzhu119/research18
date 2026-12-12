@@ -1,0 +1,33 @@
+{
+  "verification_status": "completed",
+  "verifier_sha256": "f69cb56a138a805a507f87e76bbf2bdfa69d0199f6208ad2633a115c66d9d804",
+  "proof_files_sha256": {
+    "groups.csv": "040787adb842c7eaf8940ddd772e5bdff17123b6d32824a1af31d50005a2adca",
+    "checkpoint.json": "f3d54f056d992e59ded9b4877847486979244bfd5d6ae88d317191d0d6ad79a1",
+    "scans.csv": "0af1f56b153a5af68765d4cdae113ed4ac96ee99c5875a83c264a30d719fa530",
+    "directions.csv": "35810eca23d2aed097e631cfd0108dcc1e6e1fe66152097bcdb6ad3e0855b6ee",
+    "events.json": "032b552b5ad16d7419e9bfad9b1b4ef628f43f6d8c73e53554aebe06a3acccfb"
+  },
+  "result_sha256": "61ac0c49ea3e8267ac072a48834a362ed45d77fd18705fa01e1b9beba9254c2b",
+  "new_real_acquisitions": 0,
+  "public_only": true,
+  "counters": {
+    "directions_Height": 147,
+    "files_Height": 111,
+    "wins_zero": 91,
+    "wins_flip": 109,
+    "wins_wrong": 111,
+    "wins_raw": 84,
+    "wins_nominal": 108,
+    "wins_initial": 5,
+    "wins_calibrated": 66,
+    "wins_delay": 66,
+    "directions_ZSensor": 129,
+    "files_ZSensor": 105,
+    "changed": 5,
+    "event_wins": 5,
+    "basic_units": 12,
+    "transfer_units": 10
+  },
+  "errors_checked": 2484
+}

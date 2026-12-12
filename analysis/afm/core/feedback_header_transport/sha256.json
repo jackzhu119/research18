@@ -1,0 +1,30 @@
+{
+  "result_sha256": "61ac0c49ea3e8267ac072a48834a362ed45d77fd18705fa01e1b9beba9254c2b",
+  "original_raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/data_citations.csv": "0c7bf5aca1588306b7baa4a40d1c35b681acc60cda3aa53e664c7ca0bbf9397e",
+    "code/feedback_header_transport.py": "a40b744a7ef453652d4c445fcab275ab3165a90dafe524aa98f2364dd1f2e629",
+    "code/fetch_public.py": "73a8ae4b4f3052b3939a8c23ac640ee57c4068f4ac22eaef76eb2b1686423da3",
+    "code/freeze_constants.py": "bbd6c3096e97f6827af306c170d33972bc3593ba186ddc2326d2fca3ce4ddc34",
+    "code/frozen_constants.json": "a904a07988843b7286b1a2262c543bc886757ce1e2b3cd7cf3d74d875c9d8bb1",
+    "code/matched_sensor.py": "8899cfc9ad2b59b6787d308dfe203f7eaa661fd57b6f9987156a1381a119f862",
+    "code/protocol.md": "6e14ca42df5eb9c8d90f8bdb4fc389636fb4866ee9f166b5217ae5a82bf18c0d",
+    "code/public_index.json": "a3de55a1f6fec840c29e2d3b68d66bba6d5b6ee2d3311901eeb7bf6ce55985e6",
+    "code/replay.md": "748b842b90e670596fa1ac3b6507c552dab4e9b8624c3a39417229fe70ec9fbf",
+    "code/theory.md": "09b72243ea89d89eb84a83d64d0bec373a993e4b8b621b6694f16525f555e7a1",
+    "code/verify_header.py": "f69cb56a138a805a507f87e76bbf2bdfa69d0199f6208ad2633a115c66d9d804",
+    "run/checkpoint.json": "f3d54f056d992e59ded9b4877847486979244bfd5d6ae88d317191d0d6ad79a1",
+    "run/directions.csv": "35810eca23d2aed097e631cfd0108dcc1e6e1fe66152097bcdb6ad3e0855b6ee",
+    "run/events.json": "032b552b5ad16d7419e9bfad9b1b4ef628f43f6d8c73e53554aebe06a3acccfb",
+    "run/exposure.json": "2ef8d1137b32acdc222de6e94b0f6868f3faf5ee7ee5bc0ba2bc9cebef8b4e41",
+    "run/groups.csv": "040787adb842c7eaf8940ddd772e5bdff17123b6d32824a1af31d50005a2adca",
+    "run/job.json": "3783ebaa4102202df379c8245a8107f8ce254d719292036214dfec9ecf54b21e",
+    "run/protocol.md": "6e14ca42df5eb9c8d90f8bdb4fc389636fb4866ee9f166b5217ae5a82bf18c0d",
+    "run/results.json": "61ac0c49ea3e8267ac072a48834a362ed45d77fd18705fa01e1b9beba9254c2b",
+    "run/review.md": "be9b8bb078f17e884d4fbbb30dfece0d2afe2d49d8ce2eb63030eabe4109e07a",
+    "run/run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run/scans.csv": "0af1f56b153a5af68765d4cdae113ed4ac96ee99c5875a83c264a30d719fa530",
+    "run/status.json": "1589631a223a700e19d1914d3dc89594a7fdc83a5f3a938be4d4b2846d9ff8f7",
+    "run/verification.json": "eab181d050eb85fff51ddfa9806562488a03ed36aead3d3441788a0131ae93d5"
+  }
+}
