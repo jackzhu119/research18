@@ -1,0 +1,1250 @@
+[
+ {
+  "id": 32986,
+  "name": "221130-10µ0,8s512 0°55%1025-2050-0-6V_1.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 10.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418472,
+  "sha256": "bc1fab59e445d5dd574db2c3db0ed2a92d3f07bc04d76f1d26b08b36261c8f9f"
+ },
+ {
+  "id": 32987,
+  "name": "221130-10µ0,8s512 0°55%1025-2050-0-6V_2.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 10.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418470,
+  "sha256": "6c3aa10d4bf326912e2523480e2476e87552a41f3aa779870799676c2bda6208"
+ },
+ {
+  "id": 32988,
+  "name": "221130-10µ0,8s512 0°55%1025-2050-0-6V_3.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 10.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418465,
+  "sha256": "a3beac294f72fb2aa0169c61fe3445fc4a0086ee67832da8adee7d64effd6d62"
+ },
+ {
+  "id": 32989,
+  "name": "221130-10µ0,8s512 0°55%1025-2050-0-6V_4.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 10.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418476,
+  "sha256": "5f4d398115129ded31af99cf6f9ba5a86bcc2fd01a888b038682007505d3bdb5"
+ },
+ {
+  "id": 32990,
+  "name": "221130-10µ0,8s512 0°55%1025-2050-0-6V_5.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 10.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418471,
+  "sha256": "99beddcc5853110a20233d4ef5beb46e1def2f1442f418131e106520587c2895"
+ },
+ {
+  "id": 32991,
+  "name": "221130-50µ1,5s5120°55%1025-2050-0-6V_1.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 50.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418471,
+  "sha256": "44bfb7553ce2083b59d2d597e3b4680fae6f759887673dd617dff2401fd0901c"
+ },
+ {
+  "id": 32992,
+  "name": "221130-50µ1,5s5120°55%1025-2050-0-6V_2.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 50.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418473,
+  "sha256": "8c2e4666d139f023477a82155cfc52f6e2d89c8e5a53258f19b94057dfcfc82f"
+ },
+ {
+  "id": 32993,
+  "name": "221130-50µ1,5s5120°55%1025-2050-0-6V_3.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 50.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418483,
+  "sha256": "36f8323ed481cd0608ba1d20ffc96fa6f45f3026b7557b910d1bcc5f2781406e"
+ },
+ {
+  "id": 32994,
+  "name": "221130-50µ1,5s5120°55%1025-2050-0-6V_4.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 50.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418472,
+  "sha256": "786146916fb9eb62598261b93c4ba8092174ae0c8ba859e38bcbcfbaac9e60a4"
+ },
+ {
+  "id": 32995,
+  "name": "221130-50µ1,5s5120°55%1025-2050-0-6V_5.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 50.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418473,
+  "sha256": "850cdda7a13fffa8704ad071122ea146b3e10d076d328cbfd51f57a8d1a899d8"
+ },
+ {
+  "id": 32996,
+  "name": "221130-80µ1,5s5120°55%1025-550-0-6V_1.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 80.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418304,
+  "sha256": "7a6914814594aea3de2a26df68996fd1de80d80e7577e6095db95d7571de9101"
+ },
+ {
+  "id": 32997,
+  "name": "221130-80µ1,5s5120°55%1025-550-0-6V_2.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 80.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418307,
+  "sha256": "4c2f28f11f896b13040ae533146f87132384c0356cafb6ab109267396f3ec281"
+ },
+ {
+  "id": 32998,
+  "name": "221130-80µ1,5s5120°55%1025-550-0-6V_3.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 80.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418305,
+  "sha256": "3930f2efcdc96d8cb82c7b0e1a780b725ce16c40c1985835923edbb565864e13"
+ },
+ {
+  "id": 32999,
+  "name": "221130-80µ1,5s5120°55%1025-550-0-6V_4.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 80.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418304,
+  "sha256": "5a5d4560b92d6c5ff800da8c2043d3d4947978aef8dc75eadc0ab16251698e83"
+ },
+ {
+  "id": 33000,
+  "name": "221130-80µ1,5s5120°55%1025-550-0-6V_5.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 80.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418304,
+  "sha256": "332fa861532413cca4e5a7354af263415f71b5f696d5bdd1cb08f514169ac78c"
+ },
+ {
+  "id": 33017,
+  "name": "221201-5µ1s512 0°55%1025-2050-0-5,997V_2.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418449,
+  "sha256": "e11595f88f38542e03074920d50169720cf85632bc16fd34ce94a613843ea820"
+ },
+ {
+  "id": 33018,
+  "name": "221201-5µ1s512 0°55%1025-2050-0-5,997V_3.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418445,
+  "sha256": "6d794fc715a646f0ddaa5602de1250cc03676b430313f1896b8f1842c8855630"
+ },
+ {
+  "id": 33019,
+  "name": "221201-5µ1s512 0°55%1025-2050-0-5,997V_4.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418444,
+  "sha256": "45a8511e40ee69e9a6eb9c99b32db4e7a0b4f5c223aaad5dd59437d836c8d11c"
+ },
+ {
+  "id": 33020,
+  "name": "221201-5µ1s512 0°55%2225-2050-0-5,997V_1.nid",
+  "doi": "10.57703/ce-2s6xr",
+  "submission": "nanocore",
+  "specimen": "R66",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore (Surfab)",
+  "bytes": 8418448,
+  "sha256": "da5201be1566b4be89fd7d4a5404033a7a7f8a581a1bbc8f35225a962cb9a275"
+ },
+ {
+  "id": 33053,
+  "name": "270123-5µ 0,8s 512 0 50% 7400 5300 0 0 499,9mV.nid",
+  "doi": "10.57703/ce-pwv7g",
+  "submission": "nanocore",
+  "specimen": "B67",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-Axis Sensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis Sensor)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.0,
+  "unit": "µm",
+  "instrument": "AFM nanocore",
+  "bytes": 8418360,
+  "sha256": "71b8c2b5c1890c3e45831c9e57c810f03f0d6685710fd639f6c977d6e824c167"
+ },
+ {
+  "id": 33150,
+  "name": "save-2023.08.26-20.19.45.538_1um_Area1.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 0.9999999999999998,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "6bf1fb9f8241abcb01b5c4f8afa73da24ae2875c55ce011854d3bc14b4bf62c2"
+ },
+ {
+  "id": 33151,
+  "name": "save-2023.08.26-20.26.04.809_500nm_Area1.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 500.0000000000002,
+  "unit": "nm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511956,
+  "sha256": "fecd079da06f710df11e277b251043ce8e29a7d5d3d9383bd905943fb7bf530e"
+ },
+ {
+  "id": 33152,
+  "name": "save-2023.08.26-21.22.18.709_25um2.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 25.000000000000004,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511956,
+  "sha256": "f779f3678cb70a4a854c3ac24981d9cb1c0e40661335e4e7f11ac1a93767cf8b"
+ },
+ {
+  "id": 33153,
+  "name": "save-2023.08.26-20.47.27.507_10um.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 9.999999999999998,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "cad1e6472bac30f2b11609660505c91020f554a487ab675cc5b49ed1ecde709c"
+ },
+ {
+  "id": 33154,
+  "name": "save-2023.08.26-20.52.46.225_5um_Area1.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.0,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511956,
+  "sha256": "d519537a7e7ca2a3249f06fcebab4d00959e9c1501d7272769b004ce386ae16b"
+ },
+ {
+  "id": 33155,
+  "name": "save-2023.08.26-20.58.37.375_1um_Area1.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 1.000000000000001,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "4f36cdfcb92dc60b2dbb76701cf4ead9bfe0577dcb8d136feaec549d5b86cbb8"
+ },
+ {
+  "id": 33156,
+  "name": "save-2023.08.26-21.03.06.774_500nm_Area1.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 500.0000000000002,
+  "unit": "nm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "19b1815889d3b1ac57704a8ff64ceb5daef2b7d3758080744a156401afd3df8d"
+ },
+ {
+  "id": 33157,
+  "name": "save-2023.08.26-21.07.44.716_5um_Area2.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.000000000000001,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "2d9481b71a1839d4ea017f8a17fa87be56cbded76254342524f5fac8f81cd748"
+ },
+ {
+  "id": 33158,
+  "name": "save-2023.08.26-21.12.17.949_1um_Area2.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 0.9999999999999998,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511956,
+  "sha256": "f8a0cdcd132e25daf9b03b64de8c1fd09219e395f12d628f1933513556feecaa"
+ },
+ {
+  "id": 33159,
+  "name": "save-2023.08.26-21.17.02.419_500nm_Area2.jpk",
+  "doi": "10.57703/ce-bkdm3",
+  "submission": "jpk",
+  "specimen": "P46",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 499.9999999999994,
+  "unit": "nm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511956,
+  "sha256": "8e061e49bce8cae2c02c08784cfddcc6098903bee7b3598718b7ecbff9e1590f"
+ },
+ {
+  "id": 33168,
+  "name": "save-2023.08.26-18.28.37.752_2um.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 1.9999999999999996,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "3125fac8bc73470bb9ef40e0f93ca64a2fb645179eee1677604fc74374c143f1"
+ },
+ {
+  "id": 33169,
+  "name": "save-2023.08.26-18.33.13.414_1um.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 0.9999999999999998,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "0c4ca45b7346059dd7c5f1faa266e463b312dc77b0280be5aa9cb4e2c32e619d"
+ },
+ {
+  "id": 33170,
+  "name": "save-2023.08.26-18.37.31.374_1umRepeat.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 0.9999999999999998,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "82d424881002936d55ed5b2850b4641d66808272e6c4d7e6a9f0a54134a6e5ec"
+ },
+ {
+  "id": 33171,
+  "name": "save-2023.08.26-18.42.25.237_500nm.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 499.99999999999983,
+  "unit": "nm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "e49a5028ea0b61d6ea26adb83056141e9fc3edaaa006dfa900ae98861c4e6107"
+ },
+ {
+  "id": 33172,
+  "name": "save-2023.08.26-18.47.21.388_500nm2.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 500.0,
+  "unit": "nm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "12abeb3a9c53f8e894af96291e6bc1f210fc82d47f0255a4923e5e04e76f44d2"
+ },
+ {
+  "id": 33173,
+  "name": "save-2023.08.26-18.52.09.853_5um.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.0,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511956,
+  "sha256": "fd042fdaa089ca12a4a12981f7399e456c73851bd2c16a58ac80304cb2bc8b91"
+ },
+ {
+  "id": 33174,
+  "name": "save-2023.08.26-19.03.24.379_5um.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 5.0,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511956,
+  "sha256": "9bdd5a515071bb97136f882d81d519cbe277e9cc930aa61f5ecf02f19cc2f7c7"
+ },
+ {
+  "id": 33175,
+  "name": "save-2023.08.26-19.12.22.026_1um.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 1.0000000000000002,
+  "unit": "µm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "634ecd029398b54da7b14aebdc2db52f9d8d5b8e9034b8b5eb1c5aada7209d70"
+ },
+ {
+  "id": 33176,
+  "name": "save-2023.08.26-19.17.13.601_500nm.jpk",
+  "doi": "10.57703/ce-4bk9t",
+  "submission": "jpk",
+  "specimen": "C55",
+  "channels": [
+   [
+    "Height (measured)",
+    "m"
+   ],
+   [
+    "Height (measured, retrace)",
+    "m"
+   ],
+   [
+    "Height",
+    "m"
+   ],
+   [
+    "Height (retrace)",
+    "m"
+   ]
+  ],
+  "x": 512,
+  "y": 512,
+  "size": 500.0000000000002,
+  "unit": "nm",
+  "instrument": "JPK Nanowizard 3",
+  "bytes": 10511960,
+  "sha256": "e66710c553d61fb3a25dfdb93be61af87eb8dbd71ab25cac70c34afe3525206a"
+ }
+]

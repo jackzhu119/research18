@@ -1,0 +1,316 @@
+{
+  "controls": {
+    "translation_invariance": {
+      "trace_rms_slope": 1.1071614388213236,
+      "retrace_rms_slope": 1.1071614388213236,
+      "unavoidable_rms_at_unit_gain": 1.9989982493092673e-16,
+      "relative_squared_residual_after_gain": 0.0,
+      "mean_rms_slope_ceiling": 1.1071614388213236,
+      "arithmetic_mean_minimum_fractional_energy_loss": 8.149724606775462e-33
+    },
+    "scalar_gain": {
+      "trace_rms_slope": 1.1071614388213236,
+      "retrace_rms_slope": 2.214322877642647,
+      "unavoidable_rms_at_unit_gain": 1.1071614388213236,
+      "relative_squared_residual_after_gain": 0.0,
+      "mean_rms_slope_ceiling": 1.6607421582319852,
+      "arithmetic_mean_minimum_fractional_energy_loss": 0.1
+    },
+    "spectral_shape": {
+      "trace_rms_slope": 1.7320508075688772,
+      "retrace_rms_slope": 1.4142135623730951,
+      "unavoidable_rms_at_unit_gain": 1.0,
+      "relative_squared_residual_after_gain": 0.33333333333333337,
+      "mean_rms_slope_ceiling": 1.5,
+      "arithmetic_mean_minimum_fractional_energy_loss": 0.1
+    },
+    "matched_spectral_scores": {
+      "weight": 15.0,
+      "balanced": 1.3500000000000003,
+      "train_constant": 1.2000000000000002,
+      "test_constant": 1.2000000000000002,
+      "test_affine": 1.1076923076923075,
+      "per_bin": 0.0
+    },
+    "nonstationary_scores": {
+      "weight": 15.0,
+      "balanced": 1.3500000000000003,
+      "train_constant": 1.8000000000000003,
+      "test_constant": 1.2000000000000002,
+      "test_affine": 1.1076923076923075,
+      "per_bin": 5.400000000000001
+    },
+    "common_attenuation": {
+      "trace_rms_slope": 0.5535807194106618,
+      "retrace_rms_slope": 0.5535807194106618,
+      "unavoidable_rms_at_unit_gain": 0.0,
+      "relative_squared_residual_after_gain": 0.0,
+      "mean_rms_slope_ceiling": 0.5535807194106618,
+      "arithmetic_mean_minimum_fractional_energy_loss": 0.0
+    },
+    "zero": {
+      "weight": 0.0,
+      "balanced": 0.0,
+      "train_constant": 0.0,
+      "test_constant": 0.0,
+      "test_affine": 0.0,
+      "per_bin": 0.0
+    }
+  },
+  "index_sha256": "2aec23d0be3ed845333f6254af94a2e99e0adcdac4dfd1c47cbce23965192ab9",
+  "protocol_sha256": "281940808c2e2c8edfa6afe6f1bf578e3f15ec7a742b6cc4394c4b0e352c43b5",
+  "code_sha256": {
+    "directional_slope_spectra.py": "13f5a51e55bc8702eb1ebda1692c5e5f7b583a99c9d9bdf403650c253a8d9382",
+    "read_pairs.py": "a8017413ac1ebb81b948d0d110ca1c3c9a3aa92e84839871ed9d5417f3bf8c18"
+  },
+  "proof_files_sha256": {
+    "checkpoint.json": "8671e8742f61629676ae031b97f0c3e1097f70a7824c4810fc1092b1a070db5e",
+    "scans.csv": "1b993f8e97d125d99db586b64cc0f841468a010b43172bfad3e585afa43c3b37",
+    "folds.csv": "7c275f1a7e69c7e646c5856ad78998e316b8b4db452a5bddcb8c8f68ffc1c8ff",
+    "spectra.csv": "8378532be90179b78abbdf2a2e60192537f2fd48aa1b42958e38a343985d3d15"
+  },
+  "files": 39,
+  "unique_specimens": 4,
+  "instruments": 2,
+  "channel_pairs": 78,
+  "new_acquisitions": 0,
+  "test_halves": 156,
+  "row_pairs": 19968,
+  "spectrum_rows": 79872,
+  "groups": {
+    "B67_controller": {
+      "submission": "nanocore",
+      "files": 1,
+      "balanced_median": 0.0006808888185713469,
+      "train_constant_median": 0.0006797920018094838,
+      "test_constant_median": 0.0006797646869690915,
+      "test_affine_median": 0.0006792095781371979,
+      "per_bin_median": 0.001247201712008643,
+      "gain_test_constant_median": -0.0005674370250395515,
+      "gain_test_constant_range": [
+        -0.0005674370250395515,
+        -0.0005674370250395515
+      ],
+      "gain_test_constant_wins": 0,
+      "gain_test_constant_ties": 0,
+      "gain_test_affine_median": -0.0005679921338714452,
+      "gain_test_affine_range": [
+        -0.0005679921338714452,
+        -0.0005679921338714452
+      ],
+      "gain_test_affine_wins": 0,
+      "gain_test_affine_ties": 0,
+      "trace_rms_slope_median": 0.002258147791162073,
+      "retrace_rms_slope_median": 0.002262926709133501,
+      "unavoidable_rms_at_unit_gain_median": 8.751931531375583e-05,
+      "relative_squared_residual_after_gain_median": 0.0014939148660452206,
+      "mean_rms_slope_ceiling_median": 0.0022601149221182794,
+      "arithmetic_mean_minimum_fractional_energy_loss_median": 0.0003747347865077774
+    },
+    "B67_sensor": {
+      "submission": "nanocore",
+      "files": 1,
+      "balanced_median": 0.0005118827461540144,
+      "train_constant_median": 0.0005313332740167801,
+      "test_constant_median": 0.0005053773306913341,
+      "test_affine_median": 0.0005033563403010042,
+      "per_bin_median": 0.0011087844135051585,
+      "gain_test_constant_median": -0.0006034070828138244,
+      "gain_test_constant_range": [
+        -0.0006034070828138244,
+        -0.0006034070828138244
+      ],
+      "gain_test_constant_wins": 0,
+      "gain_test_constant_ties": 0,
+      "gain_test_affine_median": -0.0006054280732041543,
+      "gain_test_affine_range": [
+        -0.0006054280732041543,
+        -0.0006054280732041543
+      ],
+      "gain_test_affine_wins": 0,
+      "gain_test_affine_ties": 0,
+      "trace_rms_slope_median": 0.014845571570037113,
+      "retrace_rms_slope_median": 0.014841766191963295,
+      "unavoidable_rms_at_unit_gain_median": 0.0004551891780563878,
+      "relative_squared_residual_after_gain_median": 0.0009400888232948823,
+      "mean_rms_slope_ceiling_median": 0.014841924072439009,
+      "arithmetic_mean_minimum_fractional_energy_loss_median": 0.00023509389010258752
+    },
+    "C55_controller": {
+      "submission": "jpk",
+      "files": 9,
+      "balanced_median": 0.00020624057619858082,
+      "train_constant_median": 0.00023638122803735213,
+      "test_constant_median": 0.00020032765389285936,
+      "test_affine_median": 0.0001917937242158322,
+      "per_bin_median": 0.0004467309778031212,
+      "gain_test_constant_median": -0.0002447067603847185,
+      "gain_test_constant_range": [
+        -0.0004964364062368245,
+        -0.0001412956694070591
+      ],
+      "gain_test_constant_wins": 0,
+      "gain_test_constant_ties": 0,
+      "gain_test_affine_median": -0.00024568030949664133,
+      "gain_test_affine_range": [
+        -0.0005011318861608472,
+        -0.00014129956505118876
+      ],
+      "gain_test_affine_wins": 0,
+      "gain_test_affine_ties": 0,
+      "trace_rms_slope_median": 0.18542911194158634,
+      "retrace_rms_slope_median": 0.18517901890618416,
+      "unavoidable_rms_at_unit_gain_median": 0.00419699449059245,
+      "relative_squared_residual_after_gain_median": 0.00043411721035957473,
+      "mean_rms_slope_ceiling_median": 0.1852950077958454,
+      "arithmetic_mean_minimum_fractional_energy_loss_median": 0.00011220196675406502
+    },
+    "C55_sensor": {
+      "submission": "jpk",
+      "files": 9,
+      "balanced_median": 0.0002263163344556417,
+      "train_constant_median": 0.0002374943080905485,
+      "test_constant_median": 0.00021457100565013175,
+      "test_affine_median": 0.00021390699826267823,
+      "per_bin_median": 0.0004914704736035509,
+      "gain_test_constant_median": -0.0002696895447501618,
+      "gain_test_constant_range": [
+        -0.0005064047299484062,
+        -0.0001441399789906098
+      ],
+      "gain_test_constant_wins": 0,
+      "gain_test_constant_ties": 0,
+      "gain_test_affine_median": -0.0002697185384229646,
+      "gain_test_affine_range": [
+        -0.0005067236423919972,
+        -0.00014414400710703457
+      ],
+      "gain_test_affine_wins": 0,
+      "gain_test_affine_ties": 0,
+      "trace_rms_slope_median": 0.15831154360155966,
+      "retrace_rms_slope_median": 0.1588675125252761,
+      "unavoidable_rms_at_unit_gain_median": 0.003818180930999903,
+      "relative_squared_residual_after_gain_median": 0.0004355858128300971,
+      "mean_rms_slope_ceiling_median": 0.15857745910684007,
+      "arithmetic_mean_minimum_fractional_energy_loss_median": 0.00011261649884530716
+    },
+    "P46_controller": {
+      "submission": "jpk",
+      "files": 10,
+      "balanced_median": 0.0006637276247295494,
+      "train_constant_median": 0.000593696030984494,
+      "test_constant_median": 0.0005235836953015005,
+      "test_affine_median": 0.0005156695176751187,
+      "per_bin_median": 0.0009416327572251173,
+      "gain_test_constant_median": -0.0004430503454034832,
+      "gain_test_constant_range": [
+        -0.0032001018270756496,
+        -0.0001508736177398705
+      ],
+      "gain_test_constant_wins": 0,
+      "gain_test_constant_ties": 0,
+      "gain_test_affine_median": -0.00044416154320324,
+      "gain_test_affine_range": [
+        -0.004097069222783098,
+        -0.00015088798692511774
+      ],
+      "gain_test_affine_wins": 0,
+      "gain_test_affine_ties": 0,
+      "trace_rms_slope_median": 0.11069873100105808,
+      "retrace_rms_slope_median": 0.10931299685614214,
+      "unavoidable_rms_at_unit_gain_median": 0.005282970948520363,
+      "relative_squared_residual_after_gain_median": 0.0011912266239221259,
+      "mean_rms_slope_ceiling_median": 0.109941622547482,
+      "arithmetic_mean_minimum_fractional_energy_loss_median": 0.00041934080034481997
+    },
+    "P46_sensor": {
+      "submission": "jpk",
+      "files": 10,
+      "balanced_median": 0.0008295884400899431,
+      "train_constant_median": 0.0006261308325039278,
+      "test_constant_median": 0.0006042179445107711,
+      "test_affine_median": 0.0005951808443229348,
+      "per_bin_median": 0.0011618309177090372,
+      "gain_test_constant_median": -0.0005576129731982661,
+      "gain_test_constant_range": [
+        -0.0030257886562456817,
+        -0.00016655786920580462
+      ],
+      "gain_test_constant_wins": 0,
+      "gain_test_constant_ties": 0,
+      "gain_test_affine_median": -0.0005666500733861025,
+      "gain_test_affine_range": [
+        -0.0037444039537551915,
+        -0.00016679324532494234
+      ],
+      "gain_test_affine_wins": 0,
+      "gain_test_affine_ties": 0,
+      "trace_rms_slope_median": 0.09577791600130252,
+      "retrace_rms_slope_median": 0.09808043712432535,
+      "unavoidable_rms_at_unit_gain_median": 0.004673726526248118,
+      "relative_squared_residual_after_gain_median": 0.0013870154017825986,
+      "mean_rms_slope_ceiling_median": 0.09687742302506058,
+      "arithmetic_mean_minimum_fractional_energy_loss_median": 0.0005667620969073074
+    },
+    "R66_controller": {
+      "submission": "nanocore",
+      "files": 19,
+      "balanced_median": 0.00013293670742212219,
+      "train_constant_median": 0.00012160727165546588,
+      "test_constant_median": 0.00011789243748555572,
+      "test_affine_median": 0.00010270200049382951,
+      "per_bin_median": 0.0001999519762999111,
+      "gain_test_constant_median": -7.229115532124742e-05,
+      "gain_test_constant_range": [
+        -0.0008172530040912198,
+        -1.4279387900579567e-05
+      ],
+      "gain_test_constant_wins": 0,
+      "gain_test_constant_ties": 0,
+      "gain_test_affine_median": -8.676931046222983e-05,
+      "gain_test_affine_range": [
+        -0.0008438119442424731,
+        -1.5074174574918755e-05
+      ],
+      "gain_test_affine_wins": 0,
+      "gain_test_affine_ties": 0,
+      "trace_rms_slope_median": 0.17754515943313293,
+      "retrace_rms_slope_median": 0.17761142962848653,
+      "unavoidable_rms_at_unit_gain_median": 0.0031613899374060154,
+      "relative_squared_residual_after_gain_median": 0.0003163485525631282,
+      "mean_rms_slope_ceiling_median": 0.17757126228593867,
+      "arithmetic_mean_minimum_fractional_energy_loss_median": 8.131938207692451e-05
+    },
+    "R66_sensor": {
+      "submission": "nanocore",
+      "files": 19,
+      "balanced_median": 0.00012923062107552503,
+      "train_constant_median": 0.0001298492727658378,
+      "test_constant_median": 0.0001284849541550817,
+      "test_affine_median": 0.00011897890514853472,
+      "per_bin_median": 0.00021979829483604132,
+      "gain_test_constant_median": -8.998284186210917e-05,
+      "gain_test_constant_range": [
+        -0.0007724245927771037,
+        -1.5075731758819284e-05
+      ],
+      "gain_test_constant_wins": 0,
+      "gain_test_constant_ties": 0,
+      "gain_test_affine_median": -9.358481517269394e-05,
+      "gain_test_affine_range": [
+        -0.0008003840934790191,
+        -1.6462245183257397e-05
+      ],
+      "gain_test_affine_wins": 0,
+      "gain_test_affine_ties": 0,
+      "trace_rms_slope_median": 0.1841009277213584,
+      "retrace_rms_slope_median": 0.1843160585776737,
+      "unavoidable_rms_at_unit_gain_median": 0.00276710149665457,
+      "relative_squared_residual_after_gain_median": 0.00031047172276210677,
+      "mean_rms_slope_ceiling_median": 0.18420050668933585,
+      "arithmetic_mean_minimum_fractional_energy_loss_median": 7.802849431737858e-05
+    }
+  },
+  "primary_prediction_met": false,
+  "elapsed_s": 1.7347027040013927
+}

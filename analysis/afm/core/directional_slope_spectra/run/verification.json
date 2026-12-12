@@ -1,0 +1,92 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "7e900d34224e00e8d2e866142a26888e93aa997e55e48b1df29238e035fb0b73",
+  "protocol_sha256": "281940808c2e2c8edfa6afe6f1bf578e3f15ec7a742b6cc4394c4b0e352c43b5",
+  "raw_index_sha256": "2aec23d0be3ed845333f6254af94a2e99e0adcdac4dfd1c47cbce23965192ab9",
+  "independent_program_sha256": "c2dc77d536bf6418089ce48c7493da1362549d45f28ce90b62b7d0cafdd07f5f",
+  "proof_files_sha256": {
+    "checkpoint.json": "8671e8742f61629676ae031b97f0c3e1097f70a7824c4810fc1092b1a070db5e",
+    "scans.csv": "1b993f8e97d125d99db586b64cc0f841468a010b43172bfad3e585afa43c3b37",
+    "folds.csv": "7c275f1a7e69c7e646c5856ad78998e316b8b4db452a5bddcb8c8f68ffc1c8ff",
+    "spectra.csv": "8378532be90179b78abbdf2a2e60192537f2fd48aa1b42958e38a343985d3d15",
+    "protocol.md": "281940808c2e2c8edfa6afe6f1bf578e3f15ec7a742b6cc4394c4b0e352c43b5"
+  },
+  "frequency_rows": 79872,
+  "test_halves": 156,
+  "channel_pairs": 78,
+  "files": 39,
+  "raw_row_pairs": 19968,
+  "primary_prediction_met": false,
+  "files_with_nonterminal_line_index": {
+    "32989": {
+      "curline": [
+        464
+      ],
+      "raw_sensor": [
+        {
+          "direction": 0,
+          "constant_rows": 0,
+          "adjacent_equal_rows": 0
+        },
+        {
+          "direction": 1,
+          "constant_rows": 0,
+          "adjacent_equal_rows": 0
+        }
+      ]
+    },
+    "32993": {
+      "curline": [
+        388
+      ],
+      "raw_sensor": [
+        {
+          "direction": 0,
+          "constant_rows": 0,
+          "adjacent_equal_rows": 0
+        },
+        {
+          "direction": 1,
+          "constant_rows": 0,
+          "adjacent_equal_rows": 0
+        }
+      ]
+    },
+    "32997": {
+      "curline": [
+        359
+      ],
+      "raw_sensor": [
+        {
+          "direction": 0,
+          "constant_rows": 0,
+          "adjacent_equal_rows": 0
+        },
+        {
+          "direction": 1,
+          "constant_rows": 0,
+          "adjacent_equal_rows": 0
+        }
+      ]
+    },
+    "33053": {
+      "curline": [
+        425
+      ],
+      "raw_sensor": [
+        {
+          "direction": 0,
+          "constant_rows": 0,
+          "adjacent_equal_rows": 0
+        },
+        {
+          "direction": 1,
+          "constant_rows": 0,
+          "adjacent_equal_rows": 0
+        }
+      ]
+    }
+  },
+  "sensor_wins": 0,
+  "controller_wins": 0
+}

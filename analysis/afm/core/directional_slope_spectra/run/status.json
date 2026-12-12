@@ -1,0 +1,11 @@
+{
+  "round": "round-138",
+  "started_at_utc": "2026-12-12T07:50:11+00:00",
+  "program": "/workspace/afm-research/core/directional_slope_spectra/directional_slope_spectra.py",
+  "state": "completed",
+  "pid": 8290,
+  "identity": "3076785",
+  "result_sha256": "7e900d34224e00e8d2e866142a26888e93aa997e55e48b1df29238e035fb0b73",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T07:50:13+00:00"
+}

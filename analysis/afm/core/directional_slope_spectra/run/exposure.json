@@ -1,0 +1,13 @@
+{
+  "public_only": true,
+  "source": "Surface Topography Challenge. The public DOI manifest enumerates all original file hashes and deposit versions.",
+  "previously_scored_files": 0,
+  "files": 39,
+  "specimens": 4,
+  "instrument_families": 2,
+  "samples_by_specimen": {"R66": 19, "B67": 1, "P46": 10, "C55": 9},
+  "rows_are_technical_units": true,
+  "new_acquisitions": 0,
+  "independent_height_truth": 0,
+  "scoring": "Calibration and scoring halves are disjoint rows of the same acquisition. Trace, retrace, sensor and controller are co-recorded. Group results are clustered by specimen and instrument. B67 contributes a single file. Release duplicates of R66 are only counted once through the latest source. All four CurLine metadata exceptions remain included."
+}

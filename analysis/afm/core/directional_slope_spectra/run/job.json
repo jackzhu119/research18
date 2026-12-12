@@ -1,0 +1,8 @@
+{
+  "round": "round-138",
+  "program": "/workspace/afm-research/core/directional_slope_spectra/directional_slope_spectra.py",
+  "args": [
+    "/workspace/scratch/afm-generalization/stored"
+  ],
+  "launch_mark_utc": "2026-12-12T07:50:11+00:00"
+}
