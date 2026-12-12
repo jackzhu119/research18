@@ -1,0 +1,21 @@
+{
+  "result_sha256": "a93e963f9d164ba69dc64a41a15e6200b3f5da5842e4919de6292ad00c48adf2",
+  "original_raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/feedback_one_line.py": "e5ca31e848f3b2f21609a4607bc3d0042c245123953d115a787fa9e4dd6eafc1",
+    "code/theory.md": "dd3e219d457463456253db66a417dc14ea6e7ebdeaf77f89599ad1eea0fab925",
+    "code/verify_one_line.py": "608add10454d78dbe2aa28845bdcb05b0f0bd99a332e568166bae4aa556b98a5",
+    "run/checkpoint.json": "c24473a3e1ab4d76ebd301f0a2b68e4f4ff2075dd4f25ae998fa87e2ecc21d54",
+    "run/exposure.json": "ce8fb987ef047bbd419c39905ed8c57bacdcc751c2e31b49fd648eaceda7b7b4",
+    "run/job.json": "e1fd3d57306ac09e88c238b9349920d280c2681370c0030ef723eb08437822af",
+    "run/protocol.md": "befb88d2bb4f983bbc877f1577079eb7b0ca59bfcd9bc044a37d8aa0b73f4b43",
+    "run/results.json": "a93e963f9d164ba69dc64a41a15e6200b3f5da5842e4919de6292ad00c48adf2",
+    "run/review.md": "f010bd4f0605974fd8273092fd36e28899b0287ea362f4e55fa4cc48d2621b55",
+    "run/run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run/scans.csv": "58e5c8965340907040873eeb978fada902e834a62f8e4aa9d1f9580f8e178889",
+    "run/sensitivity.csv": "c4c87a7b02cc629e095fb7131c141bc45ee394fe4996a2def4889e6471771e86",
+    "run/status.json": "005ecb69fda0731de9d48f98c81e5a6581f1b6ba3a93829810b5e6e548c3521a",
+    "run/units.csv": "5d6c2cec0a286b7d3012c9de01a074a9684aadb3364a872461750c3e0f0c7981",
+    "run/verification.json": "2b9daae9bd829c8ef64e2fea4ae67566ea8f9fb42e5de383685938df7e25b38d"
+  }
+}
