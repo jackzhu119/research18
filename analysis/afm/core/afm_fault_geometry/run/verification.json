@@ -1,0 +1,93 @@
+{
+  "round": 145,
+  "verification_status": "completed",
+  "independent_verifier_sha256": "3f1c3d12509512744d2478e7d37c394438b07d2b6c601f5389a2568a61e7ea8a",
+  "result_sha256": "1829d2a2a2a7d21ba992f30390027354c1d9440d222b4dc27586e7e2a96403cc",
+  "proof_files_sha256": {
+    "protocol.md": "4183d4e73cc3fc4575107c1cd012bbc80895a1aad5b5003b5944deb684a6d0f8",
+    "design.json": "055c825f31f2b4e9833d64f4993cb670f3b27cea90d6999a869be5cdb4f6fc29",
+    "theory.md": "f607aa13550885967a2defbb78ff4d209dd7040cf5190a90a1c1cd3c48a55f63",
+    "data_citations.csv": "75aba398123c810166c02bb0762c1c4d863077fcd6e05e1bc311824e2ed9ef51",
+    "frozen.json": "9ec78ab092e57a918134ab35698b2012638363e42c3cfb93bccae62aad4f79f7",
+    "exposure.json": "86abac048cfaa9d0b08eb434cf0ef22273663b7decfb5a9e28f4dde296716f3f",
+    "algebra.json": "a1696175df9b0db05306dfa9588442ba1853f421e13ece4598c17a856a64e22e",
+    "row_loss.json": "dabc8188e67b0aa1b34ca7aa0cc2387b6b81eae3f72476cb511ba557aed865c9",
+    "rank.csv": "44d3abedc8185968a83a337a4740da0bf3acd3ca8125ac82203fddd27a5b3382",
+    "contacts.csv": "6cfa12b5bb21554cfb4d24609e782ecd107e295d38e6b28d2eff24e399381650",
+    "damage.csv": "171ea58f1154346c51db45155acf4a20820377c5dd37f719d2fc09e1c539324d",
+    "column_bounds.csv": "33e29903e977b25752bdaa0e50b9b61b18cd4c204c32d23c4f7578b734200430",
+    "comparisons.csv": "5acb8bac9c9e76ae341e414ffeb6de265033470d40e8feaa3e31f0e6610a2213",
+    "adversaries.csv": "40107e633bc4b758865d7cd20faecfb868dbedbca1d6ad7b271587d88d4a6209",
+    "uniform_subgrids.csv": "0b42ea87645d77e7066ec6c0f7c6f8042c0b62fef48dc1482db09c28e07657cf",
+    "blocks.csv": "6d01548f91eedd8a95b71c8385342d7702c174c0a68f7462a86f683103222533",
+    "injections.csv": "8cac9b0ff5cfef1b171594daf789e1a3bbc9f924a36063d72c0ab8358b5f3b1e",
+    "budgets.json": "054a077d89051737b19720d438c2f0249a2be89e8cc2a9b29c908db324d87534",
+    "checkpoint.json": "a301cf4bc85bb493cebc93ea59a03ea816d17fc9e33676a4a28fcd9e2759f11e"
+  },
+  "prior_receipts_checked": true,
+  "counts": {
+    "finite": 65,
+    "patterns": 4096,
+    "row_loss_worlds": 3,
+    "probe_instances": 648,
+    "contact_pairs": 27,
+    "named_plans": 60,
+    "maximal_masks": 490384,
+    "column_radii": 4914,
+    "random_designs": 636,
+    "mixed_pairs": 45,
+    "block_plans": 40,
+    "median_trials": 2320
+  },
+  "details": {
+    "occupied_subsets": 531441,
+    "tangent_instances": 36,
+    "mask_counts": {
+      "unbounded": 428,
+      "B": 217124,
+      "finite_above": 272832
+    },
+    "OLS_strictly_larger": 4726,
+    "OLS_equal": 188,
+    "u1_finest_point_uniform_lower_does_not_rank": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "uniform_and_alternate": [
+    [
+      0,
+      "2",
+      "2"
+    ],
+    [
+      1,
+      "9/2",
+      "4"
+    ],
+    [
+      2,
+      "8",
+      "8"
+    ],
+    [
+      3,
+      "25/2",
+      "12"
+    ],
+    [
+      4,
+      "18",
+      "18"
+    ]
+  ],
+  "evidence": "analytic and digital only, no independent physical validation",
+  "methods": [
+    "free nuisance rank and exhaustive submasks",
+    "raw critical impulse and quadratic field",
+    "full triple search and normal-equation minors",
+    "matched worlds and block fingerprints"
+  ]
+}

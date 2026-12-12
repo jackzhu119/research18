@@ -1,0 +1,16 @@
+{
+  "public_only": true,
+  "origin": "analytic and adversarial digital controls only",
+  "physical_validation": false,
+  "new_acquisitions": 0,
+  "independent_specimens": 0,
+  "independent_instruments": 0,
+  "independent_laboratories": 0,
+  "old_measurements_rescored": 0,
+  "reused_models": [
+    "R143",
+    "R144"
+  ],
+  "assumptions": "known alignment and scales, a single affine term per row, group partitions, no spacing floor",
+  "truth": "specified latent functions and height boxes, no physical truth or fault frequencies inferred"
+}

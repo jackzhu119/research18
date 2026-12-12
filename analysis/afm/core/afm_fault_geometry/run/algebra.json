@@ -1,0 +1,74 @@
+{
+  "impulses": [
+    {
+      "row": -1,
+      "position": -1,
+      "homogeneous": "v**2/4 - v*z/4",
+      "affine": "-z/2",
+      "gain": "1/4"
+    },
+    {
+      "row": -1,
+      "position": 0,
+      "homogeneous": "-v**2/2 + v*z/2",
+      "affine": "1",
+      "gain": "-1/2"
+    },
+    {
+      "row": -1,
+      "position": 1,
+      "homogeneous": "v**2/4 - v*z/4",
+      "affine": "z/2",
+      "gain": "1/4"
+    },
+    {
+      "row": 0,
+      "position": -1,
+      "homogeneous": "-v**2/2 + z**2/2",
+      "affine": "-z/2",
+      "gain": "-1/2"
+    },
+    {
+      "row": 0,
+      "position": 0,
+      "homogeneous": "v**2 - z**2",
+      "affine": "1",
+      "gain": "1"
+    },
+    {
+      "row": 0,
+      "position": 1,
+      "homogeneous": "-v**2/2 + z**2/2",
+      "affine": "z/2",
+      "gain": "-1/2"
+    },
+    {
+      "row": 1,
+      "position": -1,
+      "homogeneous": "v**2/4 + v*z/4",
+      "affine": "-z/2",
+      "gain": "1/4"
+    },
+    {
+      "row": 1,
+      "position": 0,
+      "homogeneous": "-v**2/2 - v*z/2",
+      "affine": "1",
+      "gain": "-1/2"
+    },
+    {
+      "row": 1,
+      "position": 1,
+      "homogeneous": "v**2/4 + v*z/4",
+      "affine": "z/2",
+      "gain": "1/4"
+    }
+  ],
+  "cluster_limit": "u + 2",
+  "first_order": "4 - u",
+  "gap_weight_even_count": "even pair indices 1/n, others zero",
+  "odd_count_pair": [
+    "(-j + n)/(n*(n + 1))",
+    "(j + 1)/(n*(n + 1))"
+  ]
+}

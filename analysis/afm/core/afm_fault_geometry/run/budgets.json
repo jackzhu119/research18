@@ -1,0 +1,83 @@
+[
+  {
+    "k": 0,
+    "budgets": [
+      [
+        0,
+        0
+      ]
+    ],
+    "finite_min": 9,
+    "sharp_point_min": 9,
+    "sharp_column_min": 9,
+    "column_infimum_min": 9
+  },
+  {
+    "k": 1,
+    "budgets": [
+      [
+        1,
+        0
+      ]
+    ],
+    "finite_min": 12,
+    "sharp_point_min": 18,
+    "sharp_column_min": null,
+    "column_infimum_min": 18
+  },
+  {
+    "k": 2,
+    "budgets": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "finite_min": 15,
+    "sharp_point_min": 27,
+    "sharp_column_min": null,
+    "column_infimum_min": 27
+  },
+  {
+    "k": 3,
+    "budgets": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "finite_min": 18,
+    "sharp_point_min": 36,
+    "sharp_column_min": null,
+    "column_infimum_min": 36
+  },
+  {
+    "k": 4,
+    "budgets": [
+      [
+        4,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "finite_min": 21,
+    "sharp_point_min": 45,
+    "sharp_column_min": null,
+    "column_infimum_min": 45
+  }
+]
