@@ -1,0 +1,15 @@
+sealed 6
+algebra 7
+Traceback (most recent call last):
+  File "code/transverse.py", line 360, in <module>
+    main()
+  File "code/transverse.py", line 341, in main
+    summary=dictionary()
+            ^^^^^^^^^^^^
+  File "code/transverse.py", line 187, in dictionary
+    cert=matched(abc,sets[0],8*tau,ONE,inv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "code/transverse.py", line 164, in matched
+    assert ip(w,pre)==coef[2] and ip(w,q)==-bias
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

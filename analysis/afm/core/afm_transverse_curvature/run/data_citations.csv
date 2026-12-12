@@ -1,0 +1,6 @@
+doi,authors,work,role
+10.1038/s41598-020-72171-8,Nečas et al.,How levelling and scan line corrections ruin roughness measurement and how to prevent it,AFM levelling bias
+10.1137/0712053,Rivlin,Optimally Stable Lagrangian Numerical Differentiation,stability of finite differentiation
+10.1090/S0025-5718-1988-0935077-0,Fornberg,Generation of finite difference formulas on arbitrarily spaced grids,irregular stencils
+10.1007/BF01395972,Micchelli et al.,The optimal recovery of smooth functions,worst case recovery
+10.1016/S0898-1221(03)80021-4,Bozzini and Rossini,Numerical differentiation of 2D functions from noisy data,noisy two dimensional differentiation

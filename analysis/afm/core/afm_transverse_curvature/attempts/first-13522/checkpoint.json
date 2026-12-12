@@ -1,0 +1,12 @@
+{
+  "phase": "algebra",
+  "hashes": {
+    "protocol.md": "350b3971488584909e9d0d98a666b2455c2eb7636cccdfcdf7b08b11edbb268c",
+    "design.json": "abe92fad4218994806f89db777c57f2b7a227ac3a971f08ae00931abcb8a73db",
+    "theory.md": "e7bac216d0af5c9bc93b5c3c38b8e9198d2541d5812589faa88040dbf4b0a067",
+    "data_citations.csv": "4b5184b0c238d73b252b92ffae11684e14d7eb40802f23994c7940918fcfe08e",
+    "frozen.json": "19c92b597db6ad15d55bccb7c031081c196323960b6dcb720f40e8b43997c565",
+    "exposure.json": "0aedb2a6128f72fac8899108492ba8f4e5ab8ac7d9e5cebeaac2130fa855f8fb",
+    "identities.json": "124b828310908ef38118e3d3333013fe5f83b5249dcca9adc3f99ce71bdefa9f"
+  }
+}

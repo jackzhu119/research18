@@ -1,0 +1,12 @@
+{
+  "public_only": true,
+  "origin": "analytic surfaces, exact models and digital controls",
+  "prior_scans_rescored": 0,
+  "new_acquisitions": 0,
+  "independent_physical_validation": false,
+  "independent_specimens": 0,
+  "independent_laboratories": 0,
+  "independent_instruments": 0,
+  "assumptions": "anchored second derivative growth and exact geometry, individual absolute height bounds",
+  "units": "length and height in arbitrary consistent units, no instrument parameters inferred"
+}

@@ -1,0 +1,9 @@
+{
+  "m": "4/3",
+  "tau": 0,
+  "s": 0,
+  "x": "L",
+  "w": "25/9",
+  "normalized_pre_error": "431/81",
+  "conclusion": "this analytic witness fails outside its assumptions"
+}

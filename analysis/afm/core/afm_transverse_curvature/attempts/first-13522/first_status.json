@@ -1,0 +1,11 @@
+{
+  "round": "round-142",
+  "started_at_utc": "2026-12-12T13:53:11+00:00",
+  "program": "code/transverse.py",
+  "state": "failed",
+  "pid": 13522,
+  "identity": "5254807",
+  "return_code": 1,
+  "reason": "Program error or missing results.json",
+  "ended_at_utc": "2026-12-12T13:53:12+00:00"
+}

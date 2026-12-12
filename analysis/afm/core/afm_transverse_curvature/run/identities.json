@@ -1,0 +1,17 @@
+{
+  "at_origin": "0",
+  "at_edge": "0",
+  "growth_slack": "0",
+  "growth_positive": "0",
+  "interior_cap": "0",
+  "convex_below": "0",
+  "convex_above": "0",
+  "disk_slack": "0",
+  "reading": "0",
+  "upper_box_factor": "0",
+  "derivative": "0",
+  "convex_span": "0",
+  "equal_arc_world": "0",
+  "bump_at_minus_one": "0",
+  "bump_at_plus_one": "0"
+}

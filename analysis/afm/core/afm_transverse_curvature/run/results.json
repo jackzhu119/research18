@@ -1,0 +1,132 @@
+{
+  "round": 142,
+  "status": "completed_pending_review",
+  "physical_measurements": 0,
+  "exact_identities": 15,
+  "geometry_counts": {
+    "total": 10000,
+    "matched": 100,
+    "unmatched": 9900
+  },
+  "dictionary": [
+    {
+      "tau": "0",
+      "finite": 100,
+      "unbounded": 9900,
+      "minimum": "4",
+      "all_design_bound": "4",
+      "minimizers": [
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          4
+        ]
+      ]
+    },
+    {
+      "tau": "1/8",
+      "finite": 100,
+      "unbounded": 9900,
+      "minimum": "5",
+      "all_design_bound": "5",
+      "minimizers": [
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          4
+        ]
+      ]
+    },
+    {
+      "tau": "1",
+      "finite": 100,
+      "unbounded": 9900,
+      "minimum": "12",
+      "all_design_bound": "12",
+      "minimizers": [
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          4
+        ]
+      ]
+    },
+    {
+      "tau": "8",
+      "finite": 100,
+      "unbounded": 9900,
+      "minimum": "48",
+      "all_design_bound": "48",
+      "minimizers": [
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          6
+        ]
+      ]
+    },
+    {
+      "tau": "27",
+      "finite": 100,
+      "unbounded": 9900,
+      "minimum": "124",
+      "all_design_bound": "108",
+      "minimizers": [
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          6
+        ]
+      ]
+    }
+  ],
+  "physical_scale_cases": {
+    "cases": 60,
+    "widest_ties": 36,
+    "probes": 6300,
+    "eligible": 4820,
+    "exact_spans": 300,
+    "translated_world_pairs": 300,
+    "refusal": 180,
+    "unmatched_shifts": 180,
+    "equal_arc_unbounded": 60,
+    "bound_violations": 60
+  },
+  "program_sha256": "285a3b4af29931e927125ddeaabaf892c89e90aca75f1139025d185d9066894c",
+  "proof_files_sha256": {
+    "protocol.md": "350b3971488584909e9d0d98a666b2455c2eb7636cccdfcdf7b08b11edbb268c",
+    "design.json": "abe92fad4218994806f89db777c57f2b7a227ac3a971f08ae00931abcb8a73db",
+    "theory.md": "e7bac216d0af5c9bc93b5c3c38b8e9198d2541d5812589faa88040dbf4b0a067",
+    "data_citations.csv": "4b5184b0c238d73b252b92ffae11684e14d7eb40802f23994c7940918fcfe08e",
+    "frozen.json": "c3e31b2c9c18e81be21b1160082a63fe0a8fb09b814faf058cb6047c2eb766f3",
+    "exposure.json": "0aedb2a6128f72fac8899108492ba8f4e5ab8ac7d9e5cebeaac2130fa855f8fb",
+    "identities.json": "124b828310908ef38118e3d3333013fe5f83b5249dcca9adc3f99ce71bdefa9f",
+    "unmatched.csv": "7f94cbb2b5fe2ec3ce11e59512be845952b50dce4244dc54cdafdf24bc5ba8c9",
+    "matched.csv": "2d59e9b3e5a6f49d6308c9598854c55c8e666286666810a82241d175787d8f1a",
+    "dictionary.json": "5c27c0581c4bd2c9bca8dfbe1a699646183d51923f96679a19433c887414c246",
+    "physical_cases.csv": "347fe5fdf15fa4ddcdfa302a22cb5af446e0ed0860a3f438a21a975768468a66",
+    "sector_probes.csv": "ecc77ac63d18e0a7642f297cb4b339fa4bbd7a3eaf52e027f1597ee6574dc8a9",
+    "matched_spans.csv": "1c96e1bf58fa317d429b8edafe81dab8a3184b49c23ae83b6e286c1953137167",
+    "decision_controls.csv": "7a64ac433e5fd51f009281e425d1721fd0ed3d82791f75659ec75b6d1e318996",
+    "single_shifts.csv": "a43459c2bc2e28e7a647eca0163a22512a5376dffb462acb60bc30cdb5739b5f",
+    "outside.json": "c6b310d5ec69c5c0d22858581cdbc693e52f003822e74a2c250fdcf2f1fb2a9e",
+    "checkpoint.json": "4995a581fef846284bea7a8b3914ca79aa83550e3e5c610958020fd7d74b76fe"
+  },
+  "sympy_version": "1.14.0",
+  "elapsed_seconds": 2.828492186999938
+}

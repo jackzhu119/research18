@@ -1,0 +1,13 @@
+{
+  "error_type": "AssertionError",
+  "message": "",
+  "preserved": [
+    "protocol.md",
+    "design.json",
+    "theory.md",
+    "data_citations.csv",
+    "frozen.json",
+    "exposure.json",
+    "identities.json"
+  ]
+}

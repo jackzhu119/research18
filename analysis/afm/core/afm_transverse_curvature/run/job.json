@@ -1,0 +1,8 @@
+{
+  "round": "round-142",
+  "program": "code/transverse.py",
+  "args": [
+    "--resume-algebra"
+  ],
+  "launch_mark_utc": "2026-12-12T15:53:02+00:00"
+}

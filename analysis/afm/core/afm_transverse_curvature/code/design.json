@@ -1,0 +1,22 @@
+{
+  "round": 142,
+  "source": "analytic and controlled digital cases only",
+  "previous_round_result_sha256": "dd513bfea0e7e097a00b5a9681c25042b334e683a42d76aaa3b812f22286fbd2",
+  "previous_verification_sha256": "6d8b9ec0767fe51b4d4c0e07c5d29c7940e131d9332f691493df29dfdfbd00f0",
+  "m": ["5/12", "3/4", "1"],
+  "projected_edge_span_X": [1, 2],
+  "error_eps": ["1/16", "1"],
+  "tau": ["0", "1/8", "1", "8", "27"],
+  "stencil_ratios_x_over_X": ["1/4","1/3","1/2","3/4","1"],
+  "dictionary_slopes_over_m": ["-1","-1/2","0","1/2","1"],
+  "dictionary_x_over_X": ["-1","-1/2","0","1/2","1"],
+  "dictionary_rows": 3,
+  "dictionary_columns_per_row": 3,
+  "probe_s_over_m": ["-1","-2/3","-1/2","0","1/2","2/3","1"],
+  "probe_x_over_X": ["-7/5","-5/4","-1","-3/4","-1/2","-1/3","-1/5","0","1/5","1/3","1/2","3/4","1","5/4","7/5"],
+  "probe_eligibility": "Keep all labelled probes and test the raw witness at x^2*(1+s^2) <= L^2 only",
+  "single_positive_center_row_shift_over_X": ["-1/8","-1/64","-1/4096"],
+  "decision_centers_in_radii": [-2,-1,0,1,2],
+  "outside_sector_control_m": "4/3",
+  "time_limit_seconds": 120
+}

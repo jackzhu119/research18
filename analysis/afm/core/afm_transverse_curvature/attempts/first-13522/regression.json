@@ -1,0 +1,43 @@
+{
+  "old_sha256": "edf89811a2d9223b81e2512eb8eb98c47f9dceb8315a5ea23746ad71128495a1",
+  "new_sha256": "285a3b4af29931e927125ddeaabaf892c89e90aca75f1139025d185d9066894c",
+  "matrix_rank": 9,
+  "nodes": [
+    "-1",
+    "-1/2",
+    "0"
+  ],
+  "weights": [
+    "4",
+    "-8",
+    "4",
+    "-8",
+    "16",
+    "-8",
+    "4",
+    "-8",
+    "4"
+  ],
+  "cases": [
+    {
+      "M": 0,
+      "tau": "0",
+      "old_failed": false,
+      "corrected_passed": true,
+      "weighted_pre": "64",
+      "weighted_change": "0",
+      "c": "64",
+      "opposite_zero_readings": true
+    },
+    {
+      "M": 1,
+      "tau": "1/8",
+      "old_failed": true,
+      "corrected_passed": true,
+      "weighted_pre": "64",
+      "weighted_change": "-5/2",
+      "c": "133/2",
+      "opposite_zero_readings": true
+    }
+  ]
+}
