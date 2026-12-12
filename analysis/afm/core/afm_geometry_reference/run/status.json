@@ -1,0 +1,11 @@
+{
+  "round": "round-140",
+  "started_at_utc": "2026-12-12T11:28:04+00:00",
+  "program": "/workspace/afm-research/core/afm_geometry_reference/geometry_reference.py",
+  "state": "completed",
+  "pid": 11172,
+  "identity": "4384061",
+  "result_sha256": "42b227a2a2817cb8332890050a31948dd9190a66a67387379132336b36808026",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T11:28:04+00:00"
+}

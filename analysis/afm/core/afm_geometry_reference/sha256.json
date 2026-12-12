@@ -1,0 +1,29 @@
+{
+  "result_sha256": "42b227a2a2817cb8332890050a31948dd9190a66a67387379132336b36808026",
+  "original_raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/data_citations.csv": "3eb635ae4f4a5b967b75717b8d507f445c941a8677c9463c572879d7f26274c0",
+    "code/design.json": "e2e8ff943af6818cd240b2641531fe02e67a08d07b71d4172e44d2f159fa4251",
+    "code/geometry_reference.py": "c1ddc07d59c1fec3d3c74d2bbe2f564bcca1f44263c0450b2624eff46b5cf4d6",
+    "code/protocol.md": "52e27aa216a8b3094087ad478e8919f8a587d713c2832c8fbc0e36139d189060",
+    "code/replay.md": "073c1de87a75a98c59516d44575a984a2127a13c96ea5dc46937c2197c124a9e",
+    "code/theory.md": "e047312c15dcd530ebd36f083241571bbc8a03d693525b2d7d1d39198b2d7574",
+    "code/verify_geometry_reference.py": "0f0f4dad85b7f4178120d6ed5d8ef16ca650d536f6d6cb55d87d314cf16811b3",
+    "run/angle_targets.csv": "5742f88c01289876e63c9b6d1dc0b16f0a1db4bfcfdb800b9afe68bf40aa9db2",
+    "run/checkpoint.json": "7f1c6708197606e987dbf6446bfa63d0312c2f545a8d6e4e2623542d130e2e5c",
+    "run/design.json": "e2e8ff943af6818cd240b2641531fe02e67a08d07b71d4172e44d2f159fa4251",
+    "run/endpoint_witnesses.json": "f1bda22f82cdd68a6c5111158acd2a3cae18f9f777416074940dec1465ee5457",
+    "run/exposure.json": "8dedd93953a0fc327fbfefa4b4df43b86b8553af44ad5060281d29113a6e06d3",
+    "run/finite_sampling.csv": "e3c09fec89d104e4ed641111b94280b647d72fd6bcfd5a35fdb2de1601c83c5d",
+    "run/homogeneous_kernels.csv": "27a68f6768ae792bdbf4809e657adf9df4a389de19e9ded675b0a0f1a0f632ce",
+    "run/job.json": "1f327792a0390e87d3c4f3cca5cbb5f77ddaa5d4d4843b672934e2cc32339825",
+    "run/protocol.md": "52e27aa216a8b3094087ad478e8919f8a587d713c2832c8fbc0e36139d189060",
+    "run/reference_search.csv": "156ce109017aeb91a02a4684e7b6abe3e947622740c6b7bfd55d9c448340d0e6",
+    "run/results.json": "42b227a2a2817cb8332890050a31948dd9190a66a67387379132336b36808026",
+    "run/review.md": "8920c7a60478e2a2da28bd31a81ed25333926cacea5b2a93958979c7fac98fff",
+    "run/run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run/same_budget_comparison.csv": "71a2cb62e070449f8a6a3c2c3e51a2255c07a4b0cb42729e5c848eb21bf0c789",
+    "run/status.json": "0e93a806f7e846e493c0875b2467f6d020c866cc9d522c07273ccea7bc6ebeb8",
+    "run/verification.json": "4ecf0817ad228a72f24a9e0e187c50f23dba4006a9791cd9911c7952f21da40c"
+  }
+}

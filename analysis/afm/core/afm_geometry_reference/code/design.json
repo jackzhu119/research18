@@ -1,0 +1,35 @@
+{
+  "kind": "exact_rational_and_analytic_controls",
+  "uniform_levels": [0, 1, 2, 3, 4],
+  "directions_sorted_slopes": [0, 1, -1, 2, -2, 3, -3],
+  "angle_scales": [1, 32],
+  "mixed_cases": [
+    [[1, 0, 0], [0, 1, 3]],
+    [[1, 0, 3], [0, 1, 0], [1, 1, 2]],
+    [[1, 0, 2], [1, 2, 1], [1, -2, 3]],
+    [[1, 1, 3], [0, 1, 2], [1, -1, 0], [1, 2, 4]],
+    [[1, 0, 3], [-2, 0, 1], [0, 1, 3]],
+    [[1, 1, 0], [-1, -1, 3], [1, -1, 4]],
+    [[1, 0, 2], [-1, 0, 3]],
+    [[1, 3, 2], [4, 1, 2], [1, -2, 1], [2, -3, 4]],
+    [[1, 1, 4], [1, 0, 4], [0, 1, 4], [-2, 1, 0]]
+  ],
+  "polynomial_sampling_cases": [
+    {"name": "full_diagonal", "cap": 2, "scans": [[1,0,1],[0,1,1],[1,1,1]], "drop_diagonal": false},
+    {"name": "one_missing_diagonal", "cap": 2, "scans": [[1,0,1],[0,1,1],[1,1,1]], "drop_diagonal": true},
+    {"name": "unequal_order", "cap": 4, "scans": [[1,0,2],[0,1,3],[2,1,1]], "drop_diagonal": false},
+    {"name": "nearly_parallel", "cap": 3, "scans": [[8,0,1],[8,1,1],[8,-1,1]], "drop_diagonal": false},
+    {"name": "repeated_direction", "cap": 4, "scans": [[1,0,3],[-2,0,1],[0,1,2]], "drop_diagonal": false}
+  ],
+  "footprints": [
+    {"name": "square", "vertices": [[-1,-1],[1,-1],[1,1],[-1,1]], "normals": [[1,1],[1,-1]]},
+    {"name": "rectangle", "vertices": [[-2,-1],[2,-1],[2,1],[-2,1]], "normals": [[1,1],[1,-1]]},
+    {"name": "parallelogram", "vertices": [["-3/2",-1],["1/2",-1],["3/2",1],["-1/2",1]], "normals": [[1,0],[0,1]]},
+    {"name": "rhombus", "vertices": [[-1,0],[0,-2],[1,0],[0,2]], "normals": [[1,2],[2,-1]]},
+    {"name": "hexagon", "vertices": [[-2,0],[-1,-1],[1,-1],[2,0],[1,1],[-1,1]], "normals": [[3,4],[4,-3]]}
+  ],
+  "reference_budgets": [2, 3, 4],
+  "random_subsets_per_budget": 36,
+  "seed": 140239,
+  "normalized_reference_error": 1
+}

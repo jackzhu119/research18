@@ -1,0 +1,46 @@
+{
+  "reference_footprints": 5,
+  "direction_cases": 49,
+  "homogeneous_records": 383,
+  "finite_sampling_cases": 5,
+  "reference_subsets": 12167,
+  "candidate_layout_checks": 600,
+  "angle_records": 14,
+  "endpoint_witnesses": 10,
+  "controls": {
+    "missing_corners_unbounded": true,
+    "triangular_lower_radius": "4",
+    "unjustified_symmetric_radius": "1",
+    "quadratic_target_unbounded_witness": "h+t*q gives nonzero quadratic growth if B(q) is nonzero",
+    "no_prior_finite_sampling": "smooth bump away from a finite set",
+    "triangle_samples_checked": 153
+  },
+  "optimal_radii": {
+    "square_3": "2",
+    "square_4": "1",
+    "rectangle_3": "1/2",
+    "rectangle_4": "2/5",
+    "parallelogram_3": "4/3",
+    "parallelogram_4": "1",
+    "rhombus_3": "1/4",
+    "rhombus_4": "24/121",
+    "hexagon_3": "1/24",
+    "hexagon_4": "96/2929"
+  },
+  "status": "all_frozen_positive_and_negative_controls_pass",
+  "new_acquisitions": 0,
+  "prior_real_data_rescored": 0,
+  "program_sha256": "c1ddc07d59c1fec3d3c74d2bbe2f564bcca1f44263c0450b2624eff46b5cf4d6",
+  "proof_files_sha256": {
+    "protocol.md": "52e27aa216a8b3094087ad478e8919f8a587d713c2832c8fbc0e36139d189060",
+    "design.json": "e2e8ff943af6818cd240b2641531fe02e67a08d07b71d4172e44d2f159fa4251",
+    "homogeneous_kernels.csv": "27a68f6768ae792bdbf4809e657adf9df4a389de19e9ded675b0a0f1a0f632ce",
+    "finite_sampling.csv": "e3c09fec89d104e4ed641111b94280b647d72fd6bcfd5a35fdb2de1601c83c5d",
+    "reference_search.csv": "156ce109017aeb91a02a4684e7b6abe3e947622740c6b7bfd55d9c448340d0e6",
+    "same_budget_comparison.csv": "71a2cb62e070449f8a6a3c2c3e51a2255c07a4b0cb42729e5c848eb21bf0c789",
+    "endpoint_witnesses.json": "f1bda22f82cdd68a6c5111158acd2a3cae18f9f777416074940dec1465ee5457",
+    "angle_targets.csv": "5742f88c01289876e63c9b6d1dc0b16f0a1db4bfcfdb800b9afe68bf40aa9db2",
+    "checkpoint.json": "7f1c6708197606e987dbf6446bfa63d0312c2f545a8d6e4e2623542d130e2e5c"
+  },
+  "elapsed_seconds": 0.3977856659985264
+}

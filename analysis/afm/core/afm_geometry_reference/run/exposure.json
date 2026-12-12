@@ -1,0 +1,16 @@
+{
+  "public_only": true,
+  "evidence_type": "analytic_theorem_and_exact_rational_controls",
+  "actual_instrument_acquisitions": 0,
+  "previous_physical_observations_rescored": 0,
+  "independent_physical_reference_measurements": 0,
+  "synthetic_cases": {
+    "direction_configurations": 49,
+    "homogeneous_degree_checks": 383,
+    "finite_sampling_layouts": 5,
+    "reference_footprints": 5,
+    "enumerated_reference_subsets": 12167,
+    "endpoint_witnesses": 10
+  },
+  "scope": "The point-design radius is conditional on exact co-registered directional scan quotients and a common absolute uncertainty cap for each point reference. Allowed errors fill the box. No empirical noise bound or probability is estimated."
+}

@@ -1,0 +1,15 @@
+t,cos,sin,target,beta,gauge_dimension,unanchored,minimum_points,width_radius_three,width_radius_four
+0,1,0,inner_minus_annulus,-1/4,infinite,unbounded,,,
+0,1,0,mixed_second_moment,0,infinite,unbounded,,,
+1/16,255/257,32/257,inner_minus_annulus,-255/1028,4,unbounded,3,255/512,255/514
+1/16,255/257,32/257,mixed_second_moment,32/257,4,unbounded,3,1/4,64/257
+1/4,15/17,8/17,inner_minus_annulus,-15/68,4,unbounded,3,15/32,15/34
+1/4,15/17,8/17,mixed_second_moment,8/17,4,unbounded,3,1,16/17
+1/2,3/5,4/5,inner_minus_annulus,-3/20,4,unbounded,3,3/8,3/10
+1/2,3/5,4/5,mixed_second_moment,4/5,4,unbounded,3,2,8/5
+1,0,1,inner_minus_annulus,0,4,point,0,0,0
+1,0,1,mixed_second_moment,1,4,unbounded,3,4,2
+2,-3/5,4/5,inner_minus_annulus,3/20,4,unbounded,3,3/8,3/10
+2,-3/5,4/5,mixed_second_moment,4/5,4,unbounded,3,2,8/5
+16,-255/257,32/257,inner_minus_annulus,255/1028,4,unbounded,3,255/512,255/514
+16,-255/257,32/257,mixed_second_moment,32/257,4,unbounded,3,1/4,64/257
