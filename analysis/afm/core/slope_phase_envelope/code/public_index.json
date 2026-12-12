@@ -1,0 +1,2868 @@
+[
+ {
+  "doi": "10.57703/ce-z9v43",
+  "id": 32687,
+  "specimen": "P44",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P44_Tip2_S1_1um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 1.0019569471624266,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "fac7f2994ee9a1376c467bc626f3574970ce693c2db64df79416bde496f8e8b5",
+  "bytes": 8535586,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z9v43",
+  "id": 32688,
+  "specimen": "P44",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P44_Tip2_S1_5um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 5.009784735812134,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "219a04c9905e2fdd7bfb328dc543164915acb42075524599c6a1ef75bddc8ddd",
+  "bytes": 8535590,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z9v43",
+  "id": 32689,
+  "specimen": "P44",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P44_Tip2_S1_20um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 20.03913894324853,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "b9ecd6f6b364d3d2a9de7c740ace19eca39f0501ffd2657f3cfef27682907005",
+  "bytes": 8535594,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z9v43",
+  "id": 32690,
+  "specimen": "P44",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P44_Tip2_S1_50um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 50.09784735812132,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "4dad5e45fe10b142011ebe42cf319ad43904a623b33bf9824a855dc9b22324be",
+  "bytes": 8535584,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z9v43",
+  "id": 32691,
+  "specimen": "P44",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P44_Tip2_S1_100nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.10019569471624265,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "5be278eab76f612b1cbbbb28df6b1a448deca6b5ee6afa2efb5700d858726a27",
+  "bytes": 8535579,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z9v43",
+  "id": 32692,
+  "specimen": "P44",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P44_Tip2_S1_250nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.25048923679060664,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "ad2b37ed2a3668d3b6dbabafbd94bc0c8d0aa58effd2fff723f15eb1561530e4",
+  "bytes": 8535589,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z9v43",
+  "id": 32693,
+  "specimen": "P44",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P44_Tip2_S1_500nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.5009784735812132,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "c6815c128353ec86d23db50828f6087994a8ed2c48e4d1a239355f483b38b7f6",
+  "bytes": 8535580,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-vydcs",
+  "id": 32670,
+  "specimen": "P45",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P45_Tip1_S1_1um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 1.0019569471624266,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "6123f10db6bbd869149ddb41045d1bfeda297adc7c6af468f647382674cdde7c",
+  "bytes": 8535573,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-vydcs",
+  "id": 32671,
+  "specimen": "P45",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P45_Tip1_S1_5um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 5.009784735812133,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "0b61d396c1df60a610dca861768a727a3142c4a3578ab293b93b330374319508",
+  "bytes": 8535574,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-vydcs",
+  "id": 32672,
+  "specimen": "P45",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P45_Tip1_S1_100nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.10019569471624266,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "ebb06b07f3fa69ee02b57f30df1639f0cc00203af6fde2c9f3e073c454a7e969",
+  "bytes": 8535578,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-vydcs",
+  "id": 32673,
+  "specimen": "P45",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P45_Tip1_S1_20um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 20.03913894324853,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "d10722fa50f02e51609223222b5b33b2665622e3a715767d883e268f0c19e2c0",
+  "bytes": 8535587,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-vydcs",
+  "id": 32674,
+  "specimen": "P45",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P45_Tip1_S1_250nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.25048923679060664,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "8a08838652bd80817d1702fb6c7b06e4c4a92d078cccbfc71473f67099b49ed0",
+  "bytes": 8535591,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-vydcs",
+  "id": 32675,
+  "specimen": "P45",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "P45_Tip1_S1_500nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.5009784735812132,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "344137efcba6e72ca083b5698233740427b137427a323cbd4ab47315646d3226",
+  "bytes": 8535577,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-yfwdt",
+  "id": 32652,
+  "specimen": "A55",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A55_100nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.10019569471624265,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "764eb2d3fc69db5d38e4e6cae331643d35bc65f99e281d808d1a6611920bde27",
+  "bytes": 8667144,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-yfwdt",
+  "id": 32653,
+  "specimen": "A55",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A55_250nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.25048923679060664,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "5a79a627215a64318ed5c450357659b6fd0bf24593bfa1dd3aaecb4318a2a596",
+  "bytes": 8667157,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-yfwdt",
+  "id": 32654,
+  "specimen": "A55",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A55_500nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.5009784735812132,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "c87856e321cd67b111bac4b34e57ddcd8ebd1c97700f94d3bac3ed759346922a",
+  "bytes": 8667142,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-yfwdt",
+  "id": 32655,
+  "specimen": "A55",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A55_1um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 1.0019569471624268,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "cc3d036ae2744c7726dada1bbf9f51f2b2919676c3b28c41a211633966d3e5b3",
+  "bytes": 8667135,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-yfwdt",
+  "id": 32656,
+  "specimen": "A55",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A55_5um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 5.009784735812134,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "4beab1cc9d71a4352fae3faf0c6930ab9ec39547c4aba47ec97cec3f036db0e5",
+  "bytes": 8667141,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-yfwdt",
+  "id": 32657,
+  "specimen": "A55",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A55_20um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 20.03913894324853,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "919a1e0cec8f0ce6cbff3cd2462d2104a8faab561df484c4354ff38772b8c6fe",
+  "bytes": 8667139,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-juks5",
+  "id": 32636,
+  "specimen": "A54",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A54_100nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.10019569471624265,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "89f0d92b7e1fe3106d584e5b2e9f74777ab2775b5cbdf0a2cb6edc7640639d54",
+  "bytes": 8667123,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-juks5",
+  "id": 32637,
+  "specimen": "A54",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A54_500nm_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 0.5009784735812133,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "bd30cc306d48d313f16037ad82a889ea4bd1eb6ece004fde48d0d80dc665caac",
+  "bytes": 8667126,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-juks5",
+  "id": 32638,
+  "specimen": "A54",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A54_5um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 5.004887585532746,
+  "x": 1024,
+  "y": 1024,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "e77d42a7b96155b2408a338642fa77d9cb38dab7a2d71511755bb2f2aeed1833",
+  "bytes": 33832988,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-juks5",
+  "id": 32639,
+  "specimen": "A54",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A54_1um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 1.0019569471624266,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "637099ef2a0b8e009f5fae0a69a0b009b32916eb91506698d52828050dca4c16",
+  "bytes": 8667137,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-juks5",
+  "id": 32640,
+  "specimen": "A54",
+  "vendor": "asylum_pair",
+  "mode": "tapping",
+  "name": "A54_20um_Scan1.ibw",
+  "channels": [
+   [
+    "HeightTrace",
+    "m"
+   ],
+   [
+    "HeightRetrace",
+    "m"
+   ],
+   [
+    "AmplitudeTrace",
+    "m"
+   ],
+   [
+    "AmplitudeRetrace",
+    "m"
+   ],
+   [
+    "PhaseTrace",
+    "m"
+   ],
+   [
+    "PhaseRetrace",
+    "m"
+   ],
+   [
+    "ZSensorTrace",
+    "m"
+   ],
+   [
+    "ZSensorRetrace",
+    "m"
+   ]
+  ],
+  "size_um": 20.03913894324853,
+  "x": 512,
+  "y": 512,
+  "instrument": "AFM (Asylum Research)",
+  "sha256": "0ff5760fb4466afb578af2ea734a6d0e4e764b443eb7e092d6d469a6e03e7843",
+  "bytes": 8667152,
+  "split": "prospective",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-mc99c",
+  "id": 32155,
+  "name": "20221006_US Sample_C26_tapping mode_R1_12571.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "096cce2d0f7e4dbe0d4a3ad5167a3f614af0c887a550289adfb587638af4a61b",
+  "bytes": 2653005,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-mc99c",
+  "id": 32156,
+  "name": "20221006_US Sample_C26_tapping mode_R2_12577.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "fa27f26e560a3429e216e410364416be408a4f77a9a3eb5c84622da4a89aedd9",
+  "bytes": 2653014,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-mc99c",
+  "id": 32157,
+  "name": "20221007_US Sample_C26_tapping mode_R3_12583.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "066f36e122df2f4c766144e47cf6bb0560c590b4141efeea12e0bf657f1b10cc",
+  "bytes": 2653000,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-mc99c",
+  "id": 32158,
+  "name": "20221007_US Sample_C26_tapping mode_R4_12591.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "4d8d59a34771c24ddbc86700bdda0b0e8d5f529e74cff0d43ff861c7bdf16ccd",
+  "bytes": 2653062,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-mc99c",
+  "id": 32159,
+  "name": "20221007_US Sample_C26_tapping mode_R5_12597.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "4c9015cc2432e4901072840c5ca1e85c6a3a84030cfd51baa59ee7143c535672",
+  "bytes": 2653058,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-mc99c",
+  "id": 32160,
+  "name": "20221007_US Sample_C26_tapping mode_R6_12603.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "9f1a4e1f47afa43178d7e227bc77c823ce7a6b6b67b2164f1de3576918801b61",
+  "bytes": 2653057,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-8v65g",
+  "id": 32161,
+  "name": "20221018_US Samples_C26_contact mode_R1_12971.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "18c45142a071a8f456b41a5875d31de88cab9e20982f5079d86a52ed844568a4",
+  "bytes": 2127910,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-8v65g",
+  "id": 32162,
+  "name": "20221018_US Samples_C26_contact mode_R2_12978.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "7789fd5a0861bb3b808fbb0861a2e65cb2d3c9c41bf7e2645a38273a52977e61",
+  "bytes": 2127898,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-8v65g",
+  "id": 32163,
+  "name": "20221018_US Samples_C26_contact mode_R3_12987.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "2e5637b0afbfa48461c94f00eb8e5e5e77deef3e91f4d07ea9f24d210e6b2bf6",
+  "bytes": 2127911,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-8v65g",
+  "id": 32164,
+  "name": "20221018_US Samples_C26_contact mode_R4_12993.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "54bd341ddc4aad5864feed3679bbc682f7d7a952384fa5f579ecc75c7395a2ec",
+  "bytes": 2127911,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-8v65g",
+  "id": 32165,
+  "name": "20221018_US Samples_C26_contact mode_R5_13000.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "892dfcb8d2ac6b3d64728ad659b9070db69475695c45fb07fd7777f21a6a663d",
+  "bytes": 2127937,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-8v65g",
+  "id": 32166,
+  "name": "20221018_US Samples_C26_contact mode_R6_13006.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "a8ba26dd5b21a64e7effd557d91e374740ed0d9136d6673a4809f407db62bc80",
+  "bytes": 2127944,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-8v65g",
+  "id": 32167,
+  "name": "20221018_US Samples_C26_contact mode_R7_13012.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "930ed034507ac1af305545924f9a2477b7236094cd787f4e1aff58a188fb0aba",
+  "bytes": 2127957,
+  "specimen": "C26",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-2a8m8",
+  "id": 32168,
+  "name": "20221010_US Sample_P49_tapping mode_R1_12643.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "6e80e6130805b3f30022db5dbff5da63b9362868f802284129f0f3c9dd4ecdd6",
+  "bytes": 2652987,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-2a8m8",
+  "id": 32169,
+  "name": "20221010_US Sample_P49_tapping mode_R2_12648.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "cb34a47e845f16217ab6f146a9ae467b6a0a5dd4072de8336c6c48328a04d7b9",
+  "bytes": 2652991,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-2a8m8",
+  "id": 32170,
+  "name": "20221010_US Sample_P49_tapping mode_R3_12653.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "75d3108722437647da2d694a901923a1c04b3de0c835d4482875b23c79e35ab3",
+  "bytes": 2652992,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-2a8m8",
+  "id": 32171,
+  "name": "20221010_US Sample_P49_tapping mode_R4_12658.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "4d8b2c52428acd9be43c7731cb46d2250fa4af33b6c3ffe286438f3832c9e179",
+  "bytes": 2652988,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-2a8m8",
+  "id": 32172,
+  "name": "20221010_US Sample_P49_tapping mode_R5_12663.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "b7462ed758c72ffd46867ecbb4253a1fd8fd7ce1738a01253d95e3feb6a31f00",
+  "bytes": 2653000,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-2a8m8",
+  "id": 32173,
+  "name": "20221010_US Sample_P49_tapping mode_R6_12668.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "115011854e503a87e7a44e3e9766184e6cf4333cf762695ae6a3e087e6478af0",
+  "bytes": 2652998,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gtknz",
+  "id": 32174,
+  "name": "20221019_US Samples_P49_contact mode_R1_13049.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "ad04cc3a0413fc890454336268895b088a4e04b99f10ba4a812c74b078864cfa",
+  "bytes": 2127939,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gtknz",
+  "id": 32175,
+  "name": "20221019_US Samples_P49_contact mode_R2_13054.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "613165c15b630a0db784e9e5a3a8835ac2576acc0ddd0389403d189d6f56c86b",
+  "bytes": 2127948,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gtknz",
+  "id": 32176,
+  "name": "20221019_US Samples_P49_contact mode_R3_13059.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "16b3b924f7c16b489f2a06b9e4e99d1fe9ebab401d099070ea336a7282dd3a67",
+  "bytes": 2127937,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gtknz",
+  "id": 32177,
+  "name": "20221019_US Samples_P49_contact mode_R4_13064.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "e92e17d987d9daf295a8a5941edff52534d8daa42a2cf02b2973c89b35cdaefc",
+  "bytes": 2127954,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gtknz",
+  "id": 32178,
+  "name": "20221019_US Samples_P49_contact mode_R5_13069.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "d41a920ada0ea036d9c9b3c549b35bb398e72051edc220a3f202970f203ce325",
+  "bytes": 2127939,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gtknz",
+  "id": 32179,
+  "name": "20221019_US Samples_P49_contact mode_R6_13074.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "f8f4f99527a5c9cd9ee80e71af4d86531344e1339c8d8ff7d33b18330a4f5a64",
+  "bytes": 2127958,
+  "specimen": "P49",
+  "split": "reserved",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gpskc",
+  "id": 32137,
+  "name": "20221007_US Sample_P48_tapping mode_R1_12613.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "14e85ca1edcb43057f9a158da33640facdf89ca2ec711b7131088a460ea4d28c",
+  "bytes": 2653055,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gpskc",
+  "id": 32138,
+  "name": "20221007_US Sample_P48_tapping mode_R2_12618.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "94f878c96b134ca8a39bbc526ce971646989ddbc771e860de97675591a2d9261",
+  "bytes": 2653048,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gpskc",
+  "id": 32139,
+  "name": "20221007_US Sample_P48_tapping mode_R3_12623.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "664ebe47d80a9e404ffd8879c5d3db13812eedcf1ce1a572ec09d961aee74c2b",
+  "bytes": 2653044,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gpskc",
+  "id": 32140,
+  "name": "20221007_US Sample_P48_tapping mode_R4_12628.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "a3892f4d43f7b5b23f2aac30e26bd527088971b421a9e7875fd300f0778b8b62",
+  "bytes": 2653052,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gpskc",
+  "id": 32141,
+  "name": "20221007_US Sample_P48_tapping mode_R5_12633.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "bd942ca77b910fc665596a6007c49ea95d24424c2192a32273dc1ceb93d6dc2a",
+  "bytes": 2653040,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-gpskc",
+  "id": 32142,
+  "name": "20221007_US Sample_P48_tapping mode_R6_12638.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "4b04c7f6e9108983c957b8cfbf65cbfcd701275fe36771c9845f37701d4e52aa",
+  "bytes": 2653052,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z3wy8",
+  "id": 32149,
+  "name": "20221006_US Sample_C25_tapping mode_R1_12534.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "efa452bb46c9a3ea6a80f8fb4bc8beb6c2e18f1755f0ad71b747bb5a9519343f",
+  "bytes": 2653011,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z3wy8",
+  "id": 32150,
+  "name": "20221006_US Sample_C25_tapping mode_R2_12540.xyz",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "c52d9253cd85e5b976ccd18f3adbeb6af01237f237c9efcc9a918e468ced474e",
+  "bytes": 2653008,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z3wy8",
+  "id": 32151,
+  "name": "20221006_US Sample_C25_tapping mode_R3_12546.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "ff0a567bdacc74fbaabcd639553dad52cc3f2dd812ae9ed168b802abf6522cba",
+  "bytes": 2653011,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z3wy8",
+  "id": 32152,
+  "name": "20221006_US Sample_C25_tapping mode_R4_12552.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "f6207c3e2bb452d3b4f38c1f83d76fa8c7b94e8e3b1fb4aaba82f5838010f24b",
+  "bytes": 2653015,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z3wy8",
+  "id": 32153,
+  "name": "20221006_US Sample_C25_tapping mode_R5_12558.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "b28f9d3f4a121acf07e1ca7be894bbd643138d9d9be9912a7639274cc1507fba",
+  "bytes": 2653008,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-z3wy8",
+  "id": 32154,
+  "name": "20221006_US Sample_C25_tapping mode_R6_12564.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "8b42f85a2c59e3f60535f1b100cfa53439c7770a5d65cda735fc004bcea3b5be",
+  "bytes": 2653012,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "tapping",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-6gker",
+  "id": 32180,
+  "name": "20221018_US Samples_P48_contact mode_R1_13017.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "928bb4394069d3e353823b25aa204ab9d4505628c7d6944068b14fdcb2adbdfa",
+  "bytes": 2127950,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-6gker",
+  "id": 32181,
+  "name": "20221018_US Samples_P48_contact mode_R2_13022.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "a16c05b3d1b14eda7018a7d92ac55222b8f68080d2e2dae9b8d29d745c0bf534",
+  "bytes": 2127947,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-6gker",
+  "id": 32182,
+  "name": "20221019_US Samples_P48_contact mode_R3_13028.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "732a8ed397219102fd518496132404b845e2473649dcaf9031f1b85a87a2eab8",
+  "bytes": 2127954,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-6gker",
+  "id": 32183,
+  "name": "20221019_US Samples_P48_contact mode_R4_13034.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "493f5858978f8f85760b17f32384c78e2e68331bf06b1bd0dff3ebccfe0cee4f",
+  "bytes": 2127939,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-6gker",
+  "id": 32184,
+  "name": "20221019_US Samples_P48_contact mode_R5_13039.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "e95fefc4f75d9b2e46225a6e3751ae6147dbf451a9ceb884da3cc17c06866611",
+  "bytes": 2127953,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-6gker",
+  "id": 32185,
+  "name": "20221019_US Samples_P48_contact mode_R6_13044.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "205649cbf7ae684c067061d724f109b965bc86c9a9e7a51595d33712a93f2d60",
+  "bytes": 2127940,
+  "specimen": "P48",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-p5wt9",
+  "id": 32186,
+  "name": "20221013_US Samples_C25_contact mode_R1_12847.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "b9bd1005cf15b685d26bf729b2d49f3909eda1eb4e1196e4d9e29eb03556aa0b",
+  "bytes": 2127882,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-p5wt9",
+  "id": 32187,
+  "name": "20221014_US Samples_C25_contact mode_R2_12857.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "0ebe133fbfd76f3e2d06950af165bf6aa04dd83e79c848362551a2a2c6bcc871",
+  "bytes": 2127902,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-p5wt9",
+  "id": 32188,
+  "name": "20221014_US Samples_C25_contact mode_R3_12863.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "d94a84d5bf68afb6d85534fe82143a815ef7cfddc03d43ab1e182603e9191a44",
+  "bytes": 2127905,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-p5wt9",
+  "id": 32189,
+  "name": "20221014_US Samples_C25_contact mode_R4_12869.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "9990b0db935aa00efb3dc837c6302636c765f43582a1d62e77a6cb0030fda704",
+  "bytes": 2127895,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-p5wt9",
+  "id": 32190,
+  "name": "20221014_US Samples_C25_contact mode_R5_12877.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "343a66928d9518d66e802fc2b9131f186851d8f584ad980a3fd94e55bcd68b14",
+  "bytes": 2127923,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ },
+ {
+  "doi": "10.57703/ce-p5wt9",
+  "id": 32191,
+  "name": "20221014_US Samples_C25_contact mode_R6_12884.nid",
+  "channels": [
+   [
+    "Scan forward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan forward (Z-AxisSensor)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-Axis)",
+    "m"
+   ],
+   [
+    "Scan backward (Z-AxisSensor)",
+    "m"
+   ]
+  ],
+  "size_um": 2.0,
+  "x": 256,
+  "y": 256,
+  "instrument": "Nanosurf Drive AFM",
+  "sha256": "5e59a9e9e18f42e29c11c722dee47b7cb2e4785e7cb38d698a50231aa46eaf97",
+  "bytes": 2127916,
+  "specimen": "C25",
+  "split": "external_development",
+  "mode": "contact",
+  "vendor": "drive",
+  "exposure": "R136"
+ }
+]

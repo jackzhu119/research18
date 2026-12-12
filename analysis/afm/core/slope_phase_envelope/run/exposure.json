@@ -1,0 +1,13 @@
+{
+  "public_only": true,
+  "source": "Surface Topography Challenge. See the frozen DOI manifest and citation table.",
+  "files": 73,
+  "previously_exposed_files": 73,
+  "distinct_specimens": 8,
+  "specimen_mode_groups": 12,
+  "instrument_families": 2,
+  "technical_row_pairs": 25344,
+  "new_acquisitions": 0,
+  "new_independent_calibration": 0,
+  "scope": "R136 used these same scans for sensor directional agreement. R137 split each existing acquisition into contiguous halves. Files cluster within a specimen and instrument. The score measures agreement between recorded slope channels."
+}

@@ -1,0 +1,64 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "43d530585a08709fccb9468377137f8be0f6e87dfd8c4182e062c0bb13923f8f",
+  "program_sha256": "7504627f89c53b8f02b630e63295272609a9fb4a81cf255b1729411c43690cb9",
+  "model_sha256": "2988b3c9679b3ef5025d56ca53187ce4d8cf24942745d966c134b43997056063",
+  "input_manifest_sha256": "a50728c574f981614a801477dc5259d833db22aa352cb23f10c9272102aaec19",
+  "protocol_sha256": "24ea751556f301c72f172190b3a405c22edb3499b5a20bc756335b491d6a2f3d",
+  "files": 73,
+  "row_pairs": 25344,
+  "edge_pairs": 10263808,
+  "test_halves": 146,
+  "full_complex_grid_evaluations": 1329987584,
+  "group_count": 12,
+  "unique_specimens": 8,
+  "accepted_groups": [
+    [
+      "drive",
+      "tapping",
+      "C26"
+    ],
+    [
+      "drive",
+      "contact",
+      "C26"
+    ],
+    [
+      "drive",
+      "tapping",
+      "P49"
+    ],
+    [
+      "drive",
+      "contact",
+      "P49"
+    ],
+    [
+      "drive",
+      "tapping",
+      "P48"
+    ],
+    [
+      "drive",
+      "tapping",
+      "C25"
+    ],
+    [
+      "drive",
+      "contact",
+      "P48"
+    ],
+    [
+      "drive",
+      "contact",
+      "C25"
+    ]
+  ],
+  "proof_files_sha256": {
+    "scans.csv": "cce223e1f0e3d8ad5b28a47e826d405073a88cf0637f8c9cfcc9db1b12441cf7",
+    "folds.csv": "6f68022f8f38a5bb195d5031b7b429ae2ea56cc33cad894d73e629173d146cf2",
+    "groups.csv": "0581c18bc12459b10a6d90d2601d88000d68255a2e3c4e3044589763e7b6bc3e",
+    "protocol.md": "24ea751556f301c72f172190b3a405c22edb3499b5a20bc756335b491d6a2f3d",
+    "checkpoint.json": "b68b16695a9e4375ab78fcb5c0f97c947e668d4092b1322da21b11d385510500"
+  }
+}

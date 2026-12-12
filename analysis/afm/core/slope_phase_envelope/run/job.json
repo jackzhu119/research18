@@ -1,0 +1,8 @@
+{
+  "round": "round-137",
+  "program": "/workspace/afm-research/core/slope_phase_envelope/slope_phase_envelope.py",
+  "args": [
+    "/workspace/scratch/afm-generalization/stored"
+  ],
+  "launch_mark_utc": "2026-12-12T05:41:51+00:00"
+}

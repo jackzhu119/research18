@@ -1,0 +1,3 @@
+# Replay the public analysis
+
+Use python fetch_public.py MIRROR to acquire the cited public files by immutable digest. Run python verify_envelope.py RUN_DIR MIRROR to read each original independently, replay all rows on a full complex basis, compare the spectral estimates with the archived records, and write the replay receipt. Run python slope_phase_envelope.py MIRROR OUTPUT to reproduce the experiment. Use NumPy, SciPy, igor2, lxml, and httpx. The public release excludes the worker's environment-dependent receipt and records the result digest in its manifest. No raw rasters accompany these derived data.

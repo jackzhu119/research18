@@ -1,0 +1,11 @@
+{
+  "round": "round-137",
+  "started_at_utc": "2026-12-12T05:41:51+00:00",
+  "program": "/workspace/afm-research/core/slope_phase_envelope/slope_phase_envelope.py",
+  "state": "completed",
+  "pid": 7693,
+  "identity": "2306815",
+  "result_sha256": "43d530585a08709fccb9468377137f8be0f6e87dfd8c4182e062c0bb13923f8f",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T05:42:00+00:00"
+}

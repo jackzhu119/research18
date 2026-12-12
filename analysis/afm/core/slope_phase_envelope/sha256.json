@@ -1,0 +1,29 @@
+{
+  "result_sha256": "43d530585a08709fccb9468377137f8be0f6e87dfd8c4182e062c0bb13923f8f",
+  "original_raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/binary_check.py": "2e4f8bfaa38fe1c5f7e8ee7c23caee71a467e3bec07903b301b7245602d12feb",
+    "code/data_citations.csv": "d6f730fdb4ffde336cf7431432edc9b938e64e936f9c1475aeff7e2a93ce6efd",
+    "code/fetch_public.py": "73a8ae4b4f3052b3939a8c23ac640ee57c4068f4ac22eaef76eb2b1686423da3",
+    "code/phase_model.py": "2988b3c9679b3ef5025d56ca53187ce4d8cf24942745d966c134b43997056063",
+    "code/protocol.md": "24ea751556f301c72f172190b3a405c22edb3499b5a20bc756335b491d6a2f3d",
+    "code/public_index.json": "a50728c574f981614a801477dc5259d833db22aa352cb23f10c9272102aaec19",
+    "code/raster_readers.py": "f83441a122729f63d58f2004ea7a2d1e989b9157bba26d41f0b64d1fd35f83c2",
+    "code/replay.md": "d99f756ecdbe17d87e520620dc63b3e80394d401c86b18d4696150f8ebfe9e4a",
+    "code/slope_phase_envelope.py": "7504627f89c53b8f02b630e63295272609a9fb4a81cf255b1729411c43690cb9",
+    "code/theory.md": "b7b4819dd5d5867b81b96d34518ce689f6e11ac11804d6b56f977f38209477f2",
+    "code/verify_envelope.py": "f8415b3ebd5738b578527c4a31252a921b055e145431af5f43122a8fe666d932",
+    "run/checkpoint.json": "b68b16695a9e4375ab78fcb5c0f97c947e668d4092b1322da21b11d385510500",
+    "run/exposure.json": "2c87cb80a2e69e5dd28e4be669796dacccb54a6968bb1f05570e2cdd6d8e6d14",
+    "run/folds.csv": "6f68022f8f38a5bb195d5031b7b429ae2ea56cc33cad894d73e629173d146cf2",
+    "run/groups.csv": "0581c18bc12459b10a6d90d2601d88000d68255a2e3c4e3044589763e7b6bc3e",
+    "run/job.json": "00a5696eeeb573280641b3fe1ea6e5c5a574cbecf03a3117d1e09c6ca2e1e638",
+    "run/protocol.md": "24ea751556f301c72f172190b3a405c22edb3499b5a20bc756335b491d6a2f3d",
+    "run/results.json": "43d530585a08709fccb9468377137f8be0f6e87dfd8c4182e062c0bb13923f8f",
+    "run/review.md": "0acd7f239de51942a188d260495a6e737554bbb9c20e1380475895cf30606547",
+    "run/run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run/scans.csv": "cce223e1f0e3d8ad5b28a47e826d405073a88cf0637f8c9cfcc9db1b12441cf7",
+    "run/status.json": "1bc0c1443fd277b1dda2a567c8b38834d7d536df3ffdc4d8a7a19713f0ac9ac7",
+    "run/verification.json": "790890654f6a1fc2aeec389b239c6316945add6e09445d8f524d6b36e25217d4"
+  }
+}
