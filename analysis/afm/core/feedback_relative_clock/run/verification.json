@@ -1,0 +1,21 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "01379b8f74e5bdb755aecbde1c4b2c14e4fda6440d7dd71257454c3a4222c992",
+  "proof_files_sha256": {
+    "groups.csv": "080c89021bc5ba9e3c57a69f97883cdaaae6280715560bfadabf2c625941d00e",
+    "checkpoint.json": "4f4fe5cebdcbf8396b8c2b5954cd5b04ac2bca1c14f6fe5e57bda9c71b942706",
+    "scans.csv": "f47e571a40367223b9953f7cf17f8b9e24c0a280f2fabca671c454d1a7118402",
+    "folds.csv": "706e7cb932611669080051deeabe053472241b4be72c725b8844a0f179c27b40",
+    "directions.csv": "373e811942b77d39880acdbea235237f771f19cbc4947e44016ef37dd15fe4b5",
+    "protocol.md": "fc6bcee50ef762b6239f3db47d83a18b418e0978d3dc1790ab8db370721dd755"
+  },
+  "direct_cross_products": {
+    "lags": 1003530,
+    "directions": 227,
+    "folds": 454,
+    "files": 154
+  },
+  "raw_files_sha256_checked": 154,
+  "program_sha256": "ffac8c1881e9f8ad537547c69a6bdf2becfea69897fa5039f55c573b698dfbc5",
+  "index_sha256": "abc5f8fd34305556285abd27818886f23a114fbbe48df33921c834fc73c32b00"
+}
