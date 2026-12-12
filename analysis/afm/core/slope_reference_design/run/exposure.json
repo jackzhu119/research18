@@ -1,0 +1,11 @@
+{
+  "public_only": true,
+  "kind": "known_truth_simulation",
+  "synthetic_base_profiles": 48,
+  "scanner_configurations": 3,
+  "simulated_cases": 144,
+  "physical_samples": 0,
+  "physical_acquisitions": 0,
+  "new_independent_calibrations": 0,
+  "scope": "Simulation of assumed bounded observation error and blur with a recognized counterexample. Literature references provide context. Neither the noise size nor the gain model is an empirical calibration."
+}

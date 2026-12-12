@@ -1,0 +1,20 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "36cbca2b08189529f92caa3420db9680919acea7a9178812387093e09835d9d4",
+  "verifier_sha256": "d29b112d1c71ca1027e10f5823cbe349ce444ff26e3c6ef33919e3816285c00d",
+  "proof_files_sha256": {
+    "protocol.md": "012b60c5128a693b91c0090ecff413291396970771b05def7a5f19b5c3843b12",
+    "design.json": "3e657b34f0abc1b645f2a0e125c864a1e12e4b97b9c30d9233ecd41ac7d9d370",
+    "checkpoint.json": "e7b8b69b23af80528277c97d8fa1a286e48820a2c0518ef1e201d1566307e12c",
+    "slope_intervals.csv": "164769c44c6d97eef04456eedf5e69cf0e759e561e1822d8270992aca9f1c4d0",
+    "frequency_bounds.csv": "6361b8f2a29924959382a532cc380d114c048ee77fe5a521d65a25ee7726fcaf"
+  },
+  "cases": 144,
+  "band_bounds": 41856,
+  "intervals": 1152,
+  "independent_mathematical_replay": "explicit DFT, direct slope norm, disk radial bounds, two indistinguishable worlds",
+  "shared_coverage": true,
+  "width_prediction_met": false,
+  "mismatched_misses": 169,
+  "synthetic_only": true
+}

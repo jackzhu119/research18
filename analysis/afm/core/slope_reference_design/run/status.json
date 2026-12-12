@@ -1,0 +1,11 @@
+{
+  "round": "round-139",
+  "started_at_utc": "2026-12-12T09:50:22+00:00",
+  "program": "/workspace/afm-research/core/slope_reference_design/slope_reference_design.py",
+  "state": "completed",
+  "pid": 8866,
+  "identity": "3797856",
+  "result_sha256": "36cbca2b08189529f92caa3420db9680919acea7a9178812387093e09835d9d4",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T09:50:23+00:00"
+}

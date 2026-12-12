@@ -1,0 +1,46 @@
+{
+  "type": "digital_known_truth",
+  "rng_seed": 139061,
+  "register_bits": [
+    5,
+    6,
+    7
+  ],
+  "families": [
+    "ripple",
+    "trench",
+    "grain",
+    "corrugation"
+  ],
+  "replicates_per_shape": 4,
+  "pitch_nm": 4.0,
+  "reference_half_contrast_nm": 2.0,
+  "normalized_speeds": [
+    1.0,
+    2.0
+  ],
+  "scanner_configs": [
+    {
+      "blur_pixels": 0.18,
+      "temporal_samples": 0.2
+    },
+    {
+      "blur_pixels": 0.31,
+      "temporal_samples": 0.48
+    },
+    {
+      "blur_pixels": 0.45,
+      "temporal_samples": 0.83
+    }
+  ],
+  "blur_prior_max_pixels": 0.45,
+  "coefficient_noise_nm": 0.008,
+  "certified_coefficient_error_nm": 0.002,
+  "shifted_reference_blur_pixels": 0.0,
+  "truth_rms_nm_by_replicate": [
+    1.6,
+    1.9,
+    2.2,
+    2.5
+  ]
+}
