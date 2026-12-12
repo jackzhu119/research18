@@ -1,0 +1,65 @@
+{
+  "round": 144,
+  "status": "completed_pending_review",
+  "program_sha256": "b17034cef57cf8b4b751680ef945215443ec9a7c3c1692f5097dece17b978685",
+  "proof_files_sha256": {
+    "protocol.md": "ee9756e4277736212f86bd860a87deadf3f8e5d393721fe70abfd1a9e6c0b448",
+    "theory.md": "845574215cf01aaa76b271a75dac68efd46a989ddfec77bf8a462348bba71282",
+    "design.json": "5703ee21708af7a4a8513dfa92a1bcc327276959bf40b8f5347a500f65eda36b",
+    "data_citations.csv": "0bb4d31eb90fba0b4564a0ebd65f483f4a0fa7fc5c626a7e0297837372f374b5",
+    "frozen.json": "f07f299f3bc6ebc943e4c0a9672910380d252abc15b7145a11bec359056f9498",
+    "exposure.json": "b7684f69d68f8f1e9a4223b72e27a3c71603af181facaab19913cc7fa5f9c193",
+    "algebra.json": "759a84631024d7f2bda359aaf999c773a7a22cae59e32017d46c72acebf15930",
+    "profiles.csv": "422ffe25b4657393cb1b38a72812e6c05004a7c09a14bc4d3929df0f80e33d21",
+    "case_summary.csv": "36557a0f4043840837f7849ef522523dce60145d515925006be4e1435a69fd35",
+    "surface_controls.csv": "49216048de7c4e733467f3c7a8c225e4aaf331048660fb44a39b12d71fa053a8",
+    "finite_step.csv": "c0cd0cd65f67cd0d58ccbe297739d03b39d93fa471782102bdea2c8160e5ae51",
+    "raw_contrasts.csv": "883ccc53bd189e4672133efe9f35f61105b7fa99b34bb131f8623a903a79c176",
+    "decisions.csv": "2f8466e09ada74de9e2782af16d42635961bbd46871e3c384d22ad5a0c90bc3a",
+    "checkpoint.json": "d3ebbcda9d38a40f4584fb0fe10c0708de92f99ee1599a14168f45e781cd406e"
+  },
+  "physical_measurements": 0,
+  "sympy_version": "1.14.0",
+  "templates": 25,
+  "cases": 75,
+  "analytic_identities": 36,
+  "continuous_lower_count": 54,
+  "finite_strict_count": 21,
+  "thirteen_reading_contrasts": 63,
+  "surface_checks": 38700,
+  "sign_controls": 375,
+  "withheld": 225,
+  "prior_cases": [
+    {
+      "case": 20,
+      "prior": 11,
+      "classification": "saturated"
+    },
+    {
+      "case": 45,
+      "prior": 27,
+      "classification": "saturated"
+    }
+  ],
+  "comparisons": {
+    "OLS": {
+      "better": 21,
+      "worse": 0,
+      "tie": 0,
+      "unresolved": 0
+    },
+    "full_exchange": {
+      "better": 21,
+      "worse": 0,
+      "tie": 0,
+      "unresolved": 0
+    },
+    "repeat_nine": {
+      "better": 21,
+      "worse": 0,
+      "tie": 0,
+      "unresolved": 0
+    }
+  },
+  "elapsed_seconds": 2.2069384810019983
+}

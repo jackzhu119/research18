@@ -1,0 +1,11 @@
+{
+  "round": "round-144",
+  "started_at_utc": "2026-12-12T19:55:14+00:00",
+  "program": "code/saturation.py",
+  "state": "completed",
+  "pid": 14779,
+  "identity": "7427054",
+  "result_sha256": "e94d2d18a35662c8ec56d280fdc44f13d1e13a36e1cd017d284c76cf639ff6a3",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T19:55:17+00:00"
+}

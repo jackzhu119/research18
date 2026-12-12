@@ -1,0 +1,18 @@
+{
+  "round": 144,
+  "source": "analytic and controlled digital cases only",
+  "previous_result_sha256": "05d06d33d615dea238d18fd9df200b72c622f96acd85877a14335050ba6477b8",
+  "previous_audit_sha256": "5452909721608c0fc5c4d43b7306ae56bb3b6cac2d6523730bddf76984e10488",
+  "geometry_fields": ["m","X","L","epsilon"],
+  "geometry": [["3/4",1,"5/4","1/16"],["5/12",2,"13/6",1],["20/99",3,"101/33","1/4"]],
+  "dimensionless_u": [0,"1/4","1/2","3/4",1],
+  "profile_b": [0,"1/12","1/8","1/6"],
+  "additional_T": [4],
+  "exact_interior_equality": "u=0, b=(7-sqrt(33))/8",
+  "historical_open_controls": [[0,11],[1,27]],
+  "locations_per_half_line": 48,
+  "root_bits": 100,
+  "maximum_radius_gap": "1/1152921504606846976",
+  "sign_offsets": [-2,-1,0,1,2],
+  "time_limit_seconds": 120
+}

@@ -1,0 +1,6 @@
+doi,authors,year,work,role
+10.1038/s41598-020-72171-8,"Nečas, Valtr and Klapetek",2020,How levelling and scan line corrections ruin roughness measurement and how to prevent it,AFM levelling bias
+10.1007/BF01395972,"Micchelli, Rivlin and Winograd",1976,The optimal recovery of smooth functions,minimax recovery
+10.1137/1118101,Vallender,1974,Calculation of the Wasserstein Distance Between Probability Distributions on the Line,one dimensional transport via CDFs
+10.1016/0021-9045(74)90060-4,Fisher and Jerome,1974,Perfect spline solutions to L∞ extremal problems,piecewise extremal derivatives
+10.1090/S0002-9947-1975-0367512-0,Karlin,1975,Interpolation properties of generalized perfect splines and the solutions of certain extremal problems. I,extremal interpolation
