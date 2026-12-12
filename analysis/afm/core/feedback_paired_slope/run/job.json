@@ -1,0 +1,10 @@
+{
+  "round": "round-131",
+  "program": "/workspace/afm-research/core/feedback_paired_slope/feedback_paired_slope.py",
+  "args": [
+    "/workspace/research18/data/raw/dzt-liquxian.zip",
+    "/workspace/scratch/afm-pilot.AqQHhy/prepared-v2/manifest.json",
+    "/workspace/scratch/afm-generalization/stored"
+  ],
+  "launch_mark_utc": "2026-12-12T05:00:43+00:00"
+}

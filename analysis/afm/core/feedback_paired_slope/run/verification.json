@@ -1,0 +1,23 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "2e67bfa31be69ade4ba14872528b6e5b8587866e97b992442afd35db4e9ae8c6",
+  "proof_files_sha256": {
+    "checkpoint.json": "6f474cf586b5807f7a559f1d2571f5ca0869f5770a6c22264aafd1653dba039b",
+    "units.csv": "09205093187c9d2f9e268c9201fa73eb5d87532ecf8c410277562af7c81f04f9",
+    "scans.csv": "8bf52275709edadb9ed8109f7d3446d9674d1126631f26c4d26067caf492f6be",
+    "folds.csv": "cc8be4207c35184ca90d88117dfa2829d34b41fc76c2d6250fd4d6ea021c97e5"
+  },
+  "verifier_sha256": "29c2528d1617dd8950870e1d3891d2690c8170bea0b20490193b017f66311592",
+  "technical_folds": 338,
+  "replayed_contrasts": 2366,
+  "replayed_row_scores": 2366,
+  "external_group_total": 5,
+  "external_scan_total": 36,
+  "passes": {
+    "paired_scans": 25,
+    "corrected_scans": 27,
+    "pair": 4,
+    "offset": 5
+  },
+  "new_real_acquisitions": 0
+}

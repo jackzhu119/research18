@@ -1,0 +1,54 @@
+{
+  "new_real_acquisitions": 0,
+  "new_independent_calibrations": 0,
+  "raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "public_index_sha256": "5b81072aec0c27957d2a77812d9cb43f7988168af410611c293cf11d5c582e95",
+  "history": {
+    "results": {
+      "unverified": 2,
+      "completed": 126,
+      "paused": 1
+    },
+    "program_seals": {
+      "absent": 46,
+      "matches": 80
+    },
+    "archived_verifications": {
+      "absent": 70,
+      "matches": 56
+    },
+    "distinct_raw": {
+      "curve": 1687,
+      "map": 708
+    },
+    "duplicate_exports": 3,
+    "R06_corrected": true
+  },
+  "old_archive_scans": 109,
+  "public_development_files": 36,
+  "public_development_specimens": [
+    "C25",
+    "P48",
+    "C47"
+  ],
+  "reserved_pixels_unscored": [
+    "C26",
+    "P49",
+    "R42"
+  ],
+  "reserved_count": 37,
+  "public_headers_or_hashes": 73,
+  "public_submissions": 2,
+  "controller_outputs_are_not_topographic_truth": true,
+  "within_file_calibration": true,
+  "technical_folds": 338,
+  "shared_challenge_dataset": "10.5281/zenodo.15341939",
+  "initial_parser_failure_preserved": true,
+  "source_index": "public_index.json",
+  "round": 131,
+  "public_development_already_scored_R130": true,
+  "posthoc_only": "NID X slope vs correction, after outcomes",
+  "new_external_files": 0,
+  "new_experimental_labels": 0,
+  "requires_same_scan_training": true
+}

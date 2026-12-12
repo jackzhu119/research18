@@ -1,0 +1,11 @@
+{
+  "round": "round-131",
+  "started_at_utc": "2026-12-12T05:00:43+00:00",
+  "program": "/workspace/afm-research/core/feedback_paired_slope/feedback_paired_slope.py",
+  "state": "completed",
+  "pid": 5478,
+  "identity": "2059949",
+  "result_sha256": "2e67bfa31be69ade4ba14872528b6e5b8587866e97b992442afd35db4e9ae8c6",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T05:00:47+00:00"
+}
