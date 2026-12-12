@@ -1,0 +1,95 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "37b652872d0cf7294875fa5b612c05a054fddd0199eecb839dc4a2ba2f849391",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "1932c6e4a89441657bfcf718cafde670a543065aa33a069629626d585cf70743",
+  "proof_files_sha256": {
+    "original-allocation-ledger.json": "895b9c6fbf7966af5410628a6bddf9c84762527662fa300f12e25645c37f24fc",
+    "frozen-plan.json": "56fb8111e3506fd7b4a881a8dd18420200661aa26acaf2b555683d3afef76958",
+    "independent_bisection-18-finite.json": "37ba8c47f129961a30296cc46be938ae17614c858cb8a90642c417d23ca4c833",
+    "complementary_gates-18-finite.json": "784d047a988ca07812cca4fd9b938bf2592f2210425f5120d0300723304d27c2",
+    "complementary_gates-19-finite.json": "a2fb286b2eb9fa5a7a459a6d8effe13b64f5b74f7ff9bb2baaa71b8ca3437f41",
+    "independent_bisection-19-finite.json": "fb646a5c64f77f8178614d42be6316a651f00364e219a20d9b7436b8ffac4367",
+    "independent_bisection-18-support-track-0.json": "b145ae0714531d59a37ec56280b98186b32b01c32de4b406070988a218e9eb23",
+    "independent_bisection-18-support-track-1.json": "c8d43099a399a52bf9c9c1c327e9e59b41bb484af0d1f4e747f8bfc75261a124",
+    "complementary_gates-19-support-track-0.json": "8eef6af41a49e27e1622859fefd6b5996eb42e0d53e4fcce7193a797aeced9c3",
+    "complementary_gates-19-support-track-1.json": "e628af3ece4b5e9b7efee7519548ae89300d4f5be650205e80522f9404bcfd3f",
+    "independent_bisection-allocation-ledger.json": "ae5764a65a9adebbac4ff4e2eedcf739bc58e626560bd12dd066a6f090a4273d",
+    "complementary_gates-allocation-ledger.json": "895b9c6fbf7966af5410628a6bddf9c84762527662fa300f12e25645c37f24fc",
+    "combined-allocation-ledger.json": "ae5764a65a9adebbac4ff4e2eedcf739bc58e626560bd12dd066a6f090a4273d",
+    "verified-joint-loss-frontier.json": "2f33b186f01a37ea8bf2f52558e6bb7eee0040a5dcf27a0820842cdc63e63b90"
+  },
+  "proof_artifacts": 14,
+  "input_artifacts": 668,
+  "original_allocations_replayed": 480,
+  "cover_decisions": {
+    "independent_bisection": 2,
+    "complementary_gates": 1
+  },
+  "branch_nodes": {
+    "independent_bisection": 153,
+    "complementary_gates": 0
+  },
+  "count_interval": [
+    45,
+    50
+  ],
+  "remaining_45_upper_nm": [
+    57.61042742661973,
+    54.811586484084074
+  ],
+  "program_sha256": "43c21dbd8a87fbf674f1c7412c0791323a57eb6bd9d45b73702fc385e3a5180c",
+  "protocol_sha256": "4cb708a6d7c80d360d67541298a0f2bfd73285f6c1e3bdae459ce7897dfeebcc",
+  "theory_sha256": "32f5a49571209cb49bb62e8f988ca344e833d32c8f80b058d39bc235cd217169",
+  "checkpoint_sha256": "76ef2468c443b76a7c87e031ef51ff2a86e56ba6bf2c7dc807a7b5c8f72f3297",
+  "wall_seconds": 9.299144597999657,
+  "new_support_LPs": 4,
+  "reuses": 4,
+  "new_signed_rows": 596,
+  "new_positions": 212,
+  "actual_layouts": 2,
+  "actual_radius_upper_nm": [
+    [
+      [
+        18,
+        27
+      ],
+      "independent_bisection",
+      19.499053534388626
+    ],
+    [
+      [
+        18,
+        27
+      ],
+      "complementary_gates",
+      19.499053534388626
+    ],
+    [
+      [
+        19,
+        26
+      ],
+      "complementary_gates",
+      21.743100735746697
+    ],
+    [
+      [
+        19,
+        26
+      ],
+      "independent_bisection",
+      21.743100735746697
+    ]
+  ],
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

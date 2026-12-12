@@ -1,0 +1,32 @@
+{
+  "result_sha256": "37b652872d0cf7294875fa5b612c05a054fddd0199eecb839dc4a2ba2f849391",
+  "original_raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/p95_reference_joint_loss_budget.py": "43c21dbd8a87fbf674f1c7412c0791323a57eb6bd9d45b73702fc385e3a5180c",
+    "code/theory.md": "32f5a49571209cb49bb62e8f988ca344e833d32c8f80b058d39bc235cd217169",
+    "code/verify_reference_joint_loss_budget.py": "1932c6e4a89441657bfcf718cafde670a543065aa33a069629626d585cf70743",
+    "run/checkpoint.json": "76ef2468c443b76a7c87e031ef51ff2a86e56ba6bf2c7dc807a7b5c8f72f3297",
+    "run/combined-allocation-ledger.json": "ae5764a65a9adebbac4ff4e2eedcf739bc58e626560bd12dd066a6f090a4273d",
+    "run/complementary_gates-18-finite.json": "784d047a988ca07812cca4fd9b938bf2592f2210425f5120d0300723304d27c2",
+    "run/complementary_gates-19-finite.json": "a2fb286b2eb9fa5a7a459a6d8effe13b64f5b74f7ff9bb2baaa71b8ca3437f41",
+    "run/complementary_gates-19-support-track-0.json": "8eef6af41a49e27e1622859fefd6b5996eb42e0d53e4fcce7193a797aeced9c3",
+    "run/complementary_gates-19-support-track-1.json": "e628af3ece4b5e9b7efee7519548ae89300d4f5be650205e80522f9404bcfd3f",
+    "run/complementary_gates-allocation-ledger.json": "895b9c6fbf7966af5410628a6bddf9c84762527662fa300f12e25645c37f24fc",
+    "run/exposure.json": "c2394cdafe50dac0263e3c8c54a2accd4a5cdbb6a3dab2f575648211f7a75b6b",
+    "run/frozen-plan.json": "56fb8111e3506fd7b4a881a8dd18420200661aa26acaf2b555683d3afef76958",
+    "run/independent_bisection-18-finite.json": "37ba8c47f129961a30296cc46be938ae17614c858cb8a90642c417d23ca4c833",
+    "run/independent_bisection-18-support-track-0.json": "b145ae0714531d59a37ec56280b98186b32b01c32de4b406070988a218e9eb23",
+    "run/independent_bisection-18-support-track-1.json": "c8d43099a399a52bf9c9c1c327e9e59b41bb484af0d1f4e747f8bfc75261a124",
+    "run/independent_bisection-19-finite.json": "fb646a5c64f77f8178614d42be6316a651f00364e219a20d9b7436b8ffac4367",
+    "run/independent_bisection-allocation-ledger.json": "ae5764a65a9adebbac4ff4e2eedcf739bc58e626560bd12dd066a6f090a4273d",
+    "run/job.json": "67ada4c955f3b86f543539d345bfd811617bea40a5e6334f8ca0bb1d657cdb7b",
+    "run/original-allocation-ledger.json": "895b9c6fbf7966af5410628a6bddf9c84762527662fa300f12e25645c37f24fc",
+    "run/protocol.md": "4cb708a6d7c80d360d67541298a0f2bfd73285f6c1e3bdae459ce7897dfeebcc",
+    "run/results.json": "37b652872d0cf7294875fa5b612c05a054fddd0199eecb839dc4a2ba2f849391",
+    "run/review.md": "56b1bce168748eb6e0bf096e392ac3ac1d86990ba1ec4e5f91e70369e0a3cd46",
+    "run/run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run/status.json": "1919b240ac5d97d5b02b8e8a6e8b51f0e20eaac15e81064aadf3af8fbb28ec90",
+    "run/verification.json": "b1fc1e9d2d668794ac8498c2766268db74dca47745fbaf70d847d7c633962e1e",
+    "run/verified-joint-loss-frontier.json": "2f33b186f01a37ea8bf2f52558e6bb7eee0040a5dcf27a0820842cdc63e63b90"
+  }
+}
