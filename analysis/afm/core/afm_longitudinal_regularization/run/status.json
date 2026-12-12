@@ -1,0 +1,11 @@
+{
+  "round": "round-143",
+  "started_at_utc": "2026-12-12T17:51:41+00:00",
+  "program": "code/longitudinal.py",
+  "state": "completed",
+  "pid": 14320,
+  "identity": "6685739",
+  "result_sha256": "05d06d33d615dea238d18fd9df200b72c622f96acd85877a14335050ba6477b8",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T17:51:49+00:00"
+}

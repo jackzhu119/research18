@@ -1,0 +1,23 @@
+{
+  "median_left": "0",
+  "mad": "0",
+  "skew_credit": "0",
+  "noise_credit": "0",
+  "convex_transfer": "0",
+  "span_p": "0",
+  "span_q": "0",
+  "strict": "0",
+  "contact": "0",
+  "interior": "0",
+  "fold": "0",
+  "fold_join": "0",
+  "fold_origin": "0",
+  "fold_second": "0",
+  "axis_smooth": "0",
+  "eleven_survival": "0",
+  "axial_survival": "0",
+  "order_left": "0",
+  "order_right": "0",
+  "gain": "0",
+  "quartic": "0"
+}

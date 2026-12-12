@@ -1,0 +1,83 @@
+{
+  "verification_status": "completed",
+  "round": 143,
+  "result_sha256": "05d06d33d615dea238d18fd9df200b72c622f96acd85877a14335050ba6477b8",
+  "independent_verifier_sha256": "96b98e39be1330be580cb3bd090d890a8664dc0b0e522fddf58fc086461d0881",
+  "proof_files_sha256": {
+    "protocol.md": "ae86e424c0885f610209889c5fbd3bdc8bfd8300e8a0c84b5ced7ad661354862",
+    "design.json": "bdbc432d1b13b86a41615590ba036d93990f308211399a948795d3c18dc720cd",
+    "theory.md": "35c802000a6374d4b8596f3ac968589b08d8b4e603cd9a17176247ff02b7241c",
+    "data_citations.csv": "5fcd434a6d84c913d4950d2898e7c32d5e11264a1f47aca39786d104e9730e47",
+    "frozen.json": "1fb03dcaf15e9e9320002fb2809525bf08ec8ed23cd6a3adbc7b9247c7f7d971",
+    "exposure.json": "d7e83a9be540cbb9de7cee9ed65fd4fa10291c65245aecca5c0748da12e987b8",
+    "identities.json": "35accdc4c39a9ea64d883dc9acb40b2d5f93b1f562b614008fa6cb5f1ef6122b",
+    "unbounded.csv": "2e4d270cd811950646920a2f0cb1dc3ed6dcf22bdfa81aba50fa5861960b8a29",
+    "transport.csv": "fb3be81549affa8cf1af863d505a3dac1fbaaa896b0c57d75062c41eb30f2d1d",
+    "optimum.csv": "aeae50b02dbcfc3fd3f7131e864aa053dc3d7461860f126d44f12ca6282e931c",
+    "grid_cases.csv": "0feacbd2af81931dec9b7d975f22d08705b9b7949b29a34069b36b98be46c83c",
+    "comparisons.csv": "0ad154217ff06c3216d7782a0f340072a9b8855cd1ce8bb62eeb7eb90d5a456c",
+    "shifts.csv": "7c68873d5ad05626fa61d0b857bf47d6fa527d8715f93f0dcbc7e3ac82c7c82a",
+    "decision.csv": "ae172fbea703b2bce72e5714487e5aab6e3f9c49447282ffaadf96a6cd84d6e1",
+    "traces.csv": "79c037c07a10328e50c7378ed44b45aaa9cf2830ac65327ed164efb0c225c70e",
+    "eleven.csv": "e2843980b5eb249f242296f10b5d34281eb5f1e5d32619811a61eeb8bf60b574",
+    "checkpoint.json": "0ba679ab0ee4ca121ed6c7900f577088abeb399557ca4538e7c58953e89bce61"
+  },
+  "counts": {
+    "transport_enclosures": 828,
+    "nonzero_gap": 243,
+    "hidden_readings": 57564,
+    "unbounded": 6300,
+    "signed_pairs": 11328,
+    "refuse": 96,
+    "traces": 5712,
+    "rate": 11200,
+    "eleven": 6,
+    "proposed_beats_boundary": 1
+  },
+  "comparisons": {
+    "strict_vs_both": 10,
+    "strict_vs_equal_arc": 22,
+    "strict_vs_matched": 20
+  },
+  "additional_readings": {
+    "all_three_traces": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31
+    ],
+    "eleven_strict": [
+      4,
+      20
+    ],
+    "open": [
+      11,
+      27
+    ]
+  },
+  "physical_validation": false
+}

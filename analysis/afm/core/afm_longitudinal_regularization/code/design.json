@@ -1,0 +1,18 @@
+{
+  "round": 143,
+  "input_type": "analytic and deterministic digital controls only",
+  "previous_result_sha256": "52f815226f8f2d038fee3490f9d6ddbaa1ab5cd9e2defa03ccd311059b83ca64",
+  "previous_audit_sha256": "91e4497813c76237a53ac80048c307b23c4fa075c5b2304d70bf7bcd9dc3f68b",
+  "geometry_order": ["m","X","L","epsilon"],
+  "geometries": [["3/4",1,"5/4","1/16"],["5/12",2,"13/6",1]],
+  "edge_grid_over_X": [-1,"-1/2",0,"1/2",1],
+  "axial_grid": ["-L","-X","-X/2","0","X/2","X","L"],
+  "dimensionless_order": ["D/S","M/S"],
+  "regimes": [[0,0],["1/8","1/8"],["1/8","65/8"],["1/2",0],["125/216",0],["125/216","17/216"],["125/216","125/216"],["125/216","341/216"],["125/216","1853/216"],[1,1],[2,"1/2"],[2,0],[2,2],[8,16],[8,35],[27,16]],
+  "probe_divisions_per_half_trace": 32,
+  "shift_fractions_of_X": ["1/8","1/64","1/4096"],
+  "max_transport_gap_over_X": "1/1152921504606846976",
+  "root_bound_bits": 96,
+  "wall_seconds": 120,
+  "estimator_values_in_radii": [-2,-1,0,1,2]
+}

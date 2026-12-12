@@ -1,0 +1,13 @@
+{
+  "public_only": true,
+  "source": "analytic and deterministic digital controls only",
+  "existing_scans_rescored": 0,
+  "prior_hashes_only": true,
+  "independent_specimens": 0,
+  "independent_instruments": 0,
+  "independent_laboratories": 0,
+  "physical_truth": false,
+  "acquisitions": 0,
+  "units": "height and lateral length in consistent abstract units",
+  "assumptions": "known positions, fixed three rows, separate raw height box, specified M and G"
+}
