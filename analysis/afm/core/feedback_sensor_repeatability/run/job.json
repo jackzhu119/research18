@@ -1,0 +1,8 @@
+{
+  "round": "round-136",
+  "program": "/workspace/afm-research/core/feedback_sensor_repeatability/feedback_sensor_repeatability.py",
+  "args": [
+    "/workspace/scratch/afm-generalization/stored"
+  ],
+  "launch_mark_utc": "2026-12-12T05:35:18+00:00"
+}

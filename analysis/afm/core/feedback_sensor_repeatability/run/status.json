@@ -1,0 +1,11 @@
+{
+  "round": "round-136",
+  "started_at_utc": "2026-12-12T05:35:18+00:00",
+  "program": "/workspace/afm-research/core/feedback_sensor_repeatability/feedback_sensor_repeatability.py",
+  "state": "completed",
+  "pid": 6726,
+  "identity": "2267506",
+  "result_sha256": "2a9fd24edab3760a38e2114f8506935f5041bf5b0741509e03850672f9176242",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T05:35:20+00:00"
+}

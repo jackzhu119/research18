@@ -1,0 +1,1 @@
+Retrieve or check all cited deposits via python fetch_public.py MIRROR, then verify statistics by python verify_sensor.py ../run MIRROR. The original experiment is python feedback_sensor_repeatability.py MIRROR EMPTY_OUTPUT. Python 3.11+, numpy, scipy, igor2, httpx and lxml. Each deposition retains its own license. The run records its own wall time.

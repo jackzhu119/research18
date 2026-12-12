@@ -1,0 +1,3 @@
+# What the parity check cannot establish
+
+Write F,R for the demeaned sensor rows at two opposing locations after an alignment rule. Then mean(F²+R²)/2 equals mean(((F+R)/2)²)+mean((F−R)²)/4. A shift changes the boundary energies as well as the phase. Report both sides. This identity controls bookkeeping, not a proof of accuracy. If X is the true profile and sensors measure X(x−s), a co-registered controller X(x) yields a +s relative peak. The same peak arises for sensors X(x) and controllers X(x+s). Only in the first example is +s the correct positional adjustment of the sensor. A common delay is unobservable in a single direction. Even bidirectional alignment may absorb creep, fast direction interaction, or genuine inter-line differences.
