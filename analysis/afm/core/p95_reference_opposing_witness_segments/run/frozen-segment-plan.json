@@ -1,0 +1,650 @@
+{
+  "common": [
+    {
+      "track": 0,
+      "endpoints": [
+        "R89_anchor",
+        "round-127/independent_bisection-18-support-track-0.json"
+      ]
+    },
+    {
+      "track": 0,
+      "endpoints": [
+        "R89_anchor",
+        "round-127/complementary_gates-19-support-track-0.json"
+      ]
+    },
+    {
+      "track": 0,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-01.json"
+      ]
+    },
+    {
+      "track": 0,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-05.json"
+      ]
+    },
+    {
+      "track": 0,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-07.json"
+      ]
+    },
+    {
+      "track": 0,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-09.json"
+      ]
+    },
+    {
+      "track": 0,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-11.json"
+      ]
+    },
+    {
+      "track": 1,
+      "endpoints": [
+        "R89_anchor",
+        "round-127/independent_bisection-18-support-track-1.json"
+      ]
+    },
+    {
+      "track": 1,
+      "endpoints": [
+        "R89_anchor",
+        "round-127/complementary_gates-19-support-track-1.json"
+      ]
+    },
+    {
+      "track": 1,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-12.json"
+      ]
+    },
+    {
+      "track": 1,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-10.json"
+      ]
+    },
+    {
+      "track": 1,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-06.json"
+      ]
+    },
+    {
+      "track": 1,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-04.json"
+      ]
+    },
+    {
+      "track": 1,
+      "endpoints": [
+        "R89_anchor",
+        "round-126/shared-support-02.json"
+      ]
+    }
+  ],
+  "matched": [
+    {
+      "track": 0,
+      "match": 1,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-127/independent_bisection-18-support-track-0.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "reverse:round-126/shared-support-11.json"
+      ],
+      "opposite_strict_rows": 5
+    },
+    {
+      "track": 0,
+      "match": 2,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-127/independent_bisection-18-support-track-0.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "reverse:round-126/shared-support-07.json"
+      ],
+      "opposite_strict_rows": 5
+    },
+    {
+      "track": 0,
+      "match": 3,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-127/independent_bisection-18-support-track-0.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "reverse:round-126/shared-support-05.json"
+      ],
+      "opposite_strict_rows": 5
+    },
+    {
+      "track": 0,
+      "match": 4,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-127/complementary_gates-19-support-track-0.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "reverse:round-126/shared-support-11.json"
+      ],
+      "opposite_strict_rows": 4
+    },
+    {
+      "track": 0,
+      "match": 5,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-127/complementary_gates-19-support-track-0.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "reverse:round-126/shared-support-07.json"
+      ],
+      "opposite_strict_rows": 4
+    },
+    {
+      "track": 0,
+      "match": 6,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-127/complementary_gates-19-support-track-0.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "reverse:round-126/shared-support-01.json"
+      ],
+      "opposite_strict_rows": 4
+    },
+    {
+      "track": 0,
+      "match": 7,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-01.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "reverse:round-126/shared-support-09.json"
+      ],
+      "opposite_strict_rows": 3
+    },
+    {
+      "track": 0,
+      "match": 8,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-01.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "reverse:round-126/shared-support-05.json"
+      ],
+      "opposite_strict_rows": 3
+    },
+    {
+      "track": 0,
+      "match": 9,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-01.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "reverse:round-127/complementary_gates-19-support-track-0.json"
+      ],
+      "opposite_strict_rows": 2
+    },
+    {
+      "track": 0,
+      "match": 10,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-05.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "reverse:round-126/shared-support-09.json"
+      ],
+      "opposite_strict_rows": 2
+    },
+    {
+      "track": 0,
+      "match": 11,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-05.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "reverse:round-126/shared-support-01.json"
+      ],
+      "opposite_strict_rows": 2
+    },
+    {
+      "track": 0,
+      "match": 12,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-05.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "round-126/shared-support-01.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 13,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-07.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "round-126/shared-support-05.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 14,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-07.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "round-126/shared-support-07.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 15,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-07.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "round-126/shared-support-09.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 16,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-09.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "round-126/shared-support-01.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 17,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-09.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "round-126/shared-support-05.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 18,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-09.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "round-126/shared-support-07.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 19,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-11.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-0.json",
+        "round-126/shared-support-09.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 20,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-11.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "round-127/complementary_gates-19-support-track-0.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 0,
+      "match": 21,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-11.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-0.json",
+        "round-126/shared-support-11.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 1,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-127/independent_bisection-18-support-track-1.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "reverse:round-126/shared-support-12.json"
+      ],
+      "opposite_strict_rows": 3
+    },
+    {
+      "track": 1,
+      "match": 2,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-127/independent_bisection-18-support-track-1.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "reverse:round-126/shared-support-06.json"
+      ],
+      "opposite_strict_rows": 2
+    },
+    {
+      "track": 1,
+      "match": 3,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-127/independent_bisection-18-support-track-1.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "reverse:round-126/shared-support-06.json"
+      ],
+      "opposite_strict_rows": 2
+    },
+    {
+      "track": 1,
+      "match": 4,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-127/complementary_gates-19-support-track-1.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "reverse:round-126/shared-support-12.json"
+      ],
+      "opposite_strict_rows": 2
+    },
+    {
+      "track": 1,
+      "match": 5,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-127/complementary_gates-19-support-track-1.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "round-126/shared-support-06.json"
+      ],
+      "opposite_strict_rows": 1
+    },
+    {
+      "track": 1,
+      "match": 6,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-127/complementary_gates-19-support-track-1.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "round-126/shared-support-04.json"
+      ],
+      "opposite_strict_rows": 1
+    },
+    {
+      "track": 1,
+      "match": 7,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-12.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "reverse:round-126/shared-support-04.json"
+      ],
+      "opposite_strict_rows": 1
+    },
+    {
+      "track": 1,
+      "match": 8,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-12.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "reverse:round-126/shared-support-04.json"
+      ],
+      "opposite_strict_rows": 1
+    },
+    {
+      "track": 1,
+      "match": 9,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-12.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "reverse:round-126/shared-support-10.json"
+      ],
+      "opposite_strict_rows": 1
+    },
+    {
+      "track": 1,
+      "match": 10,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-10.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "reverse:round-126/shared-support-10.json"
+      ],
+      "opposite_strict_rows": 1
+    },
+    {
+      "track": 1,
+      "match": 11,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-10.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "reverse:round-127/complementary_gates-19-support-track-1.json"
+      ],
+      "opposite_strict_rows": 1
+    },
+    {
+      "track": 1,
+      "match": 12,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-10.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "round-126/shared-support-12.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 13,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-06.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "round-126/shared-support-12.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 14,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-06.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "round-127/complementary_gates-19-support-track-1.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 15,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-06.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "round-126/shared-support-10.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 16,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-04.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "round-126/shared-support-10.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 17,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-04.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "round-126/shared-support-06.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 18,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-04.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "round-126/shared-support-04.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 19,
+      "signed_anchors": [
+        "R90_anchor",
+        "round-126/shared-support-02.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "round-126/shared-support-02.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 20,
+      "signed_anchors": [
+        "reverse:R89_anchor",
+        "round-126/shared-support-02.json"
+      ],
+      "error_segments": [
+        "round-127/complementary_gates-19-support-track-1.json",
+        "round-126/shared-support-02.json"
+      ],
+      "opposite_strict_rows": 0
+    },
+    {
+      "track": 1,
+      "match": 21,
+      "signed_anchors": [
+        "reverse:R90_anchor",
+        "round-126/shared-support-02.json"
+      ],
+      "error_segments": [
+        "round-127/independent_bisection-18-support-track-1.json",
+        "reverse:round-126/shared-support-02.json"
+      ],
+      "opposite_strict_rows": 0
+    }
+  ]
+}

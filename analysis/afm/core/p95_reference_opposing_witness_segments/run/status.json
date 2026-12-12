@@ -1,0 +1,11 @@
+{
+  "round": "round-128",
+  "started_at_utc": "2026-12-12T02:17:50+00:00",
+  "program": "/workspace/afm-research/core/p95_reference_opposing_witness_segments/p95_reference_opposing_witness_segments.py",
+  "state": "completed",
+  "pid": 2360,
+  "identity": "1082656",
+  "result_sha256": "9d14935fe26ea831e6d3162598a9fbd6d980adac5a073bf01ab6dcaccde10e38",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-12T02:18:02+00:00"
+}
