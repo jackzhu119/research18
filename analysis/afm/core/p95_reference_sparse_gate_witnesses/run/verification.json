@@ -1,0 +1,67 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "03f3642e462b61f7fa234501403ff4dc2f67ab0d656bfefc03f60f7556a4501c",
+  "source_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "verification_implementation_sha256": "e92dfa3c5406505d1ddcf5138cdaffc098c946438e76299de31f257499833973",
+  "proof_files_sha256": {
+    "original-allocation-ledger.json": "a28634d73c782aabb2bb9a135fcfb6302a0d7a04425fb493157ee5c814689c56",
+    "shared-seed.json": "a7fc0cb4a2be1f073b3ed374193f7d8f7b8f1733cfc91b1d6e58b186a8946005",
+    "initial-gate.json": "41061a6a659c031a7eb8ddeceb9d9cf9af814f3275e2db8508d6d3c9c9f8f508",
+    "maximum_support-allocation-ledger.json": "2b28198e0dfd956292fc8befde2d66653a8b8ee3b628b7f22525c61dbf1f88f6",
+    "sparse_counterexample-allocation-ledger.json": "2b28198e0dfd956292fc8befde2d66653a8b8ee3b628b7f22525c61dbf1f88f6",
+    "combined-allocation-ledger.json": "2b28198e0dfd956292fc8befde2d66653a8b8ee3b628b7f22525c61dbf1f88f6",
+    "verified-count-frontier.json": "29af70e653100ff84b3bda007598f42e30e4e6d5397b949551ff8cf224e94488"
+  },
+  "proof_artifacts": 7,
+  "input_artifacts": 683,
+  "original_allocations_replayed": 480,
+  "cases_by_count": [
+    92,
+    94,
+    96,
+    98,
+    100
+  ],
+  "unresolved_by_count": [
+    0,
+    16,
+    21,
+    26,
+    29
+  ],
+  "shared_line_points": 6,
+  "updated_masks": 4,
+  "bank_size": 1592,
+  "reused_rows": 152,
+  "reused_positions": 51,
+  "coverage_decisions": 1,
+  "branch_nodes": 588,
+  "active_cuts": 94,
+  "count_interval": [
+    46,
+    50
+  ],
+  "upper_45_nm": 54.10992656708431,
+  "gap_nm": 0.009816531629650647,
+  "gate": 0.0003150728926308533,
+  "track1_min_floor": 0.0003157121481647,
+  "strict_sum": 0.000472208337961651,
+  "cap": 0.0004715690824278043,
+  "new_support_LPs": 0,
+  "unexercised_efficiency_comparison": true,
+  "program_sha256": "9dda829d0e18fd2708d1ed4a2ec1a6cbb1de9dbf2b4c72c2a1861c0e773508b9",
+  "protocol_sha256": "a4574b52193b92627ed176e3ee6c85c2445d963e1bc42918d95dbf1c26e26b27",
+  "theory_sha256": "9b1a097b730760a385f0d9639512800c1f3f50a965002031c7dd9b612ed1416a",
+  "checkpoint_sha256": "ad7889f96990a87b03cee0e76acb9d55928f44497ab1ae090b02cc260b167223",
+  "wall_seconds": 8.94989581199843,
+  "registered_R39_acquisitions": 18,
+  "prior_R55_replays": 4,
+  "prior_R55_replay_ids": [
+    "map_0261",
+    "map_0285",
+    "map_0363",
+    "map_0387"
+  ],
+  "new_real_acquisitions": 0,
+  "raw_rasters_rescored": 0
+}

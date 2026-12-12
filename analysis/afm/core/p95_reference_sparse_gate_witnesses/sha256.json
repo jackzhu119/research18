@@ -1,0 +1,25 @@
+{
+  "result_sha256": "03f3642e462b61f7fa234501403ff4dc2f67ab0d656bfefc03f60f7556a4501c",
+  "original_raw_archive_sha256": "0059afb1bb9c61377918903fe5847ce3f4cccf4cfead521de56ad3235899ff88",
+  "files": {
+    "code/p95_reference_sparse_gate_witnesses.py": "9dda829d0e18fd2708d1ed4a2ec1a6cbb1de9dbf2b4c72c2a1861c0e773508b9",
+    "code/theory.md": "9b1a097b730760a385f0d9639512800c1f3f50a965002031c7dd9b612ed1416a",
+    "code/verify_reference_sparse_gate_witnesses.py": "e92dfa3c5406505d1ddcf5138cdaffc098c946438e76299de31f257499833973",
+    "run/checkpoint.json": "ad7889f96990a87b03cee0e76acb9d55928f44497ab1ae090b02cc260b167223",
+    "run/combined-allocation-ledger.json": "2b28198e0dfd956292fc8befde2d66653a8b8ee3b628b7f22525c61dbf1f88f6",
+    "run/exposure.json": "4eb462352c710b4b04234d3fd978d06af5291b1cd2c729f7f46195d8c92e03fa",
+    "run/initial-gate.json": "41061a6a659c031a7eb8ddeceb9d9cf9af814f3275e2db8508d6d3c9c9f8f508",
+    "run/job.json": "863d9dba20585e0dc470e6f2388bb66a88f4f7d781109882225f780e3c58c7fc",
+    "run/maximum_support-allocation-ledger.json": "2b28198e0dfd956292fc8befde2d66653a8b8ee3b628b7f22525c61dbf1f88f6",
+    "run/original-allocation-ledger.json": "a28634d73c782aabb2bb9a135fcfb6302a0d7a04425fb493157ee5c814689c56",
+    "run/protocol.md": "a4574b52193b92627ed176e3ee6c85c2445d963e1bc42918d95dbf1c26e26b27",
+    "run/results.json": "03f3642e462b61f7fa234501403ff4dc2f67ab0d656bfefc03f60f7556a4501c",
+    "run/review.md": "a11b443fd907c735844bd6458ea66d79d75f7314709bde7e51023d011ecb9185",
+    "run/run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run/shared-seed.json": "a7fc0cb4a2be1f073b3ed374193f7d8f7b8f1733cfc91b1d6e58b186a8946005",
+    "run/sparse_counterexample-allocation-ledger.json": "2b28198e0dfd956292fc8befde2d66653a8b8ee3b628b7f22525c61dbf1f88f6",
+    "run/status.json": "43711f99e00d9f99d06106b6a4b862455a16d4d96d8fd50ef048604b156a2b63",
+    "run/verification.json": "9ac4fbf406beb434271c3b7ebe9ac31d31218011ab9868e53bd247c3e53dd79e",
+    "run/verified-count-frontier.json": "29af70e653100ff84b3bda007598f42e30e4e6d5397b949551ff8cf224e94488"
+  }
+}
