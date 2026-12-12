@@ -1,0 +1,43 @@
+{
+  "verification_status": "completed",
+  "result_sha256": "97a0da4b40bf724f35ad8a0c28fe1bd8516673616e37aaa92273b7da75203242",
+  "verification_implementation_sha256": "41d40587d9634dc9330001865201cdac59ba57b57d85443df5b3153dba3ac4f2",
+  "proof_files_sha256": {
+    "checkpoint.json": "1d9054c325e5de075a53d12ad22300a6bd9b1c0bae78df663207d87476fd9282",
+    "folds.csv": "79186d6de9d82f7d3922387a98b2ccda2ffbeefbc80e32caf3bdda29cd668dc2",
+    "history.csv": "1c60e2e61e935901583b59b24edae9ba79184f4fd88452a378ef68e672ae5b57",
+    "scans.csv": "992ebbf596d2af5b4c94f9ff59318a8dc304183f07d5fdeaeec55a05bdd605c0",
+    "units.csv": "633b729abbd7ebcdbb8008054fb68ecf38f257c3b741e6f92568cf0e28f583c8"
+  },
+  "replayed_folds": 676,
+  "recomputed_outputs": 5408,
+  "sample_mode_endpoints": 5,
+  "primary_supported": true,
+  "scan_counters": {
+    "original": 109,
+    "external": 36,
+    "external_win": 35
+  },
+  "scan_control_exceptions": [
+    "map_0645",
+    "map_0699",
+    "32137"
+  ],
+  "prior_attempt_files": {
+    "history.py": "7f6c263aafeeb9d199f6bbe044b00a904347fa49ec557d53801c789727d09f0b",
+    "status.json": "897aa607bb8231a3bc50526ac91b3b9fca5732cc1e9bfa9971ade84aad749bdf",
+    "theory.md": "8ca2427268bb1b8fbdfde91c13d30b38748e31062d7bcc6951e6064123f34325",
+    "feedback_transfer.py": "cc8439807372e2449fedbe426eacb2b70e978a0a9d96f27e9d63931708f1fc0b",
+    "job.json": "9541d73273e5552a6c9e35e366664e96a728175a03e273d726358df1bc768678",
+    "checkpoint.json": "d9fe1baed862dbac3e24da2a98b6c7d53ffc1355303d74c5e624d73a07c55e18",
+    "public_index.json": "6d669c4653ff0a370f2c795f94b19bfd223586703ab48ba685a94d6d27987fe6",
+    "history.csv": "1c60e2e61e935901583b59b24edae9ba79184f4fd88452a378ef68e672ae5b57",
+    "sources.py": "e0cdb8da4ea1d1dd168cc8e628e090fdfbd1f9550a5d81e4ec7c9f889cde6810",
+    "worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protocol.md": "be831f5bc1e5667f519d1100e891dc2f620a1fc7b106a9bc2523e5adb346fc7f",
+    "run.log": "7e6544f2aa4ca9de65458a1fa1101fc4b5b147a5328a7987937dad1aca350ac9"
+  },
+  "historical_receipts": 126,
+  "historical_program_pins": 80,
+  "new_real_acquisitions": 0
+}

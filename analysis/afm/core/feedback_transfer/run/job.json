@@ -1,0 +1,10 @@
+{
+  "round": "round-130",
+  "program": "/workspace/afm-research/core/feedback_transfer/feedback_transfer.py",
+  "args": [
+    "/workspace/research18/data/raw/dzt-liquxian.zip",
+    "/workspace/scratch/afm-pilot.AqQHhy/prepared-v2/manifest.json",
+    "/workspace/scratch/afm-generalization/stored"
+  ],
+  "launch_mark_utc": "2026-12-12T04:51:19+00:00"
+}

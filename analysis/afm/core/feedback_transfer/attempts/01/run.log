@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/afm-research/core/feedback_transfer/feedback_transfer.py", line 126, in <module>
+    else:run(*map(Path,sys.argv[1:]))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/afm-research/core/feedback_transfer/feedback_transfer.py", line 106, in run
+    for ix,(info,e,Y) in enumerate(itertools.chain(original_records(z,prep,old),public_records(folder,'external_development')),1):
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/afm-research/core/feedback_transfer/sources.py", line 68, in public_records
+    day,mode,rate,width,unit,dup,e,Y=(load_nid if row['vendor']=='drive' else load_ibw)(raw)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/afm-research/core/feedback_transfer/sources.py", line 58, in load_ibw
+    assert b['version']==5 and v['wData'].shape==(1024,1024,6)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
