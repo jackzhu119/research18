@@ -1,0 +1,17 @@
+{
+  "phase": "complete",
+  "sha256": {
+    "design.json": "30ff2f72ed8ba1dca36e9859a0788a259fa66f9882517b059acb0daa956310f2",
+    "protocol.md": "c5b8e57b1222decad9cb46e9c18bd340aec095b4f1cdcb8edf84b500cc3f8cc4",
+    "theory.md": "c424b520991bcd1dc68c17ee4fbf091426f6797416af5504c45409391b17455c",
+    "frozen.json": "dded83a3f5bad2cc8af108c2ca8bcf9c0e6eea3bd5735476b0f328851d3c1a3e",
+    "data_citations.csv": "5fcd434a6d84c913d4950d2898e7c32d5e11264a1f47aca39786d104e9730e47",
+    "exposure.json": "cc75d1325783ab6629f7aeeecdb763cace2a31d375d6f7e0eaa472fc9c3999ce",
+    "unpaired.json": "0c607661dd88993bdd068f967f8275e2a6f6e3fcd3986bf5c1248c9246f7ebd9",
+    "designs.csv": "680375cfe202ed4efc883d1ffce74d83c490dc672a3294db16d6da1fc3dcc645",
+    "worlds.csv": "0531923788fe2be0e9c97b7fb0701a77653357c065abdbf8fe1e3e97d1ce3507",
+    "nine.csv": "8eaf0e5f95a6a4488591ad1249c265296e3ad63fc672cdbe6b44ba6d3d0faee4",
+    "fits.csv": "663766be686d18aa724eb7da3ed51c946bf18e9d3ae8d77aaf26f70307c79409",
+    "directions.csv": "eb7c736a78e5877945dbec8ae09f38cd9992652913fe507d3f605682c4dd5c3a"
+  }
+}

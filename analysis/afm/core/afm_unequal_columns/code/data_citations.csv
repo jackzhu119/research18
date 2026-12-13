@@ -1,0 +1,6 @@
+doi,authors,year,work,role
+10.1038/s41598-020-72171-8,"Nečas, Valtr and Klapetek",2020,How levelling and scan line corrections ruin roughness measurement and how to prevent it,AFM levelling bias
+10.1137/0712053,Rivlin,1975,Optimally Stable Lagrangian Numerical Differentiation,stable differentiation
+10.1007/BF01395972,"Micchelli, Rivlin and Winograd",1976,The optimal recovery of smooth functions,minimax recovery
+10.1016/S0898-1221(03)80021-4,Bozzini and Rossini,2003,Numerical differentiation of 2D functions from noisy data,noisy 2D derivatives
+10.1137/1118101,Vallender,1974,Calculation of the Wasserstein Distance Between Probability Distributions on the Line,one dimensional transport via CDFs

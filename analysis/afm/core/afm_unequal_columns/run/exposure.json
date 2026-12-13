@@ -1,0 +1,12 @@
+{
+  "public_only": true,
+  "physical_validation": false,
+  "physical_measurements": 0,
+  "independent_specimens": 0,
+  "independent_instruments": 0,
+  "independent_laboratories": 0,
+  "old_scans_rescored": 0,
+  "unit": "2/9",
+  "evidence": "Analytic grids and two-world counterexamples only. R143 to R147 theory exposed. No private inputs.",
+  "limits": "Known registered coordinates and row masks. Labels are deterministic tests and do not count as independent samples."
+}

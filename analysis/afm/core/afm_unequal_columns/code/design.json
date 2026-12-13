@@ -1,0 +1,115 @@
+{
+  "round": 148,
+  "previous_result_sha256": "df933801b49f08380555853754581d66f1f5ea1c57d7af50967a66a2c1f8b27a",
+  "previous_verification_sha256": "28fcc3971f4e0e352fae586f37c63d14fb3cb94529a85bda77e8b8eecc5c308f",
+  "model": "R147 known deterministic three-row geometry. Common endpoints, known unequal available interior columns.",
+  "geometry": {
+    "m": "3/4",
+    "X": 1,
+    "L": "5/4",
+    "epsilon": "1/16"
+  },
+  "core": {
+    "a_and_b": [
+      0,
+      "1/4",
+      "2/3"
+    ],
+    "u": [
+      0,
+      1
+    ],
+    "T": [
+      0,
+      1
+    ]
+  },
+  "extra_columns": [
+    {
+      "id": "central_lower",
+      "a": "1/2",
+      "b": "1/4",
+      "u": 1,
+      "row": "axis",
+      "z": "-3/4"
+    },
+    {
+      "id": "edge_upper",
+      "a": "1/2",
+      "b": "1/4",
+      "u": "1/2",
+      "row": "edge",
+      "z": "3/5"
+    },
+    {
+      "id": "central_upper",
+      "a": "1/4",
+      "b": "1/2",
+      "u": 1,
+      "row": "axis",
+      "z": "-3/5"
+    },
+    {
+      "id": "edge_lower",
+      "a": "1/4",
+      "b": "1/2",
+      "u": 1,
+      "row": "edge",
+      "z": "3/4"
+    },
+    {
+      "id": "bridge4",
+      "a": 0,
+      "b": "1/4",
+      "u": 1,
+      "row": "axis",
+      "z": "1/4"
+    },
+    {
+      "id": "bridge32",
+      "a": 0,
+      "b": "1/32",
+      "u": 0,
+      "row": "axis",
+      "z": "-1/32"
+    }
+  ],
+  "extra_T": [
+    "1",
+    "boundary/2",
+    "boundary",
+    "2*boundary"
+  ],
+  "near_zero": {
+    "power": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "u": 1,
+    "T": "h^-2",
+    "roles": [
+      "axis",
+      "edge"
+    ]
+  },
+  "unpaired_control": {
+    "a": "1/2",
+    "b": 0,
+    "u": 1,
+    "T": 1,
+    "omit_axis": "-1/2"
+  },
+  "label_counts": {
+    "core": 36,
+    "extra": 24,
+    "near_zero": 8,
+    "main": 68,
+    "unpaired": 1
+  },
+  "kernel_bisections": 88,
+  "max_dyadic_steps": 48,
+  "time_limit_seconds": 120,
+  "physical_validation": false
+}
