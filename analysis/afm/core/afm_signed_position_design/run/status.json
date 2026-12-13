@@ -1,0 +1,11 @@
+{
+  "round": "round-150",
+  "started_at_utc": "2026-12-13T07:59:54+00:00",
+  "program": "code/signed_position.py",
+  "state": "completed",
+  "pid": 21194,
+  "identity": "11775081",
+  "result_sha256": "f2408e0486ee659f94a145f288825ef35da0461699dac93ada1ebcb4781fbfb0",
+  "return_code": 0,
+  "ended_at_utc": "2026-12-13T07:59:55+00:00"
+}

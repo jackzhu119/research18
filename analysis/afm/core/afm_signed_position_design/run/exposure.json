@@ -1,0 +1,19 @@
+{
+ "public_only": true,
+ "previous_hashes": {
+  "result": "fe0067756d38966a9843e616cf6a5bc01583fad6a190d77243e3fd4b4cc39a54",
+  "verification": "e213e1a365a834853a666eee1df1d7bbab000b7a4b30cb2ae6ffd512fdd536a0",
+  "theory": "ba267f906ae8a0eb3794466d2b317304d9bebb0584dcda845880165c9ae33219"
+ },
+ "source": "Verified conditional theorem R149. Exact analytic controls only.",
+ "physical_measurements": 0,
+ "independent_specimens": 0,
+ "independent_instruments": 0,
+ "independent_laboratories": 0,
+ "independent_calibration": false,
+ "physical_validation": false,
+ "prior_scans_rescored": 0,
+ "raw_inputs": 0,
+ "technical_repetitions": 0,
+ "unit": "2/9"
+}

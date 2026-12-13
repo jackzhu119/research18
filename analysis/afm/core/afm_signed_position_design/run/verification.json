@@ -1,0 +1,304 @@
+{
+  "round": 150,
+  "verification_status": "completed",
+  "result_sha256": "f2408e0486ee659f94a145f288825ef35da0461699dac93ada1ebcb4781fbfb0",
+  "audit_sha256": "3b11d404f7751d979a8841401658a95f6b00c85b73aea9e97a92a19fbc44fd9f",
+  "proof_files_sha256": {
+    "frozen.json": "0454a41e2b279e72592326cc8e277a293ecade152f51ef205c3f004237ffb751",
+    "protocol.md": "9f4a5979c226ee6ab9aa16588402da08a55474b7aa69e7d3a23bcfea221beb24",
+    "theory.md": "20a04983d7230a040ef0673f5bc6bf6ec6b7a5f73f4b412769617e0f117fec7f",
+    "design.json": "371b020d7ee4483d1d4d224948f63bd0a830018283d392579f7d6819d0855b0d",
+    "data_citations.csv": "fdd72545a79c762d0a42fc8f59e89a55b8a2cfca864e6fae69c324e432fac198",
+    "replay.md": "fdefcf92f0adb4193b0e8c136d5be99af2a5791e2bfbb1022c27fefc7e3ae736",
+    "exposure.json": "71825c5ed28a0ce0103fcd86ed57c62be61181c726e3b3089d5adbc035af3661",
+    "linear.json": "fb83623c5ab5b6dee7aad884f41bfeb3a4e601091f1b01b23c67a604f08a2f0f",
+    "magnitude.json": "50661a7a6b8fac74e9643c464d73df615378958d9f17d0795a67c6cce7bf7f6a",
+    "quadratic_contact.json": "accee4bccb4d4684537cc7b3e4654c0b8d58b5d6389b9439eebbdd15de917aba",
+    "cubic_contact.json": "3270c40605069d3038a741dee985691658e47016e98497046cf2af7b64a44bda",
+    "reversed_cubic.json": "ad96d71b8997ea9f1ce1ab29de526a48c2a95e48b487242b42c8ae1f558d5a08",
+    "flat.json": "808060982e79b25692ca8df5d33ff818430ba45b248fd0975b6359cd9e1e6dcb",
+    "unsafe_merge.json": "d9b7b6db0d0506afdfa3cc033355d112f6a8a741ec6c4891537a246a80b600b2",
+    "interior_peak.json": "a5cb893bba9a415794a406fc16e115111734ddd6221db9edf10c034f3b82db48",
+    "checkpoint.json": "d5e679264f02413e4cf8109ac3bce6027987cec164c79945c0c416392e37f85d"
+  },
+  "counts": {
+    "pair_costs": 360,
+    "signed_partitions": 169176,
+    "positive_partitions": 416,
+    "budget_labels": 72,
+    "strict_vs_magnitude": 47,
+    "strict_vs_uniform": 38,
+    "strict_vs_contiguous": 3,
+    "thresholds": 64,
+    "continuum_exact": 35,
+    "continuum": 40,
+    "models": 8,
+    "off_grid": 1
+  },
+  "extras": {
+    "corners": 1444,
+    "strict_vs_separate": 10,
+    "inverse_brackets": 2336,
+    "single_counts_exact": 40
+  },
+  "records": [
+    {
+      "name": "linear",
+      "order": 1,
+      "strict": {
+        "magnitude": 8,
+        "contiguous": 0,
+        "uniform": 6,
+        "separate": 1
+      },
+      "counts": [
+        [
+          5,
+          5
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          160,
+          160
+        ]
+      ]
+    },
+    {
+      "name": "magnitude",
+      "order": 1,
+      "strict": {
+        "magnitude": 0,
+        "contiguous": 1,
+        "uniform": 7,
+        "separate": 2
+      },
+      "counts": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          80,
+          80
+        ]
+      ]
+    },
+    {
+      "name": "quadratic_contact",
+      "order": 2,
+      "strict": {
+        "magnitude": 8,
+        "contiguous": 0,
+        "uniform": 6,
+        "separate": 1
+      },
+      "counts": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "cubic_contact",
+      "order": 3,
+      "strict": {
+        "magnitude": 8,
+        "contiguous": 0,
+        "uniform": 6,
+        "separate": 1
+      },
+      "counts": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "reversed_cubic",
+      "order": 0,
+      "strict": {
+        "magnitude": 8,
+        "contiguous": 0,
+        "uniform": 0,
+        "separate": 0
+      },
+      "counts": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "flat",
+      "order": 0,
+      "strict": {
+        "magnitude": 0,
+        "contiguous": 0,
+        "uniform": 0,
+        "separate": 0
+      },
+      "counts": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "unsafe_merge",
+      "order": 1,
+      "strict": {
+        "magnitude": 7,
+        "contiguous": 2,
+        "uniform": 7,
+        "separate": 4
+      },
+      "counts": [
+        [
+          4,
+          6
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          65,
+          66
+        ],
+        [
+          136,
+          138
+        ],
+        [
+          278,
+          280
+        ]
+      ]
+    },
+    {
+      "name": "interior_peak",
+      "order": 1,
+      "strict": {
+        "magnitude": 8,
+        "contiguous": 0,
+        "uniform": 6,
+        "separate": 1
+      },
+      "counts": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          70,
+          70
+        ]
+      ]
+    }
+  ],
+  "method": "Raw interpolants, independent signed and nonnegative subset programs, exact real roots and inverse checks.",
+  "scope": "Conditional deterministic bounds. No new sample or physical validation."
+}

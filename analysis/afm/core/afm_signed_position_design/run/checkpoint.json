@@ -1,0 +1,34 @@
+{
+ "phase": "complete",
+ "counts": {
+  "strict_vs_contiguous": 3,
+  "strict_vs_magnitude": 47,
+  "strict_vs_uniform": 38,
+  "budget_labels": 72,
+  "signed_partitions": 169176,
+  "positive_partitions": 416,
+  "pair_costs": 360,
+  "thresholds": 64,
+  "continuum_exact": 35,
+  "continuum": 40,
+  "models": 8,
+  "off_grid": 1
+ },
+ "files": {
+  "frozen.json": "0454a41e2b279e72592326cc8e277a293ecade152f51ef205c3f004237ffb751",
+  "protocol.md": "9f4a5979c226ee6ab9aa16588402da08a55474b7aa69e7d3a23bcfea221beb24",
+  "theory.md": "20a04983d7230a040ef0673f5bc6bf6ec6b7a5f73f4b412769617e0f117fec7f",
+  "design.json": "371b020d7ee4483d1d4d224948f63bd0a830018283d392579f7d6819d0855b0d",
+  "data_citations.csv": "fdd72545a79c762d0a42fc8f59e89a55b8a2cfca864e6fae69c324e432fac198",
+  "replay.md": "fdefcf92f0adb4193b0e8c136d5be99af2a5791e2bfbb1022c27fefc7e3ae736",
+  "exposure.json": "71825c5ed28a0ce0103fcd86ed57c62be61181c726e3b3089d5adbc035af3661",
+  "linear.json": "fb83623c5ab5b6dee7aad884f41bfeb3a4e601091f1b01b23c67a604f08a2f0f",
+  "magnitude.json": "50661a7a6b8fac74e9643c464d73df615378958d9f17d0795a67c6cce7bf7f6a",
+  "quadratic_contact.json": "accee4bccb4d4684537cc7b3e4654c0b8d58b5d6389b9439eebbdd15de917aba",
+  "cubic_contact.json": "3270c40605069d3038a741dee985691658e47016e98497046cf2af7b64a44bda",
+  "reversed_cubic.json": "ad96d71b8997ea9f1ce1ab29de526a48c2a95e48b487242b42c8ae1f558d5a08",
+  "flat.json": "808060982e79b25692ca8df5d33ff818430ba45b248fd0975b6359cd9e1e6dcb",
+  "unsafe_merge.json": "d9b7b6db0d0506afdfa3cc033355d112f6a8a741ec6c4891537a246a80b600b2",
+  "interior_peak.json": "a5cb893bba9a415794a406fc16e115111734ddd6221db9edf10c034f3b82db48"
+ }
+}

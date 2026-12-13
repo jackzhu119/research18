@@ -1,0 +1,25 @@
+{
+  "round":150,
+  "previous_result_sha256":"fe0067756d38966a9843e616cf6a5bc01583fad6a190d77243e3fd4b4cc39a54",
+  "previous_verification_sha256":"e213e1a365a834853a666eee1df1d7bbab000b7a4b30cb2ae6ffd512fdd536a0",
+  "previous_theory_sha256":"ba267f906ae8a0eb3794466d2b317304d9bebb0584dcda845880165c9ae33219",
+  "rho":"1/2",
+  "geometry":{"m":"3/4","X":1,"L":"5/4","epsilon":"1/16"},
+  "fields":["name","u","T","V","H","D","order_if_divergent_else_zero","Q_peak","L_nondecreasing"],
+  "models":[
+    ["linear", "1/2","1/4","1/2",2,2,1,0,true],
+    ["magnitude",0,0,0,2,0,1,0,false],
+    ["quadratic_contact",0,0,0,"1/2","2/5",2,0,true],
+    ["cubic_contact",0,"1/4","1/4","3/16","7/8",3,0,true],
+    ["reversed_cubic",1,"1/4","1/4","45/16","1/8",0,"1/2",true],
+    ["flat",0,0,0,1,0,0,"1/2",true],
+    ["unsafe_merge",0,0,0,3,"1/4",1,0,false],
+    ["interior_peak",0,"1/4","1/4",1,"225/544",1,"1/4",true]
+  ],
+  "special_control":{"model":"unsafe_merge","lambda":"19/8","smaller":"-1/16","larger":"1/2"},
+  "grid":{"steps_per_side":4,"budgets":[1,2,3,4,5,6,7,8,9],"partitions":21147,"one_side_partitions":52},
+  "excess_binary_exponents":[4,12,32,64,128],
+  "guard_bits":48,
+  "max_intervals":1024,
+  "wall_seconds":120
+}
