@@ -1,0 +1,33 @@
+{
+  "result_sha256": "df933801b49f08380555853754581d66f1f5ea1c57d7af50967a66a2c1f8b27a",
+  "source_type": "analytic, no raw input",
+  "portable_worker_paths": true,
+  "files": {
+    "code/audit_transition.py": "2d3117263dd6e75d1fae649e886969197fa825029cd4dde0e9f1b5bec25ffc25",
+    "code/axial_transition.py": "d258bf066a3031df1661f86f4c1b04efc39ca42f9259fb5a87a5953d05425233",
+    "code/data_citations.csv": "5fcd434a6d84c913d4950d2898e7c32d5e11264a1f47aca39786d104e9730e47",
+    "code/design.json": "f6139e721919d51f133f98217226c98794bcea269720d62c7fe8f5beff09edff",
+    "code/frozen.json": "24e221cf531158fef387be2132f453d169b634bdcd50ec309498a7c43441dff2",
+    "code/protocol.md": "b5f5d0fa0f047c2c3f2c45fff40518bceb04e39f97d78ac60f1344c1e68a7d5b",
+    "code/replay.md": "cca078ea97dad0f4f4fae15694b6380c3e15c7cb26a0882486231763a4bc4ba3",
+    "code/theory.md": "8a3c3bb0e09cbb7dc94c1f901cab9b82333f44079b671b1c8f2f59829e68ad7b",
+    "run/cases.csv": "f0240983991aae9eee9f7f7e2b634ddf9a116505f72139e9aa44aa23540e9930",
+    "run/checkpoint.json": "b2ea362249ba3ca154defd4eb4436a107b8959ca2688b27c0736589aa20027ae",
+    "run/data_citations.csv": "5fcd434a6d84c913d4950d2898e7c32d5e11264a1f47aca39786d104e9730e47",
+    "run/design.json": "f6139e721919d51f133f98217226c98794bcea269720d62c7fe8f5beff09edff",
+    "run/exposure.json": "c12d375291d74a5da4c476f970442ec7a2e88f0db44b80c8834a85d1801d91d3",
+    "run/frozen.json": "24e221cf531158fef387be2132f453d169b634bdcd50ec309498a7c43441dff2",
+    "run/job.json": "b48e938b8aac66e9fea327dfc5241b5982d08931b8a0c65aafbd210dc839cc2d",
+    "run/limit.csv": "2ca6242c7f4f50e2e0c6d24c787a3b132be46f73ad54f97db3c6e04182fc97f6",
+    "run/outside.json": "274c692e4635fba922673b35aa88009838298466178a7cccf325eb5e9c8f984d",
+    "run/pairs.csv": "7a84db06fc4d2303d016cab0a9202f08bbd392f32a1d761bc73c998e0d7a5e43",
+    "run/probes.csv": "02dec6f65268e8c8d165b6d214ce56ae28fccae4de3f65cdd8984a66d2a9aa10",
+    "run/protocol.md": "b5f5d0fa0f047c2c3f2c45fff40518bceb04e39f97d78ac60f1344c1e68a7d5b",
+    "run/results.json": "df933801b49f08380555853754581d66f1f5ea1c57d7af50967a66a2c1f8b27a",
+    "run/review.md": "244a7caa2805fc8396f7e3c8db7ea640b8665d36acdb86977df69bcb7820d622",
+    "run/run.log": "2a5f50ce41476716f35f402f0bafbd7e32619a9015a2bf98f39d9b9c581a8f6b",
+    "run/status.json": "c2a636aa27ef96e97cf03596e2eb0cbb3a33daafa4caa4c7bd46d768da827677",
+    "run/theory.md": "8a3c3bb0e09cbb7dc94c1f901cab9b82333f44079b671b1c8f2f59829e68ad7b",
+    "run/verification.json": "28fcc3971f4e0e352fae586f37c63d14fb3cb94529a85bda77e8b8eecc5c308f"
+  }
+}

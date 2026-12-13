@@ -1,0 +1,52 @@
+{
+  "round": 147,
+  "status": "completed_pending_review",
+  "physical_measurements": 0,
+  "program_sha256": "d258bf066a3031df1661f86f4c1b04efc39ca42f9259fb5a87a5953d05425233",
+  "proof_files_sha256": {
+    "design.json": "f6139e721919d51f133f98217226c98794bcea269720d62c7fe8f5beff09edff",
+    "protocol.md": "b5f5d0fa0f047c2c3f2c45fff40518bceb04e39f97d78ac60f1344c1e68a7d5b",
+    "theory.md": "8a3c3bb0e09cbb7dc94c1f901cab9b82333f44079b671b1c8f2f59829e68ad7b",
+    "data_citations.csv": "5fcd434a6d84c913d4950d2898e7c32d5e11264a1f47aca39786d104e9730e47",
+    "frozen.json": "24e221cf531158fef387be2132f453d169b634bdcd50ec309498a7c43441dff2",
+    "exposure.json": "c12d375291d74a5da4c476f970442ec7a2e88f0db44b80c8834a85d1801d91d3",
+    "outside.json": "274c692e4635fba922673b35aa88009838298466178a7cccf325eb5e9c8f984d",
+    "cases.csv": "f0240983991aae9eee9f7f7e2b634ddf9a116505f72139e9aa44aa23540e9930",
+    "probes.csv": "02dec6f65268e8c8d165b6d214ce56ae28fccae4de3f65cdd8984a66d2a9aa10",
+    "pairs.csv": "7a84db06fc4d2303d016cab0a9202f08bbd392f32a1d761bc73c998e0d7a5e43",
+    "limit.csv": "2ca6242c7f4f50e2e0c6d24c787a3b132be46f73ad54f97db3c6e04182fc97f6",
+    "checkpoint.json": "b2ea362249ba3ca154defd4eb4436a107b8959ca2688b27c0736589aa20027ae"
+  },
+  "counts": {
+    "full_OLS_matches_uncapped": 358,
+    "rank_uniform_matches_uncapped": 910,
+    "switches": 88,
+    "ordered_multiple_switches": 2,
+    "analytic_pools": 1332,
+    "signed_pairs": 2912,
+    "original_readings_per_sign": 38940,
+    "nonzero_tilt": 328,
+    "tilt_positive": 164,
+    "tilt_negative": 164,
+    "unit_conversions": 5824,
+    "labelled_slots": 6660,
+    "gain_slots": 184,
+    "wrong_zero_cap_misses": 320,
+    "full_OLS_tie_slots": 1790,
+    "reflection_pairs": 666,
+    "positive_transition": 80,
+    "multiple_switches": 2
+  },
+  "groups": {
+    "irregular": 1314,
+    "endpoint_limit": 16,
+    "ordered": 2
+  },
+  "exposed_four_site_cases": [
+    712,
+    713
+  ],
+  "scope_control": 1,
+  "ordered_diagnostic_both_multiple": true,
+  "elapsed_seconds": 3.114262516988674
+}

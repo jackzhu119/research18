@@ -1,0 +1,12 @@
+{
+  "public_only": true,
+  "physical_measurements": 0,
+  "physical_validation": false,
+  "independent_instruments": 0,
+  "independent_laboratories": 0,
+  "independent_specimens": 0,
+  "old_scans_rescored": 0,
+  "inputs": "Exact analytic grids and adversarial pairs. R143 to R146 model and R146 four site counterexample previously exposed.",
+  "units": "C times 2 epsilon divided by (m X)^2. Analytic constants are not sensor calibrations.",
+  "interpretation": "Deterministic worst case for a target under shared geometry. Repeated slots are not statistical trials."
+}

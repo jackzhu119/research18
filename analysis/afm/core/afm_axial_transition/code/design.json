@@ -1,0 +1,118 @@
+{
+  "round": 147,
+  "previous_result_sha256": "246b45a11605890cbd3a35458f830b5b00eb00a3db4c18744e00a0a3b99c5678",
+  "previous_verification_sha256": "01a446fd3e17a8a312055464ee7a44ea96cb198d689aa68ed2bf4681b128aa00",
+  "model": "analytic common three-row columns with unknown row affines and a finite longitudinal Lipschitz budget",
+  "geometries": [
+    {
+      "m": "3/4",
+      "X": 1,
+      "L": "5/4",
+      "epsilon": "1/16"
+    },
+    {
+      "m": "5/12",
+      "X": 2,
+      "L": "13/6",
+      "epsilon": "1/64"
+    }
+  ],
+  "irregular": {
+    "nodes": [
+      -1,
+      "-3/4",
+      "-1/2",
+      0,
+      "1/5",
+      "1/4",
+      "1/2",
+      1
+    ],
+    "all_subsets_at_least": 3,
+    "u": [
+      0,
+      "1/2",
+      1
+    ],
+    "orientations": [
+      1,
+      -1
+    ]
+  },
+  "endpoint_limit": {
+    "formula": "0,h,1-(1+u)*h,1",
+    "h_inverse_powers": [
+      3,
+      6,
+      12,
+      24
+    ],
+    "u": [
+      "1/2",
+      1
+    ],
+    "orientations": [
+      1,
+      -1
+    ]
+  },
+  "ordered": {
+    "nodes": [
+      0,
+      "1/8",
+      "3/10",
+      "3/8",
+      "2/5",
+      "5/12",
+      "7/16",
+      "15/32",
+      "1/2",
+      1
+    ],
+    "u": 1,
+    "orientations": [
+      1,
+      -1
+    ]
+  },
+  "check_T": [
+    "0",
+    "critical/2",
+    "critical",
+    "2*critical",
+    "1"
+  ],
+  "exposed_control": {
+    "nodes": [
+      "-1/2",
+      "1/5",
+      "1/4",
+      1
+    ],
+    "u": 1,
+    "critical": "10/63",
+    "R0": "1427/315",
+    "Rfree": "953/210"
+  },
+  "outside_control": {
+    "nodes": [
+      -1,
+      "-1/2",
+      0,
+      "1/2",
+      1
+    ],
+    "u": 16,
+    "T": 20,
+    "geometry": 0
+  },
+  "counts": {
+    "irregular": 1314,
+    "endpoint_limit": 16,
+    "ordered": 2,
+    "all": 1332,
+    "slots": 6660
+  },
+  "physical_validation": false,
+  "time_limit_seconds": 120
+}
