@@ -1,0 +1,301 @@
+{
+  "model": 16,
+  "table": {
+    "scanned": 128,
+    "counts": {
+      "all1": 1,
+      "contiguous1": 1,
+      "all2": 7,
+      "contiguous2": 7,
+      "all3": 21,
+      "contiguous3": 21,
+      "all4": 35,
+      "contiguous4": 35,
+      "all5": 35,
+      "contiguous5": 35,
+      "all6": 21,
+      "contiguous6": 21,
+      "all7": 7,
+      "contiguous7": 7,
+      "all8": 1,
+      "contiguous8": 1
+    },
+    "optima": {
+      "all1": [
+        "29/12",
+        [
+          255
+        ]
+      ],
+      "contiguous1": [
+        "29/12",
+        [
+          255
+        ]
+      ],
+      "all2": [
+        "29/12",
+        [
+          127,
+          128
+        ]
+      ],
+      "contiguous2": [
+        "29/12",
+        [
+          127,
+          128
+        ]
+      ],
+      "all3": [
+        "29/12",
+        [
+          63,
+          64,
+          128
+        ]
+      ],
+      "contiguous3": [
+        "29/12",
+        [
+          63,
+          64,
+          128
+        ]
+      ],
+      "all4": [
+        "29/12",
+        [
+          31,
+          32,
+          64,
+          128
+        ]
+      ],
+      "contiguous4": [
+        "29/12",
+        [
+          31,
+          32,
+          64,
+          128
+        ]
+      ],
+      "all5": [
+        "29/12",
+        [
+          15,
+          16,
+          32,
+          64,
+          128
+        ]
+      ],
+      "contiguous5": [
+        "29/12",
+        [
+          15,
+          16,
+          32,
+          64,
+          128
+        ]
+      ],
+      "all6": [
+        "29/12",
+        [
+          7,
+          8,
+          16,
+          32,
+          64,
+          128
+        ]
+      ],
+      "contiguous6": [
+        "29/12",
+        [
+          7,
+          8,
+          16,
+          32,
+          64,
+          128
+        ]
+      ],
+      "all7": [
+        "29/12",
+        [
+          3,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ]
+      ],
+      "contiguous7": [
+        "29/12",
+        [
+          3,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ]
+      ],
+      "all8": [
+        "29/12",
+        [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ]
+      ],
+      "contiguous8": [
+        "29/12",
+        [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ]
+      ]
+    },
+    "tie_counts": {
+      "all1": 1,
+      "contiguous1": 1,
+      "all2": 7,
+      "contiguous2": 7,
+      "all3": 21,
+      "contiguous3": 21,
+      "all4": 35,
+      "contiguous4": 35,
+      "all5": 35,
+      "contiguous5": 35,
+      "all6": 21,
+      "contiguous6": 21,
+      "all7": 7,
+      "contiguous7": 7,
+      "all8": 1,
+      "contiguous8": 1
+    },
+    "greedy": [
+      [
+        "16591/8160",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "2087/1008",
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        "16693/7904",
+        [
+          0,
+          3
+        ]
+      ],
+      [
+        "259/120",
+        [
+          0,
+          4
+        ]
+      ],
+      [
+        "16339/7392",
+        [
+          0,
+          5
+        ]
+      ],
+      [
+        "1997/880",
+        [
+          0,
+          6
+        ]
+      ],
+      [
+        "15481/6624",
+        [
+          0,
+          7
+        ]
+      ],
+      [
+        "29/12",
+        [
+          0,
+          8
+        ]
+      ]
+    ],
+    "sha256": "8addc0abd82f8f364a7a01c46316fbc826bcefc9912d6bcbdb3986cde864c10d"
+  },
+  "plans": [
+    {
+      "model": 16,
+      "K": 1,
+      "oracle": "29/12",
+      "grid_best": "29/12",
+      "uniform": "29/12",
+      "nominal_honest": "257/96",
+      "nominal_assumed": "2",
+      "finite_oracle": true,
+      "scope": "grid optimum only"
+    },
+    {
+      "model": 16,
+      "K": 2,
+      "oracle": "29/12",
+      "grid_best": "29/12",
+      "uniform": "29/12",
+      "nominal_honest": "257/96",
+      "nominal_assumed": "2",
+      "finite_oracle": true,
+      "scope": "grid optimum only"
+    },
+    {
+      "model": 16,
+      "K": 4,
+      "oracle": "29/12",
+      "grid_best": "29/12",
+      "uniform": "29/12",
+      "nominal_honest": "257/96",
+      "nominal_assumed": "2",
+      "finite_oracle": true,
+      "scope": "grid optimum only"
+    },
+    {
+      "model": 16,
+      "K": 8,
+      "oracle": "29/12",
+      "grid_best": "29/12",
+      "uniform": "29/12",
+      "nominal_honest": "257/96",
+      "nominal_assumed": "2",
+      "finite_oracle": true,
+      "scope": "grid optimum only"
+    }
+  ]
+}

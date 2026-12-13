@@ -1,0 +1,222 @@
+[
+  {
+    "name": "proportional",
+    "u": "0",
+    "T": "0",
+    "V": "0",
+    "H": "0",
+    "D": "0",
+    "kappa": "0",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "0",
+    "T": "0",
+    "V": "0",
+    "H": "1/2",
+    "D": "0",
+    "kappa": "1/2",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "0",
+    "T": "0",
+    "V": "0",
+    "H": "1",
+    "D": "0",
+    "kappa": "1",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "0",
+    "T": "0",
+    "V": "0",
+    "H": "3",
+    "D": "0",
+    "kappa": "3",
+    "retains": false,
+    "rule": "decreasing"
+  },
+  {
+    "name": "proportional",
+    "u": "0",
+    "T": "0",
+    "V": "0",
+    "H": "5",
+    "D": "0",
+    "kappa": "5",
+    "retains": false,
+    "rule": "decreasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1/2",
+    "T": "1/4",
+    "V": "1/4",
+    "H": "0",
+    "D": "0",
+    "kappa": "0",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1/2",
+    "T": "1/4",
+    "V": "1/4",
+    "H": "3/4",
+    "D": "1/4",
+    "kappa": "1/2",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1/2",
+    "T": "1/4",
+    "V": "1/4",
+    "H": "3/2",
+    "D": "1/2",
+    "kappa": "1",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1/2",
+    "T": "1/4",
+    "V": "1/4",
+    "H": "9/2",
+    "D": "3/2",
+    "kappa": "3",
+    "retains": false,
+    "rule": "decreasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1/2",
+    "T": "1/4",
+    "V": "1/4",
+    "H": "15/2",
+    "D": "5/2",
+    "kappa": "5",
+    "retains": false,
+    "rule": "decreasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1",
+    "T": "1/2",
+    "V": "1/2",
+    "H": "0",
+    "D": "0",
+    "kappa": "0",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1",
+    "T": "1/2",
+    "V": "1/2",
+    "H": "1",
+    "D": "1/2",
+    "kappa": "1/2",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1",
+    "T": "1/2",
+    "V": "1/2",
+    "H": "2",
+    "D": "1",
+    "kappa": "1",
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1",
+    "T": "1/2",
+    "V": "1/2",
+    "H": "6",
+    "D": "3",
+    "kappa": "3",
+    "retains": false,
+    "rule": "decreasing"
+  },
+  {
+    "name": "proportional",
+    "u": "1",
+    "T": "1/2",
+    "V": "1/2",
+    "H": "10",
+    "D": "5",
+    "kappa": "5",
+    "retains": false,
+    "rule": "decreasing"
+  },
+  {
+    "name": "interior",
+    "u": "0",
+    "T": "1/2",
+    "V": "1/2",
+    "H": "353/128",
+    "D": "0",
+    "kappa": null,
+    "retains": false,
+    "rule": "turn at 1/4"
+  },
+  {
+    "name": "contact_up",
+    "u": "0",
+    "T": "1/2",
+    "V": "1/2",
+    "H": "25/16",
+    "D": "0",
+    "kappa": null,
+    "retains": true,
+    "rule": "increasing"
+  },
+  {
+    "name": "contact_down",
+    "u": "0",
+    "T": "0",
+    "V": "0",
+    "H": "0",
+    "D": "4/5",
+    "kappa": null,
+    "retains": false,
+    "rule": "decreasing"
+  },
+  {
+    "name": "steep",
+    "u": "0",
+    "T": "0",
+    "V": "1",
+    "H": "1",
+    "D": "3",
+    "kappa": null,
+    "retains": false,
+    "rule": "decreasing"
+  },
+  {
+    "name": "dip",
+    "u": "0",
+    "T": "0",
+    "V": "0",
+    "H": "0",
+    "D": "7/10",
+    "kappa": null,
+    "retains": true,
+    "rule": "ends"
+  }
+]

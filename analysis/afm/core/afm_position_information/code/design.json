@@ -1,0 +1,131 @@
+{
+  "round": 149,
+  "previous_result_sha256": "0d3a73f6f86260b76ea0c3b5e0dd2ec78cefd6d71fc7ae411b4763c4d2d64ac8",
+  "previous_verification_sha256": "fc08e6423e46fec6502e4260b188e63247b85b0dda2922ca06ede0d89f8585d4",
+  "geometry": {
+    "m": "3/4",
+    "X": 1,
+    "L": "5/4",
+    "epsilon": "1/16",
+    "rho": "1/2",
+    "edge": "plus"
+  },
+  "code_sizes": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "tiles": 8,
+  "bracket_steps": 100,
+  "proportional": {
+    "u": [
+      0,
+      "1/2",
+      1
+    ],
+    "kappa": [
+      0,
+      "1/2",
+      1,
+      3,
+      5
+    ],
+    "rule": "T=V=u/2, H=kappa*(1+u), D=kappa*u"
+  },
+  "general_header": [
+    "name",
+    "u",
+    "T",
+    "V",
+    "H",
+    "D",
+    "retains_exact_with_finite_code",
+    "max_rule"
+  ],
+  "general": [
+    [
+      "interior",
+      0,
+      "1/2",
+      "1/2",
+      "353/128",
+      0,
+      false,
+      "turn at 1/4"
+    ],
+    [
+      "contact_up",
+      0,
+      "1/2",
+      "1/2",
+      "25/16",
+      0,
+      true,
+      "increasing"
+    ],
+    [
+      "contact_down",
+      0,
+      0,
+      0,
+      0,
+      "4/5",
+      false,
+      "decreasing"
+    ],
+    [
+      "steep",
+      0,
+      0,
+      1,
+      1,
+      3,
+      false,
+      "decreasing"
+    ],
+    [
+      "dip",
+      0,
+      0,
+      0,
+      0,
+      "7/10",
+      true,
+      "ends"
+    ]
+  ],
+  "world_offsets": [
+    "-1/2",
+    0,
+    "1/4",
+    "1/2"
+  ],
+  "smoothing_powers": [
+    1,
+    8,
+    24
+  ],
+  "signed_data": [
+    1,
+    -1
+  ],
+  "scale_powers": [
+    3,
+    10,
+    30
+  ],
+  "sample_rule": "plus row [-D, -H, D] times each sign, remaining readings zero. World signs separate. Positive corner on all 36 interval cells per model for the closure.",
+  "labels": {
+    "proportional": 15,
+    "general": 5,
+    "design": 80,
+    "cells": 720,
+    "main_world_pairs": 480,
+    "cell_world_pairs": 720,
+    "nonfinite_controls": 6
+  },
+  "evidence": "Analytic deterministic boxes and controlled digital surfaces only",
+  "time_limit_seconds": 120,
+  "physical_validation": false
+}
