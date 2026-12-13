@@ -1,0 +1,13 @@
+{
+  "public_only": true,
+  "physical_validation": false,
+  "physical_measurements": 0,
+  "independent_specimens": 0,
+  "independent_instruments": 0,
+  "independent_laboratories": 0,
+  "old_scans_rescored": 0,
+  "data": "finite rational coordinates, analytic surfaces and adversarial replacements only",
+  "prior": "exposed R142 and R145 analytic models",
+  "radius_unit": "2/9",
+  "boundary": "exact coordinates, fixed row baselines, common columns, no quantitative axial cap"
+}

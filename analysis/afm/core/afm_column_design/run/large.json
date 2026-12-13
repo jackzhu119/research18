@@ -1,0 +1,55 @@
+{
+  "N": 1024,
+  "k": 4,
+  "u": "0",
+  "radius": "131072/65025",
+  "selected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    510,
+    511,
+    512,
+    513,
+    514,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024
+  ],
+  "listed_cases": [
+    5,
+    5
+  ],
+  "equal_rank": [
+    0,
+    73,
+    146,
+    219,
+    293,
+    366,
+    439,
+    512,
+    585,
+    658,
+    731,
+    805,
+    878,
+    951,
+    1024
+  ],
+  "equal_rank_loss": "262144/66795",
+  "OLS_flagged": "1018742702080/503428452207",
+  "OLS_loss": [
+    0,
+    1,
+    1023,
+    1024
+  ],
+  "OLS_tested": 1941,
+  "same_budget_subsets_enumerated": false,
+  "certificate": "forced unique triples on every endpoint split"
+}

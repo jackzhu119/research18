@@ -1,0 +1,22 @@
+{
+  "phase": "complete",
+  "sha256": {
+    "design.json": "e7a6427332c661756850b09eeeda8b5ec9637a6b80441b5b91f53ce03fc02a79",
+    "protocol.md": "09f75e3de07db8e6520e53b8e8b42e8d94ed501510afa3bc738754d18ef2631e",
+    "theory.md": "4c2be5a5b5a943e0fc0a0d347c57867f854b3c351cca17630d870a7a56d4bc3b",
+    "data_citations.csv": "f7d010e78b4c8a36a17bec9dbb4a9fbb021719ae7b67cbc78de4ec8684e8f7cc",
+    "frozen.json": "179636676be1386d3b3a44209777f5eb56216488da81644a4e2a44cf7f56a86f",
+    "exposure.json": "29d952876c9cf8722d881d57744f6bdadc7eae28e9b5498c373a70e033b0709a",
+    "controls.json": "a7acba9a9dcdfd903348f040a00b108a695f0c7f1cc4521881351ebf10cede39",
+    "masks_even8.csv": "42d7e55f95d664e5eff524e4b62155149afb1b3b844cf76f523959608a2cfe3c",
+    "masks_even10.csv": "ba97668a5cd17a57561c3077224ee17cb8816e0ba2f577fdb223ae257944d435",
+    "masks_odd11.csv": "3b3f9f4caa5b95ec58aeb763a3526deaae5b86c37de3273e9d65d05bb701ec23",
+    "masks_holes.csv": "07bb5bd3fb3a19619ddc1fcff3dda908e417c88827bb1128943c5d390447251d",
+    "masks_asym.csv": "9d3d40467f46e8852810c7aef9beac70551a7e51c7ae2e57c9b1a839872aadcb",
+    "masks_offset.csv": "fe7f7c110b7f8b891913b1f519b37732e257e6f67fb1efbce7031c3657c5d03b",
+    "large.json": "d208ce4e19748fc62e5723b20ac7b0c3da9a758357af1bbeada10d74a2f8426e",
+    "designs.csv": "fff8c17041c60315c06f780e849e933ec89f42a964a1f4f519e7d92ff0436629",
+    "endpoints.csv": "c90263c2f84a0ebe93f49ac7074007c7e2fb868e9998f2e96ebefe912bfeb3c2",
+    "pairs.csv": "295841dc7f28597f63ce89aa9e6a71d7172df12abdcb5703336619042eb8b46b"
+  }
+}

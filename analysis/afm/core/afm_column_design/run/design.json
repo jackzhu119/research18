@@ -1,0 +1,21 @@
+{
+  "round": 146,
+  "previous_result_sha256": "1829d2a2a2a7d21ba992f30390027354c1d9440d222b4dc27586e7e2a96403cc",
+  "previous_verification_sha256": "e1a896788b65f7dca5b552d34a92cc11579f18fc162d8f5aaa393f68dcf30ce6",
+  "model": "known matched x, normalized heights, no quantitative axial regularity constraint",
+  "geometry": {"m":"3/4","X":1,"L":"5/4","epsilon":"1/16"},
+  "u": [0,"1/2",1],
+  "k": [0,1,2,3],
+  "pools": [
+    {"name":"even8","intervals":8,"remove":[]},
+    {"name":"even10","intervals":10,"remove":[]},
+    {"name":"odd11","intervals":11,"remove":[]},
+    {"name":"holes","intervals":13,"remove":[1,4,8,12]},
+    {"name":"asym","nodes":[-1,"-19/20","-3/5","-1/6","-1/20","3/25","2/9","3/10","4/5",1]},
+    {"name":"offset","nodes":["-3/4","-5/8","-4/9","-1/4","-1/9","1/8","1/3","1/2","3/4","5/6"]}
+  ],
+  "large_raster":{"intervals":1024,"k":4,"u":0},
+  "controls":[{"u":16,"nodes":[-1,"-1/2",0,"1/2",1]},{"u":1,"nodes":["-1/2","1/5","1/4",1],"axial_T":0}],
+  "physical_validation":false,
+  "time_limit_seconds":120
+}
